@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Neljateistkümnendas laines on kokku **519 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast lainest;
+Viieteistkümnendas laines on kokku **558 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„519 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„558 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -196,6 +196,26 @@ Nirriti ning kaheksa siddhi üksikkaarti jäid kuulamislingiga, sest
 kontrollitud laulumängijat ei leitud; lisaks sai senine Om Brim
 Brihaspataye Namaha kaart mängija.
 
+Viieteistkümnes laine lisas Sri Vidya ja jumalanna sügavamad vormid
+avalikest allikatest ülevaadetena (Sri Vidya, Panchadashi ja Shodashi
+üldine ülesehitus traditsiooni piiri austades, Navarna mantra variandid,
+Durga 32 nime täieliku nimekirjaga, Lalita Trishati, Khadgamala algus,
+Sri Chakra ülevaade, Tripura Sundari, Rajarajeshwari ja Bala
+Tripurasundari), Vishnu 24 Keshava nime ülevaatekaardi koos kõigi 24
+nimega ning puuduolevad üksikkaardid (Madhava, Govinda, Trivikrama,
+Sridhara, Hrishikesha, Padmanabha, Sankarshana, Pradyumna, Aniruddha,
+Purushottama, Adhokshaja, Achyuta, Janardana, Upendra, Hari; mängijaks
+24 nime kogumiklaul, kus iga nimi reas kõlab, pealkirjas ausalt märgitud)
+ning Shiva vormide täienduse (Pashupatinath Kathmandus eraldi kohakaardina,
+Shambhu, Neelakantha, Mahakala aja isandana, Vishveshvara, Kapaleshvara,
+Virupaksha, Jambukeshvara, Arunachaleshvara, Kalahastishvara, Gokarna,
+Lingaraja). Panchadashi ülevaade, Kapaleshvara ja Lingaraja jäid
+kuulamislingiga, sest kontrollitud laulumängijat ei leitud.
+
+Laulumängijad viieteistkümnenda laine järel: **501 manustatud mängijat**
+ja **57 mantrat kuulamislingiga** (senised 54 pluss 3 uut lingiga kaarti
+viieteistkümnendast lainest; 36 uuel mantral on kontrollitud mängija).
+
 Laulumängijad neljateistkümnenda laine järel: **465 manustatud mängijat**
 ja **54 mantrat kuulamislingiga** (senised 40, millest üks täideti, pluss
 15 uut lingiga kaarti neljateistkümnendast lainest; 21 uuel mantral on
@@ -269,8 +289,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 465/519 mantral on manustatud mängija; ülejäänud
-    54 juurde otsida kontrollitud
+10. **Videote täitmine** — 501/558 mantral on manustatud mängija; ülejäänud
+    57 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
