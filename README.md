@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Üheteistkümnendas laines on kokku **411 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast lainest;
+Kaheteistkümnendas laines on kokku **447 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„411 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„447 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -132,7 +132,28 @@ Stavaraja mängijas Bhishma ülistus Bhagavatami traditsioonist, mõlemad
 lähedase vormina ausalt nimetatud. Ramayana ja Mahabharata algussalmidele
 kontrollitud laulumängijat ei leitud, need jäid kuulamislingiga.
 
-Laulumängijad üheteistkümnenda laine järel: **375 manustatud mängijat** ja
+Kaheteistkümnes laine lisas 16 Ashtottara 108 nime laulu kaartidena
+algusnimedega (Durga, Lakshmi, Shiva, Vishnu, Ganesha, Hanuman, Krishna,
+Rama, Saraswati, Kali, Lalita, Surya, Kartikeya, Ayyappa, Narasimha,
+Hayagriva — kaardil on algusnimed, kõik 108 nime kõlavad laulus, nimekirjad
+erinevad traditsiooniti veidi), 7 chakra seemnehäält igaüks oma kaardina
+(Muladhara Lam, Svadhishthana Vam, Manipura Ram, Anahata Yam, Vishuddha Ham,
+Ajna Om, Sahasrara Om ja vaikus; mängijas kõlab kõigi seitsme juhendatud
+laulmine muusikaga, iga kaardi pealkirjas on selle hääle ajamärk ja lõpus
+vaikus), Gayatri 24 silbi jumalannade ülevaatekaardi (Devi Bhagavatami
+24 shakti nime järjekorras, mängijas Gayatri laulmine silpide kaasa
+lugemiseks) ja 12 Dwadasha Aditya päikesevormi (Dhata, Mitra, Aryaman,
+Rudra, Varuna, Surya, Bhaga, Vivasvan, Pushan, Savitar, Tvashtar, Vishnu;
+Dhata, Varuna, Vivasvan ja Tvashtar mängijas kõlab kogumiklaul teise
+traditsioonilise nimekirjaga ajamärgiga ja AI abiga loodud hääle/muusika
+ausalt nimetatuna, Rudra mängijas lähedane Shiva/Rudra vorm, Pushan
+Surya Namaskara 12 nime kogumikus, Savitar Gayatri laulmises).
+
+Laulumängijad kaheteistkümnenda laine järel: **411 manustatud mängijat** ja
+**36 mantrat kuulamislingiga** (samad 36 kui üheteistkümnenda laine järel;
+kõigil 36 uuel mantral on kontrollitud mängija).
+
+Laulumängijad üheteistkümnenda laine järel olid: **375 manustatud mängijat** ja
 **36 mantrat kuulamislingiga** (senised 34 kümnenda laine järel pluss
 Ramayana algus ja Mahabharata algus üheteistkümnendast lainest).
 
@@ -191,7 +212,7 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 375/411 mantral on manustatud mängija; ülejäänud
+10. **Videote täitmine** — 411/447 mantral on manustatud mängija; ülejäänud
     36 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
