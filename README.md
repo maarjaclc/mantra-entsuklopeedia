@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Viieteistkümnendas laines on kokku **558 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast lainest;
+Kuueteistkümnendas laines on kokku **594 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„558 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„594 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -212,6 +212,38 @@ Virupaksha, Jambukeshvara, Arunachaleshvara, Kalahastishvara, Gokarna,
 Lingaraja). Panchadashi ülevaade, Kapaleshvara ja Lingaraja jäid
 kuulamislingiga, sest kontrollitud laulumängijat ei leitud.
 
+Kuueteistkümnes laine lisas jooga ja hingamise mantrad (seotud
+:maarja :hiiekivi vahelduva ninasõrmehingamise ja mantra laulmisega):
+hingamine (Ham Sa luige hingamine, Ajapa Japa, Nadi Shodhana vahelduv
+ninasõrmehingamine, pranayama ülevaade, Ujjayi ookeani hingamine, Bhramari
+mesilase sumin, Kapalabhati, Bhastrika, Sheetali jahutav hingamine,
+Kumbhaka hinge hoidmine tunde järgi, Ida/Pingala/Sushumna kolm kanalit,
+Omkaar pika Om-i laulmine; So Ham, Om Mani Padme Hum, Asato Ma koos
+kõigi kolme Pavamana reaga, Lokah Samastah ja Om Shanti olid juba olemas,
+duplikaate ei tehtud), jooga tekstid (Patanjali tervitus Yogena Chittasya,
+Yoga Sutra salmid 1.1 Atha Yoga, 1.2 Yogas Chitta Vritti Nirodha, 1.3 Tada
+Drashtuh, 2.46 Sthira Sukham, 1.33 Maitri Karuna Mudita, Ishvara
+Pranidhana, 1.12 Abhyasa ja Vairagya, Hatha Yoga Pradipika ja Gheranda
+Samhita algused, Yoga Nidra, Kundalini ja Adi Shakti) ning guru ja rahu
+(Guru Brahma Gurur Vishnu, Akhanda Mandalakaram, Twameva Mata, Om Gurave
+Namah, Guru Gayatri, Om Namo Gurudevaya, Dakshinamurti vaikiv õpetaja,
+Om Vajra Guru Padma Siddhi Hum, Sat Nam, Wahe Guru, Shanti Patha
+ülevaade, Dhyana Mulam Guru Stotrami algus). Ausalt on pealkirjas märgitud
+Soham pöördvorm Ham Sa ja Ajapa kaartidel, juhendatud kogumik Nadi
+Shodhana kaardil, Udgith Om pranayama kaardil, peatüki- ja muusikalised
+kogumikud Yoga Sutra kaartidel, juhendatud lõdvestus Yoga Nidra kaardil
+(mitte mantra-laul), pikem lähedane vorm Om Gurave Namah kaardil, Ong Namo
+lähedane vorm, Dakshinamurti kogumik, tiibeti vorm ja AI abiga loodud
+muusika Vajra Guru kaardil ning hommikupalvete kogumik Shanti Patha
+kaardil. Ujjayi, Kapalabhati, Bhastrika, Sheetali, Kumbhaka, Hatha Yoga
+Pradipika ja Gheranda Samhita algused, Guru Gayatri ning Dhyana Mulam
+jäid kuulamislingiga, sest kontrollitud laulumängijat ei leitud —
+hingamisharjutusi juhendatakse, mitte ei laulda.
+
+Laulumängijad kuueteistkümnenda laine järel: **528 manustatud mängijat**
+ja **66 mantrat kuulamislingiga** (senised 57 pluss 9 uut lingiga kaarti
+kuueteistkümnendast lainest; 27 uuel mantral on kontrollitud mängija).
+
 Laulumängijad viieteistkümnenda laine järel: **501 manustatud mängijat**
 ja **57 mantrat kuulamislingiga** (senised 54 pluss 3 uut lingiga kaarti
 viieteistkümnendast lainest; 36 uuel mantral on kontrollitud mängija).
@@ -289,8 +321,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 501/558 mantral on manustatud mängija; ülejäänud
-    57 juurde otsida kontrollitud
+10. **Videote täitmine** — 528/594 mantral on manustatud mängija; ülejäänud
+    66 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
