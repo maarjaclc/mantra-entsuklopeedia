@@ -5,10 +5,10 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kaheteistkümnendas laines on kokku **447 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast lainest;
+Kolmeteistkümnendas laines on kokku **483 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
-- devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
+- algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
 - sõna-sõnaline tähendus ja kogu tõlge
 - põhjalik seletus, **mõju** (traditsiooni ja lauljate kogemuse keeles) ja **milleks kasutada**
 - kuidas laulda/korrata (9/27/108, hingamine, hommik/õhtu), lugu ja päritolu
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„447 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„483 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -149,6 +149,38 @@ traditsioonilise nimekirjaga ajamärgiga ja AI abiga loodud hääle/muusika
 ausalt nimetatuna, Rudra mängijas lähedane Shiva/Rudra vorm, Pushan
 Surya Namaskara 12 nime kogumikus, Savitar Gayatri laulmises).
 
+Kolmeteistkümnes laine lisas 20 pühaku- ja bhakti laulu kaartidena
+(Mirabai Payoji Maine Ram Ratan Dhan Payo, Tulsidas Shri Ramachandra
+Kripalu, Surdas Maiya Mori, Kabir Jhini Jhini Bini Chadariya, Ravidas
+Prabhu Ji Tum Chandan, Tukaram Sundar Te Dhyan, Namdev Amrutahuni Goda,
+Chaitanya Shikshashtakam algussalm, Vallabhacharya Madhurashtakam ja
+Yamunashtakam, Narsinh Mehta Vaishnav Jan To, Jayadeva Gita Govinda algus,
+Bilvamangala Krishna Karnamritam algussalm, Andal Tiruppavai algussalm,
+Tyagaraja Endaro Mahanubhavulu, Dikshitar Vatapi Ganapatim, Swathi
+Thirunal Bhavayami Raghuramam, Purandaradasa Bhagyada Lakshmi,
+Annamacharya Brahmam Okate ja Samarth Ramdas Sukhakarta Dukhaharta) ning
+16 piirkondliku traditsiooni kaarti (Bengali Durga Puja Ya Chandi,
+Dakshineswar Bhavatarini Kali, Samayapuram Mariamman, Murugan Kandha
+Sashti Kavasam, Kerala Kodungallur Bhagavathy, Mahur Renuka Mata, Jejuri
+Khandoba, Gujarat Bahuchara Mata ja Shamlaji Krishna, Odisha Maa Mangala
+Kakatpur, Assam Nilachal Kamakhya Ambubachi, Nepal Taleju Bhawani ja
+Kumari Devi, Bali Tri Sandhya, Karnataka Kollur Mookambika ning Andhra
+Srisailam Bhramaramba). Ausalt on pealkirjas ja kaardil märgitud Surdase
+kordusvorm, Kabiri lähedane variant, Ravidase elav bhajan, Yamunashtakami
+mängijas kõlav Yamuna mantra, Purandaradasa tänapäevane karnataklik
+versioon, Annamacharya a cappella koorilaul ilma pillideta, Bhavatarini
+lähedane Ramprasadi Shyama Sangeet filmiversioon, Kodungalluri AI abiga
+loodud muusika/produktsioon, Renuka lähedane Saundatti/Yellamma mantra jaap, Khandoba uus
+originaalne stuti, Kumari tänapäevane newari laul traditsioonist ja
+Mookambika mantra jaap nimedega. Bilvamangala Krishna Karnamritam,
+Shamlaji Krishna, Taleju Bhawani ja Bali Tri Sandhya jäid kuulamislingiga,
+sest kontrollitud laulumängijat ei leitud.
+
+Laulumängijad kolmeteistkümnenda laine järel: **443 manustatud mängijat** ja
+**40 mantrat kuulamislingiga** (senised 36 pluss Bilvamangala Krishna
+Karnamritam, Shamlaji Krishna, Taleju Bhawani ja Bali Tri Sandhya
+kolmeteistkümnendast lainest; 32 uuel mantral on kontrollitud mängija).
+
 Laulumängijad kaheteistkümnenda laine järel: **411 manustatud mängijat** ja
 **36 mantrat kuulamislingiga** (samad 36 kui üheteistkümnenda laine järel;
 kõigil 36 uuel mantral on kontrollitud mängija).
@@ -212,8 +244,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 411/447 mantral on manustatud mängija; ülejäänud
-    36 juurde otsida kontrollitud
+10. **Videote täitmine** — 443/483 mantral on manustatud mängija; ülejäänud
+    40 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
