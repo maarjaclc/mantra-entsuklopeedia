@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kahekümne kuuendas laines on kokku **952 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast lainest;
+Kahekümne seitsmendas laines on kokku **986 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -452,6 +452,25 @@ kuulamisel hoitakse või kujutletakse (Garuda, Nataraja ja Kurma
 kaardil kõlab jumaluse enda laul). Kõigil 32 uuel kaardil on
 kontrollitud mängija; uusi kuulamislingiga kaarte ei lisandunud.
 
+Kahekümne seitsmes laine lisas pühad mäed ja paigad igaüks oma
+kaardina (Kailash, Meru, Vindhya, Satpura, Aravalli, Nilgiri,
+Sahyadri, Mahendra, Malaya, Gandhamadana, Mandara, Mainaka,
+Krauncha, Govardhana, Arunachala, Girnar, Shatrunjaya, Parasnath,
+Rajagriha, Vaishali, Sarnath, Bodh Gaya, Kushinagar, Lumbini,
+Shravasti, Kapilavastu, Nalanda, Vikramashila, Takshashila,
+Ujjain Mahakal, Omkareshwar saar, Maheshwar, Orchha ja
+Chitrakoot — igaühel paiga lugu, mantra ja kuulamisjuhis).
+Mängijas kõlab paiga enda laul või pealkirjas ausalt märgitud
+lähedane vorm/kogumik (nt Meru kaardil Lalita Sahasranama,
+Mainaka kaardil Sundarkandi kogumik, Shravasti kaardil kolme
+suutra kogumik). Krauncha ja Kushinagari kindlat laulu ei
+leidnud — need jäid kuulamislingiga, ID-sid ei mõeldud välja.
+
+Laulumängijad kahekümne seitsmenda laine järel: **866 manustatud
+mängijat** ja **120 mantrat kuulamislingiga** (senised 118 pluss 2
+uut lingiga kaarti kahekümne seitsmendast lainest; 32 uuel mantral
+on kontrollitud mängija).
+
 Laulumängijad kahekümne kuuenda laine järel: **834 manustatud
 mängijat** ja **118 mantrat kuulamislingiga** (sama arv kui enne;
 kõigil 32 uuel mantral on kontrollitud mängija).
@@ -578,8 +597,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 834/952 mantral on manustatud mängija; ülejäänud
-    118 juurde otsida kontrollitud
+10. **Videote täitmine** — 866/986 mantral on manustatud mängija; ülejäänud
+    120 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
