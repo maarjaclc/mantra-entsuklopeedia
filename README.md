@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Viiekümnendas laines on kokku **1725 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast lainest;
+Viiekümne esimeses laines on kokku **1757 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„1725 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„1757 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -963,6 +963,43 @@ manustatud mängijat** ja **232 mantrat kuulamislingiga**
 (senised 230 pluss 2 uut lingiga kaarti viiekümnendast
 lainest; 30 uuel mantral on kontrollitud mängija).
 
+Viiekümne esimene laine lisas abhang marathi
+pühakulaulud, igaüks oma kaardina (Shiva, Ganesha,
+Lakshmi, Saraswati, Kali, Krishna, Rama ja Vishnu;
+Surya, Durga, Hanuman, Ayyappa, Kartikeya, Parvati,
+Ganga ja Tulsi; Gayatri, Narasimha, Bhairava, Shani,
+Chandra, Tara, Tripura ja Radha; Sita, Yamuna,
+Santoshi, Vaishno, Baglamukhi, Matangi, Kamala ja
+Chhinnamasta). Abhang on Varkari traditsiooni marathi
+pühakulaul — Tukaram, Namdev, Dnyaneshwar ja teised
+pühakud laulsid lihtsas rahvakeeles tee peal
+Pandharpuri poole, karttaalid ja mridang saatmas.
+Tõelised vanad abhangid on Krishna (Tukarami „Rajas
+Sukumar“, Pt. Bhimsen Joshi), Rama (Ramdasi „Aarambhi
+Vandin“, kogumikus alates 00:00:05), Vishnu/Vitthal
+(Tukarami „Sundar Te Dhyan“, Lata Mangeshkar,
+kogumikus alates 00:00:05) ja Hanuman (Tukarami
+„Sharan Sharan Hanumanta“, elav kirtan). Ülejäänutel
+ei ole eraldi vana abhangi selle jumaluse poole ja
+kasutatud on lähedast vormi — marathi aarti, bhajan,
+povada, gavlani või sama jumaluse laulu teises keeles
+—, kaardil ja mängija pealkirjas ausalt öeldud. Durga
+kaardil on seos :maarja :hiiekivi enda Om Dum
+Durgayei Namah mantraga, Kamala kaart eristab
+Mahavidya Kamala ja Kolhapuri Mahalakshmi,
+Chhinnamasta kuju on selgitatud rahulikult sümbolina.
+29 uuel kaardil on kontrollitud mängija nimetatud
+inimlauljaga; Chandra, Radha ja Matangi kindlat
+nimetatud inimhäälega täispikka salvestust ei leitud
+— need jäid kuulamislingiga, ID-sid ei mõeldud välja;
+AI-häälega ja nimetamata variandid jäeti kõrvale.
+
+Laulumängijad viiekümne esimese laine järel: **1522
+manustatud mängijat** ja **235 mantrat kuulamislingiga**
+(senised 232 pluss 3 uut lingiga kaarti viiekümne
+esimesest lainest; 29 uuel mantral on kontrollitud
+mängija).
+
 Laulumängijad neljakümne üheksanda laine järel: **1463
 manustatud mängijat** ja **230 mantrat kuulamislingiga**
 (senised 229 pluss 1 uus lingiga kaart neljakümne
@@ -1206,8 +1243,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 1493/1725 mantral on manustatud mängija; ülejäänud
-    232 juurde otsida kontrollitud
+10. **Videote täitmine** — 1522/1757 mantral on manustatud mängija; ülejäänud
+    235 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
