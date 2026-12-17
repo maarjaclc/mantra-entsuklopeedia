@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kahekümne neljandas laines on kokku **887 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast lainest;
+Kahekümne viiendas laines on kokku **920 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„887 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„920 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -417,6 +417,25 @@ kuulamislingiga (ritu kuue aastaaja ülevaade — kontrollitud kuue
 aastaaja laulu ei leitud), sest kontrollitud laulumängijat ei leitud —
 ID-sid ei mõeldud välja.
 
+Kahekümne viies laine lisas mudrad käte keeles igaüks oma kaardina
+(Jnana, Chin, Anjali/Namaskar, Abhaya, Varada, Dhyana, Bhumisparsha,
+Vitarka, Karana, Shuni, Surya/Ravi, Prana, Apana, Vayu, Akasha, Ganesha,
+Kalesvara, Hakini, Kubera, Yoni, Lingam, Pushpaputa, Matangi, Garuda,
+Bhairava, Rudra, Shakti, Adi, Brahma, Vishnu, Shiva mudra — igaühel käte
+asend sõnadega lahti seletatud), yantra püha geomeetria ülevaate
+(Sri Yantra, bindu, kolmnurgad ja lootoslehed) ning pühade arvude
+ülevaate (108 mala ring ja 1008 üheksa ringi / tuhande nime täius).
+Mudratel endil eraldi lauldud nime­mantra puudub, seepärast kõlab
+mängijas ausalt pealkirjas märgitud lähedane vorm: selle jumaluse,
+elemendi või hinguse laul, mille kõrvale käemärk kuulamisel hoitakse
+(Matangi ja Kubera kaardil kõlab jumalanna/jumala enda mantra, pühade
+arvude kaardil Om Namah Shivaya 1008 korda). Kõigil 33 uuel kaardil on
+kontrollitud mängija; uusi kuulamislingiga kaarte ei lisandunud.
+
+Laulumängijad kahekümne viienda laine järel: **802 manustatud
+mängijat** ja **118 mantrat kuulamislingiga** (sama arv kui enne;
+kõigil 33 uuel mantral on kontrollitud mängija).
+
 Laulumängijad kahekümne neljanda laine järel: **769 manustatud
 mängijat** ja **118 mantrat kuulamislingiga** (senised 117 pluss 1
 uus lingiga kaart kahekümne neljandast lainest; 38 uuel mantral on
@@ -535,7 +554,7 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 769/887 mantral on manustatud mängija; ülejäänud
+10. **Videote täitmine** — 802/920 mantral on manustatud mängija; ülejäänud
     118 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
