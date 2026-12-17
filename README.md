@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Viiendas laines on kokku **194 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast lainest;
+Kuuendas laines on kokku **231 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„194 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„231 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -55,7 +55,14 @@ Revati, igaühel kuumaja lugu, valitsev jumalus, sümbol, valitsev planeet ja
 milleks kuulata) ning Dhruva (Põhjanael), Agastya, Savitri, Sandhya
 (koidu ja eha palve) ja Kuu (Om Som Somaya Namah) mantrad.
 
-Laulumängijad viienda laine järel: **179 manustatud mängijat** ja **15 mantrat
+Kuues laine lisas 12 Dwadasha Jyotirlinga mantrat (Somnath kuni
+Grishneshwar, igaühel koha lugu), 12 rashi ehk tähtkuju mantrat (Mesha kuni
+Meena; mängijas kõlab tähtkuju valitseva planeedi mantra lähedase vormina,
+pealkirjas ausalt märgitud), 5 Shakti Peetha jumalannat (Kamakhya, Kalighat
+Kali, Jwalamukhi, Vindhyavasini, Ambaji) ja 8 Ashta Bhairava vormi
+(Asitanga kuni Samhara).
+
+Laulumängijad kuuenda laine järel: **216 manustatud mängijat** ja **15 mantrat
 kuulamislingiga** (Om Gum Gurubhyo Namaha, Om Akashaya Namaha, Devi Suktam,
 Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi, Sapta Nadi,
 Ashwini, Purva Phalguni, Vishakha, Mula, Uttara Ashadha, Dhanishta,
@@ -106,7 +113,7 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 179/194 mantral on manustatud mängija; ülejäänud
+10. **Videote täitmine** — 216/231 mantral on manustatud mängija; ülejäänud
     15 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
