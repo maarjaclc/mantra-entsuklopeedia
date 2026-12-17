@@ -1,11 +1,32 @@
 # Mantra entsüklopeedia
 
-Staatiline veebileht (ilma buildita): `index.html`, `styles.css`, `script.js`.
+Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-7.js`
+(mantrad osadena) ja `data-videos.js` (kontrollitud videod).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
+
+## Failistruktuur ja avaldamine
+
+Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
+hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
+laadib failid järjekorras `data-1.js` … `data-7.js`, `data-videos.js` ja
+viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
+`window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
+jumalatest ja jumalannadest, kellele mantrad on pühendatud.
+
+Tulevased lained: iga uus laine lisab **uue** `data-N.js` faili (järgmine
+number, alla ~750 KB; vajadusel mitu) ja lisab selle `index.html`
+laadimisjärjekorda enne `data-videos.js` faili — olemasolevaid andmefaile
+ei kasvatata. Uued videod lähevad `data-videos.js` faili; kui see kasvab
+üle ~750 KB, jagatakse see `data-videos-1.js`, `data-videos-2.js` jne
+osadeks. Avaldamisel saadetakse korraga ainult muudetud/uued failid
+(mitte kogu kausta), et päring jääks mahupiirist allapoole; esimesel
+jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
+`index.html` + `script.js` viimasena, et leht töötaks kogu ülemineku aja.
 
 ## Sisu
 
-Kuuekümnendas laines on kokku **2045 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast lainest;
+Kuuekümne esimeses laines on kokku **2077 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +61,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„2045 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„2077 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -1288,6 +1309,40 @@ kontrollitud mängija nimetatud inimlauljaga;
 AI-häälega ja nimetamata variandid jäeti
 kõrvale, ID-sid ei mõeldud välja.
 
+Kuuekümne esimene laine lisas potraj
+jumalanna teenija laulud, igaüks oma kaardina
+(Shiva, Ganesha, Lakshmi, Saraswati, Kali,
+Krishna, Rama ja Vishnu; Surya, Durga, Hanuman,
+Ayyappa, Kartikeya, Parvati, Ganga ja Tulsi;
+Gayatri, Narasimha, Bhairava, Shani, Chandra,
+Tara, Tripura ja Radha; Sita, Yamuna, Santoshi,
+Vaishno, Baglamukhi, Matangi, Kamala ja
+Chhinnamasta). Potraj on Maharashtra rahvatraditsiooni
+jumalanna Mariaai ehk Mariamma ja Yellamma ehk
+Renuka teenija, kes rändab külast külla kurkumikollases,
+kaurivõrude ja kellukestega, lööb trummi, tantsib
+asud-piitsa plaksudes ja laulab jumalanna lugusid
+majade ukse ees; piitsa kirjeldatakse kaartidel
+rahulikult rituaalse tava märgina, mitte eeskujuna.
+Durga kaardil on tõeline potraji laulude kogumik
+ja seos :maarja :hiiekivi enda Om Dum Durgayei
+Namah mantraga; teistel kaartidel on mängija
+lähedane vorm pealkirjas ausalt öeldud, sest eraldi
+vana laialt tuntud potraj-laulu iga jumaluse kohta
+ei leitud. Kamala kaart eristab Mahavidya Kamala
+ja odia Kamala Maa, Chhinnamasta kuju on
+selgitatud rahulikult sümbolina. Matangi kaart
+jäi kuulamislingiga, sest kindlat nimetatud
+inimhäälega salvestust ei leitud; AI-häälega ja
+nimetamata variandid jäeti kõrvale, ID-sid ei
+mõeldud välja.
+
+Laulumängijad kuuekümne esimese laine järel: **1825
+manustatud mängijat** ja **252 mantrat kuulamislingiga**
+(senised 251 pluss 1 uus lingiga kaart kuuekümne
+esimesest lainest; 31 uuel mantral on kontrollitud
+mängija).
+
 Laulumängijad kuuekümnenda laine järel: **1794
 manustatud mängijat** ja **251 mantrat kuulamislingiga**
 (lingiga kaartide arv ei kasvanud; kõigil 32 uuel
@@ -1562,8 +1617,9 @@ kaardil ausalt nimetatud.
 
 Sanskriti traditsioonides on mantrid tuhandeid ja ühtset lõplikku nimekirja pole.
 Entsüklopeedia kasvab lainetena, kuni kõik tuntud mantrad on koos. Andmestruktuur:
-uus mantra = uus objekt `MANTRAS` massiivis `script.js` failis samade väljadega;
-kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
+uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
+„Failistruktuur ja avaldamine“ üleval); kontrollitud video lisatakse
+`data-videos.js` faili slug'i järgi.
 
 1. **Jumalannad ja Dasha Mahavidya** — teises laines tehtud; edasi Gayatri
    jumalannana, Durga 9 kuju (Navadurga), Lakshmi 8 kuju (Ashta Lakshmi),
@@ -1583,8 +1639,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 1794/2045 mantral on manustatud mängija; ülejäänud
-    251 juurde otsida kontrollitud
+10. **Videote täitmine** — 1825/2077 mantral on manustatud mängija; ülejäänud
+    252 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -1613,13 +1669,10 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    Bengali (Kali, Durga Puja), Maharashtra (Vitthala, Ganesh), tiibeti
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
-**Tehniline märkus skaleerumiseks:** praegu on kõik andmed ühes `script.js`
-failis ja otsing/filtrid töötavad kogu loendi peal — see sobib sadade
-mantrateni. Kui fail läheb liiga suureks (umbes 300+ mantra juures), on
-järgmise laine tehniline samm andmete jagamine osadeks (nt `data-*.js`
-rühmade kaupa või JSON) ja kaartide näitamine lehekülgede kaupa / „näita
-veel“ nupuga, et leht jääks kiireks ka 1000+ mantra juures. Suurt
-ümberkirjutust ei tehta enne, kui see on vajalik.
+**Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
+`data-1.js` … `data-7.js` ja `data-videos.js` failideks (igaüks alla
+~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
+kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
 ## Aus märkus
 
