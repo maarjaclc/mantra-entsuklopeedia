@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kaheksandas laines on kokku **305 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast lainest;
+Üheksandas laines on kokku **341 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„305 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„341 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -84,12 +84,31 @@ Pushkar). Tehniliselt näidatakse kaarte nüüd 60 kaupa ja „Näita rohkem
 mantrasid“ nupp toob järgmised, et leht mobiilis kiiresti avaneks; otsing,
 filtrid, lemmikud ja päeva mantra töötavad endiselt kogu kogumiku peal.
 
-Laulumängijad kaheksanda laine järel: **285 manustatud mängijat** ja **20 mantrat
-kuulamislingiga** (senised 18: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
+Üheksas laine lisas upanišadide shanti-mantrad ja algussalmid (Om Apyayantu,
+Om Vang Me Manasi, Om Sham No Mitrah, Om Sham Na Indragni, Isha Vasya,
+Katha Uttishthata Jagrata, Mundaka algus, Taittiriya Shikshavalli,
+Satyameva Jayate, Sarvam Khalvidam Brahma), neli mahavakya ehk suurt lauset
+(Aham Brahmasmi, Tat Tvam Asi, Prajnanam Brahma, Ayam Atma Brahma),
+Veda hümnid algussalmiga (Madhu, Agni Rigveda 1.1, Ushas, Ratri Rigveda
+10.127, Bhumi Atharvavedast, Varuna, Indra, Manyu, Samjnana ühtsuse hümn,
+Hiranyagarbha ja Nasadiya loomishümn) ning elusituatsioonide mantrad
+(Shiva Sankalpa kavatsus ja uus algus, Svasti Pantham teekond, Kula Devata
+kodu ja perekond, Ayushman Bhava õnnistussõna, esivanemate Svadha
+mälestuspakkumine, Medha Suktam õppimine, Annam Brahma toidu tänu,
+Parjanya vihm, Nidra uni, Samudra Vasane hommikune maaema tervitus ja
+Markandeya). Senised shanti-mantrad (Om Sahana Vavatu, Om Purnamadah,
+Asato Ma Sadgamaya, Om Bhadram Karnebhih, Om Shanti, Om Dyauh Shanti)
+olid juba varasemates lainetes olemas, seega duplikaate ei tehtud.
+
+Laulumängijad üheksanda laine järel: **307 manustatud mängijat** ja **34 mantrat
+kuulamislingiga** (senised 20: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
 Devi Suktam, Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi,
-Sapta Nadi, 8 kuumaja, Jala, Pancha Bhoota ja Shiva Sahasranamam; uutest
-Gaya Vishnupad ja Pushkar Brahma — kontrollitud lauluvideot ei leitud,
-ID-d ei mõeldud välja). Mõni kogumiklaul
+Sapta Nadi, 8 kuumaja, Jala, Pancha Bhoota, Shiva Sahasranamam, Gaya
+Vishnupad ja Pushkar Brahma; üheksandast lainest 14 uut: Om Vang Me
+Manasi, Isha Vasya, Taittiriya Shikshavalli, Prajnanam Brahma, Satyameva
+Jayate, Agni, Varuna ja Indra hümnid, Shiva Sankalpa, Svasti Pantham,
+Ayushman Bhava, esivanemate Svadha, Annam Brahma ja Sarvam Khalvidam
+Brahma — kontrollitud lauluvideot ei leitud, ID-d ei mõeldud välja). Mõni kogumiklaul
 (nt Dashavatara, Ashta Lakshmi stotram) on mängijaks mitmel kaardil, mille
 nimi laulus kõlab; pealkiri ütleb selle ausalt välja. Mängija ID-d on võetud ainult
 kontrollitud otsingutulemuste URL-idest. Mõni salvestus on sama jumaluse
@@ -136,8 +155,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 285/305 mantral on manustatud mängija; ülejäänud
-    20 juurde otsida kontrollitud
+10. **Videote täitmine** — 307/341 mantral on manustatud mängija; ülejäänud
+    34 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
