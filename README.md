@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Üheksateistkümnendas laines on kokku **702 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast lainest;
+Kahekümnendas laines on kokku **740 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„702 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„740 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -304,6 +304,33 @@ Savitri Pushkaris, Indrakshi Nagapooshani, Kheer Bhawani ja Dewas
 Chamunda jäid kuulamislingiga, sest kontrollitud laulumängijat ei
 leitud — ID-sid ei mõeldud välja.
 
+Kahekümnes laine lisas neli Vedat ülevaadete ja salmidena (Rigveda
+Agnim Ile, Samaveda laulude Veda ja Agna A Yahi, Yajurveda talituste
+Veda, Shukla Yajurveda Vajasaneyi, Atharvaveda igapäevaelu Veda, Kala
+Suktam aja hümn ja Sham No Devi rahumantrad), Veda shakha harude ja
+suulise edasiandmise ülevaate, Brahmana tekstid (Shatapatha ja
+Aitareya, Charaiveti), Aranyaka metsa raamatud (Taittiriya Aranyaka),
+108 Upanishadi ja kümne peamise upanišadi ülevaated ning rohkem
+upanišade (Mandukya, Prashna, Kena, Aitareya, Chandogya algus,
+Brihadaranyaka algus, Shvetashvatara, Kaivalya, Jabala, Narayana,
+Mahanarayana, Amritabindu), Vedanga kuue osa ülevaate ja iga osa oma
+kaardi (Shiksha, Kalpa, Vyakarana Maheshvara sutrad, Nirukta,
+Chhandas, Jyotisha) ning Rigveda Soma Pavamana ja Vach Sukta.
+Ausalt on mängija pealkirjas märgitud kogumikud ja lähedased vormid
+(Samaveda Kauthuma katkendid, Yajurveda ghana patha kogumik
+ajamärgiga, Bhagya Suktam ghana patha shakha näitena, Taittiriya
+Aranyaka Ravi Shankari salvestuses, Shvetashvatara katkend, Narayana
+Upanishad Veda laulmise kogumikus ajamärgiga, Pavamana homam).
+Veda ja upanišadide retsitatsiooni kontrollitud laulusalvestusi on
+vähe, seepärast jäi 25 uut kaarti kuulamislingiga — ID-sid ei mõeldud
+välja ja loenguid ei esitatud lauluna. Lisaks täideti kahe varasema
+kaardi mängija: Taittiriya Shikshavalli ja Devi Suktam.
+
+Laulumängijad kahekümnenda laine järel: **638 manustatud mängijat**
+ja **102 mantrat kuulamislingiga** (senised 79, millest kaks täideti,
+pluss 25 uut lingiga kaarti kahekümnendast lainest; 13 uuel mantral on
+kontrollitud mängija).
+
 Laulumängijad üheksateistkümnenda laine järel: **623 manustatud mängijat**
 ja **79 mantrat kuulamislingiga** (senised 75 pluss 4 uut lingiga kaarti
 üheksateistkümnendast lainest; 32 uuel mantral on kontrollitud mängija).
@@ -397,8 +424,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 623/702 mantral on manustatud mängija; ülejäänud
-    79 juurde otsida kontrollitud
+10. **Videote täitmine** — 638/740 mantral on manustatud mängija; ülejäänud
+    102 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
