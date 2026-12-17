@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kuueteistkümnendas laines on kokku **594 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast lainest;
+Seitsmeteistkümnendas laines on kokku **630 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„594 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„630 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -240,6 +240,30 @@ Pradipika ja Gheranda Samhita algused, Guru Gayatri ning Dhyana Mulam
 jäid kuulamislingiga, sest kontrollitud laulumängijat ei leitud —
 hingamisharjutusi juhendatakse, mitte ei laulda.
 
+Seitsmeteistkümnes laine lisas Ramayana ja Mahabharata tegelased:
+Ramayana (Lakshmana, Bharata, Shatrughna, Hanumani vormid Panchamukhi,
+Sankat Mochan Ashtak ja Bajrang Baan, Sugriva, Vibhishana, Jatayu,
+Shabari, paadimees Kevat, Valmiki, Dasharatha, Kaushalya, Kaikeyi,
+Sumitra, Urmila, Mandavi, Shrutakirti, Angada, Jambavan) ja Mahabharata
+(Bhishma nime mantra — Bhishma Stavaraja oli juba olemas, Arjuna, Karna,
+Gandhari, Yudhishthira, Bhima, Nakula ja Sahadeva Pandava Gita salmidega,
+Vidura, Sanjaya, Vyasa vandana, Subhadra Jagannathi mantras, Uttara,
+Abhimanyu, Krishna Parthasarathy vankrijuhina). Ausalt on pealkirjas
+märgitud lähedased vormid ja kogumikud (Lakshmana Ram Raksha salm,
+Sugriva chaupai, Sankat Mochan kogumik ajamärgiga 39:15, kolme ema
+kogumik Sumitra kaardil, nelja paari pulmalaulud Mandavi ja Shrutakirti
+kaartidel, Jambavani ja Hanumani dialoog, Arjuna ahastuse bhajan,
+Yudhishthira Durga-hümn ja Bhima-Hanumani laul Pandava Gita salmide
+kõrval, Jagannathi trio Subhadra kaardil, Rani Sati bhajan Uttara
+kaardil). Shatrughna, Vibhishana, Gandhari, Nakula, Sahadeva ja Sanjaya
+jäid kuulamislingiga, sest kontrollitud laulumängijat ei leitud —
+tegelastele ei ole tuntud lauldud mantrat, kaartidel on nime
+kummardusvorm või Pandava Gita salm.
+
+Laulumängijad seitsmeteistkümnenda laine järel: **558 manustatud mängijat**
+ja **72 mantrat kuulamislingiga** (senised 66 pluss 6 uut lingiga kaarti
+seitsmeteistkümnendast lainest; 30 uuel mantral on kontrollitud mängija).
+
 Laulumängijad kuueteistkümnenda laine järel: **528 manustatud mängijat**
 ja **66 mantrat kuulamislingiga** (senised 57 pluss 9 uut lingiga kaarti
 kuueteistkümnendast lainest; 27 uuel mantral on kontrollitud mängija).
@@ -321,8 +345,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 528/594 mantral on manustatud mängija; ülejäänud
-    66 juurde otsida kontrollitud
+10. **Videote täitmine** — 558/630 mantral on manustatud mängija; ülejäänud
+    72 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
