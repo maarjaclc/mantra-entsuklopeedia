@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kahekümne üheksandas laines on kokku **1050 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast lainest;
+Kolmekümnendas laines on kokku **1082 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„1050 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„1082 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -500,6 +500,31 @@ Varaha kaardil filmilaul, Kalki ja Vamana kaardil bhajan,
 Balarama kaardil Krishna-Balarama kirtan). Surya, Buddha ja Matsya
 kindlat nimetatud lauljaga salvestust ei leidnud (Buddha oma oli
 AI abiga tehtud) — need jäid kuulamislingiga, ID-sid ei mõeldud välja.
+
+Kolmekümnes laine lisas bhajan ja kirtan klassika ning sikhide laulud
+igaüks oma kaardina (Hare Rama, Raghupati Raghav Raja Ram,
+Vaishnava Jana To, Payoji Maine Ram Ratan, Ram Ram Jai Raja Ram,
+Govinda Bolo Hari Gopal Bolo, Gopala Bolo, Jai Radha Madhav,
+Radhe Radhe, Shyam Teri Bansi Pukare, Hari Om Tat Sat, Om Tat Sat,
+Satyam Shivam Sundaram, Shivoham, Omkar, Ek Onkar, Ik Onkar Satnam,
+Mool Mantar, Japji Sahib, Anand Sahib, Sukhmani Sahib, Chaupai Sahib,
+Rehras Sahib, Kirtan Sohila, Ardas, Waheguru Simran, Dhan Guru Nanak,
+Satnam Waheguru, Nanak Naam Jahaz Hai, Deh Shiva Bar Mohe,
+Jo Bole So Nihal ja Mirabai Mere To Giridhar Gopal — Hare Krishna
+maha-mantra oli kogumikus juba olemas, igaühel laulu lugu, sõnade
+tähendus, mõju, kasutus ja kuulamisjuhis; sikhide kaartidel on
+gurmukhi kiri). Mängijas kõlab laulu enda salvestus või pealkirjas
+ausalt märgitud kogumik/lähedane vorm (Govinda Bolo kogumikus umbes
+35:44 kohal, Radhe Radhe Radha-Krishna kirtani kogumik, Omkar
+„Om Jai Shiv Omkara“ aarti, Jo Bole So Nihal filmi tiitellaul —
+jaikara ise on hüüd). Gopala Bolo, Om Tat Sat ja Ardase kindlat
+nimetatud lauljaga salvestust ei leidnud — need jäid kuulamislingiga,
+ID-sid ei mõeldud välja.
+
+Laulumängijad kolmekümnenda laine järel: **952 manustatud
+mängijat** ja **130 mantrat kuulamislingiga** (senised 127 pluss 3
+uut lingiga kaarti kolmekümnendast lainest; 29 uuel mantral
+on kontrollitud mängija).
 
 Laulumängijad kahekümne üheksanda laine järel: **923 manustatud
 mängijat** ja **127 mantrat kuulamislingiga** (senised 124 pluss 3
