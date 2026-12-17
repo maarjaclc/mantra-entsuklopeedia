@@ -5,7 +5,8 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Teises laines on kokku **88 mantrat** (57 esimesest lainest + 31 uut), igaühe juures:
+Kolmandas laines on kokku **122 mantrat** (57 esimesest + 31 teisest + 34 kolmandast lainest;
+pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
 - sõna-sõnaline tähendus ja kogu tõlge
@@ -31,10 +32,23 @@ Annapurna, Kubera, Surya lisa (Om Ghrini Suryaya), elemendid (Samudra, Akasha),
 õnnistusmantrad (Sarvesham Svastir Bhavatu, Om Sarve Bhavantu Sukhinah) ning
 hommiku- ja õhtupalved (Karagre Vasate Lakshmi, Shubham Karoti / Deepa Jyoti).
 
-Laulumängijad teise laine järel: **76 manustatud mängijat** ja **12 mantrat
-kuulamislingiga**. Mängija ID-d on võetud ainult kontrollitud otsingutulemuste
-URL-idest. Mõne planeedimantra salvestus on pikemas seemnesilpidega (bīja)
-vormis, mis lõpeb sama jumaluse nimega; pealkiri ütleb selle ausalt välja.
+Kolmas laine lisas pikemad laulud ja stotrad algussalmiga (Mahishasura Mardini,
+Lingashtakam, Hanuman/Durga/Lakshmi/Ganesh Chalisa algused, Saraswati Vandana,
+Shiva Tandava algus — täistekst kõlab laulus/allikas), jumalannade vormid
+(Parvati/Uma/Gauri, Santoshi Mata, Vaishno Devi, Renuka, Sita, Radha, Rukmini,
+Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
+Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
+Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
+Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
+„122 / 1000+ mantrat kogutud“ koos ribaga.
+
+Laulumängijad kolmanda laine järel: **120 manustatud mängijat** ja **2 mantrat
+kuulamislingiga** (Om Gum Gurubhyo Namaha, Om Akashaya Namaha — kontrollitud
+lauluvideot ei leitud, ID-d ei mõeldud välja). Mängija ID-d on võetud ainult
+kontrollitud otsingutulemuste URL-idest. Mõni salvestus on sama jumaluse
+lähedane tuntud vorm või pikem seemnesilpidega (bīja) vorm; pealkiri ütleb
+selle ausalt välja. Kaks salvestust (Dakshinamurti, Vastu) on AI-häälega ja
+kaardil ausalt nimetatud.
 
 ## Funktsioonid
 
@@ -74,9 +88,43 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 76/88 mantral on manustatud mängija; ülejäänud
-    12 juurde otsida kontrollitud lauluga mängija (ID alati veebiotsinguga
-    kontrollitud, mitte välja mõeldud).
+10. **Videote täitmine** — 120/122 mantral on manustatud mängija; ülejäänud
+    2 juurde (Om Gum Gurubhyo Namaha, Om Akashaya Namaha) otsida kontrollitud
+    lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
+
+## Pikaajaline siht: 1000+ mantrat
+
+Kasutaja märkis, et mantrasid on kokku vist 1000 või rohkemgi — see ongi
+entsüklopeedia pikaajaline siht. Kasv lainetena rühmade kaupa, iga mantra
+juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga:
+
+1. **Veda hümnid** — Rigveda, Yajurveda, Samaveda ja Atharvaveda palved
+   (Agni, Indra, Varuna, Ushas, Rudra, Purusha Sukta, Nasadiya Sukta jt).
+2. **Sahasranama tuhande nime laulud** — Vishnu, Lalita, Shiva, Durga,
+   Lakshmi ja teiste tuhande nime laulud osadena, iga osa oma kaardina.
+3. **Stotrad ja chalisad** — pikemad ülistuslaulud algussalmi ja täisteksti
+   lingiga: Kanakadhara, Madhurashtakam, Aditya Hridayam, Bajrang Baan,
+   Devi Mahatmya osad, Shiva/Durga/Lakshmi 108 nime.
+4. **Jumaluste vormid ja avataarad** — Navadurga (Durga 9 kuju), Ashta Lakshmi
+   (Lakshmi 8 kuju), Dashavatara ülejäänud (Buddha, Kalki), Shiva ja Vishnu
+   vormid, jumalannade piirkondlikud kujud.
+5. **Planeedi-, nädalapäeva- ja nakshatra-mantrad** — Navagraha Gayatrid ja
+   pikemad planeedimantrad, iga nädalapäeva mantra, 27 nakshatra mantrad.
+6. **Elusituatsioonide mantrad** — teekond, kodu ja Vastu, toit ja tänu,
+   esivanemad (Pitru), lapsed ja õnnistus, uus algus, töö ja õppimine,
+   hommiku- ja õhtupalved, pühade (Navaratri, Shivaratri, Janmashtami,
+   Diwali) mantrad.
+7. **Piirkondlikud traditsioonid** — Lõuna-India (Murugan, Ayyappa),
+   Bengali (Kali, Durga Puja), Maharashtra (Vitthala, Ganesh), tiibeti
+   kaudu tuntud sanskriti mantrad ja teised koolkonnad.
+
+**Tehniline märkus skaleerumiseks:** praegu on kõik andmed ühes `script.js`
+failis ja otsing/filtrid töötavad kogu loendi peal — see sobib sadade
+mantrateni. Kui fail läheb liiga suureks (umbes 300+ mantra juures), on
+järgmise laine tehniline samm andmete jagamine osadeks (nt `data-*.js`
+rühmade kaupa või JSON) ja kaartide näitamine lehekülgede kaupa / „näita
+veel“ nupuga, et leht jääks kiireks ka 1000+ mantra juures. Suurt
+ümberkirjutust ei tehta enne, kui see on vajalik.
 
 ## Aus märkus
 
