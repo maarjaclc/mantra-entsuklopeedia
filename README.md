@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Üheksandas laines on kokku **341 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast lainest;
+Kümnendas laines on kokku **374 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„341 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„374 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -100,7 +100,18 @@ Markandeya). Senised shanti-mantrad (Om Sahana Vavatu, Om Purnamadah,
 Asato Ma Sadgamaya, Om Bhadram Karnebhih, Om Shanti, Om Dyauh Shanti)
 olid juba varasemates lainetes olemas, seega duplikaate ei tehtud.
 
-Laulumängijad üheksanda laine järel: **307 manustatud mängijat** ja **34 mantrat
+Kümnes laine lisas Adi Shankara ja tema koolkonna stotrad algussalmiga
+(Bhaja Govindam, Nirvana Shatakam, Soundarya Lahari algus, Kanakadhara,
+Annapurna Stotram, Dakshinamurti Stotram, Shiva Panchakshara Stotram,
+Bilvashtakam, Vaidyanatha Ashtakam, Guru Ashtakam, Manisha Panchakam,
+Totakashtakam ja Kashi Vishwanatha Stotram — täistekst kõlab
+laulus/allikas) ning pühade mantrad püha loo, aja ja tavaga (Navratri,
+Diwali, Dhanteras, Maha Shivaratri, Janmashtami, Ram Navami, Hanuman
+Jayanti, Ganesh Chaturthi, Vasant Panchami, Guru Purnima, Raksha Bandhan,
+Makar Sankranti, Pongal, Onam, Holi, Karva Chauth, Teej, Chhath, Ekadashi
+ja Pradosha). Kõigil 33 uuel mantral on manustatud laulumängija.
+
+Laulumängijad kümnenda laine järel: **340 manustatud mängijat** ja **34 mantrat
 kuulamislingiga** (senised 20: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
 Devi Suktam, Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi,
 Sapta Nadi, 8 kuumaja, Jala, Pancha Bhoota, Shiva Sahasranamam, Gaya
@@ -155,7 +166,7 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 307/341 mantral on manustatud mängija; ülejäänud
+10. **Videote täitmine** — 340/374 mantral on manustatud mängija; ülejäänud
     34 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
