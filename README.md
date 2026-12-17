@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kolmandas laines on kokku **122 mantrat** (57 esimesest + 31 teisest + 34 kolmandast lainest;
+Neljandas laines on kokku **162 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,11 +40,22 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„122 / 1000+ mantrat kogutud“ koos ribaga.
+„162 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
-Laulumängijad kolmanda laine järel: **120 manustatud mängijat** ja **2 mantrat
-kuulamislingiga** (Om Gum Gurubhyo Namaha, Om Akashaya Namaha — kontrollitud
-lauluvideot ei leitud, ID-d ei mõeldud välja). Mängija ID-d on võetud ainult
+Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
+Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
+algussalmiga (Purusha, Sri, Devi ja Vishnu Suktam, Rudram Namakam, Narayana
+Suktam), Dashavatara ülejäänud (Buddha, Kalki), Aditya Hridayam alguse,
+Surya Namaskar 12 nime, Yamuna ja Tulsi mantrad, nädalapäevade mantrad
+(Somvara … Ravivara), Sapta Rishi, esivanemate (Pitru), jõgede (Sapta Nadi)
+ja puu austamise mantra.
+
+Laulumängijad neljanda laine järel: **155 manustatud mängijat** ja **7 mantrat
+kuulamislingiga** (Om Gum Gurubhyo Namaha, Om Akashaya Namaha, Devi Suktam,
+Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi, Sapta Nadi —
+kontrollitud lauluvideot ei leitud, ID-d ei mõeldud välja). Mõni kogumiklaul
+(nt Dashavatara, Ashta Lakshmi stotram) on mängijaks mitmel kaardil, mille
+nimi laulus kõlab; pealkiri ütleb selle ausalt välja. Mängija ID-d on võetud ainult
 kontrollitud otsingutulemuste URL-idest. Mõni salvestus on sama jumaluse
 lähedane tuntud vorm või pikem seemnesilpidega (bīja) vorm; pealkiri ütleb
 selle ausalt välja. Kaks salvestust (Dakshinamurti, Vastu) on AI-häälega ja
@@ -88,8 +99,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 120/122 mantral on manustatud mängija; ülejäänud
-    2 juurde (Om Gum Gurubhyo Namaha, Om Akashaya Namaha) otsida kontrollitud
+10. **Videote täitmine** — 155/162 mantral on manustatud mängija; ülejäänud
+    7 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
