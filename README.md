@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Viiekümne üheksandas laines on kokku **2013 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast lainest;
+Kuuekümnendas laines on kokku **2045 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„2013 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„2045 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -1257,6 +1257,42 @@ inimlauljaga salvestust ei leitud; AI-häälega ja
 nimetamata variandid jäeti kõrvale, ID-sid ei
 mõeldud välja.
 
+Kuuekümnes laine lisas pingla
+ennustajalaulud, igaüks oma kaardina
+(Shiva, Ganesha, Lakshmi, Saraswati, Kali,
+Krishna, Rama ja Vishnu; Surya, Durga, Hanuman,
+Ayyappa, Kartikeya, Parvati, Ganga ja Tulsi;
+Gayatri, Narasimha, Bhairava, Shani, Chandra,
+Tara, Tripura ja Radha; Sita, Yamuna, Santoshi,
+Vaishno, Baglamukhi, Matangi, Kamala ja
+Chhinnamasta). Pingla on Maharashtra rändav
+ennustaja-jutlustaja, kes tuleb enne koitu ukse
+ette, kaelas kaurite kee, kaasas jumaluse
+kujutis, keerutab daur-trummi „dugdug", laulab
+jumalate laule ja ütleb endeid ning õnnistusi;
+tuntud refrään Eknathi bharudist on „Pingla
+mahadwari boli bolto dekha" — „Pingla seisab
+suure ukse ees, kuula tema sõna". Pinglaid
+peetakse päikesevankri juhi Aruna esindajateks,
+seepärast tulevad nad enne päikesetõusu.
+Eraldi vana pingla-laulu ühegi selle jumaluse
+poole laialt tuntud ei ole ja kasutatud on
+lähedast bhajani, aarti või kirtani vormi —
+kaardil ja mängija pealkirjas ausalt öeldud.
+Durga kaardil on seos :maarja :hiiekivi enda
+Om Dum Durgayei Namah mantraga, Kamala kaart
+eristab Mahavidya Kamala ja odia Kamala Maa,
+Chhinnamasta kuju on selgitatud rahulikult
+sümbolina. Kõigil 32 uuel kaardil on
+kontrollitud mängija nimetatud inimlauljaga;
+AI-häälega ja nimetamata variandid jäeti
+kõrvale, ID-sid ei mõeldud välja.
+
+Laulumängijad kuuekümnenda laine järel: **1794
+manustatud mängijat** ja **251 mantrat kuulamislingiga**
+(lingiga kaartide arv ei kasvanud; kõigil 32 uuel
+mantral on kontrollitud mängija).
+
 Laulumängijad viiekümne üheksanda laine järel: **1762
 manustatud mängijat** ja **251 mantrat kuulamislingiga**
 (senised 248 pluss 3 uut lingiga kaarti viiekümne
@@ -1547,7 +1583,7 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 1762/2013 mantral on manustatud mängija; ülejäänud
+10. **Videote täitmine** — 1794/2045 mantral on manustatud mängija; ülejäänud
     251 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
