@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Neljakümne neljandas laines on kokku **1533 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast lainest;
+Neljakümne viiendas laines on kokku **1565 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„1533 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„1565 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -822,6 +822,30 @@ kindlat inimhäälega laulu ei leidnud — need jäid
 kuulamislingiga, ID-sid ei mõeldud välja; AI-häälega variandid
 jäeti kõrvale.
 
+Neljakümne viies laine lisas prarthana palvelaulud, igaüks oma
+kaardina (Shiva, Ganesha, Lakshmi, Saraswati, Kali, Krishna,
+Rama ja Vishnu; Surya, Durga, Hanuman, Ayyappa, Kartikeya,
+Parvati, Ganga ja Tulsi; Gayatri, Narasimha, Bhairava, Shani,
+Chandra, Tara, Tripura ja Radha; Sita, Yamuna, Santoshi,
+Vaishno, Baglamukhi, Matangi, Kamala ja Chhinnamasta).
+Prarthana on palvelaul: laulja pöördub jumaluse poole otse,
+paludes valgust, kaitset, rahu või lähedust, nagu räägiks
+ema või sõbraga. Mitme jumaluse puhul on kaardil ausalt
+öeldud, et üht kindlat vana eraldiseisvat prarthana-teost
+selle nime all laialt ei tunta ja kasutatud on tuntud
+palvelsalmi (nt Shiva Karacharanakritam, Ganesha Vakratunda,
+Saraswati Ya Kundendu, Rama Tulsidasi Shri Ramachandra
+Kripalu, Radha Narottama Dasa Prarthana-kogu laul).
+Mängijas kõlab prarthana enda laul või pealkirjas ausalt
+märgitud kogumik/lähedane vorm. Matangi kindlat
+inimhäälega laulu ei leidnud — see jäi kuulamislingiga,
+ID-d ei mõeldud välja; AI-häälega variandid jäeti kõrvale.
+
+Laulumängijad neljakümne viienda laine järel: **1342 manustatud
+mängijat** ja **223 mantrat kuulamislingiga** (senised 222 pluss 1
+uus lingiga kaart neljakümne viiendast lainest; 31 uuel mantral
+on kontrollitud mängija).
+
 Laulumängijad neljakümne neljanda laine järel: **1311 manustatud
 mängijat** ja **222 mantrat kuulamislingiga** (senised 219 pluss 3
 uut lingiga kaarti neljakümne neljandast lainest; 29 uuel mantral
@@ -1038,8 +1062,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 1311/1533 mantral on manustatud mängija; ülejäänud
-    222 juurde otsida kontrollitud
+10. **Videote täitmine** — 1342/1565 mantral on manustatud mängija; ülejäänud
+    223 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
