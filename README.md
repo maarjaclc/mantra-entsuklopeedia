@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kolmeteistkümnendas laines on kokku **483 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast lainest;
+Neljateistkümnendas laines on kokku **519 mantrat** — üle poole tee 1000+ sihist (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„483 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„519 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -176,6 +176,31 @@ Mookambika mantra jaap nimedega. Bilvamangala Krishna Karnamritam,
 Shamlaji Krishna, Taleju Bhawani ja Bali Tri Sandhya jäid kuulamislingiga,
 sest kontrollitud laulumängijat ei leitud.
 
+Neljateistkümnes laine lisas Pancha Kanya viis naist ülevaate ja igaühe
+kaardina (Ahalya, Draupadi, Kunti, Tara — Vali naine, Mandodari), Ashta
+Dikpala kaheksa ilmakaare valvurit ülevaate ja suundade kaupa (Indra ida,
+Agni kagu, Yama lõuna, Nirriti edel, Varuna lääs, Vayu loe, Kubera põhi,
+Ishana kirre), Sapta Sindhu seitsme jõe salmi ning Godavari, Narmada,
+Sindhu, Kaveri ja Saraswati jõe kaardid (Ganga ja Yamuna olid juba olemas),
+Ashta Siddhi kaheksa võimet ülevaate ja osadena (Anima, Mahima, Laghima,
+Garima, Prapti, Prakamya, Ishitva, Vashitva), Navagraha Stotrami
+algussalmiga, Pancha Mahabhuta viie elemendi gayatrid, Prithvi Mata
+maaema salmi, Rahu ja Ketu Gayatri (seemnemantrad olid juba olemas) ning
+Guru/Brihaspati 108 nime laulu. Ausalt on pealkirjas märgitud Kunti
+Stuti, Yama Ashtakam, Ishana palve ja Hanumani Ashtasiddhi lähedased
+vormid, Agni/Varuna/Vayu gayatri lähedased vormid, Nadi Stuti kogumiklaul
+Sindhu, Kaveri ja Saraswati kaartidel, Pancha Mahabhuta ja Navagraha
+Gayatri kogumikud ning Godavari bhajani AI abiga loodud muusika. Pancha
+Kanya ülevaade ja neli naist (Kunti välja arvatud), Dikpala ülevaade ja
+Nirriti ning kaheksa siddhi üksikkaarti jäid kuulamislingiga, sest
+kontrollitud laulumängijat ei leitud; lisaks sai senine Om Brim
+Brihaspataye Namaha kaart mängija.
+
+Laulumängijad neljateistkümnenda laine järel: **465 manustatud mängijat**
+ja **54 mantrat kuulamislingiga** (senised 40, millest üks täideti, pluss
+15 uut lingiga kaarti neljateistkümnendast lainest; 21 uuel mantral on
+kontrollitud mängija).
+
 Laulumängijad kolmeteistkümnenda laine järel: **443 manustatud mängijat** ja
 **40 mantrat kuulamislingiga** (senised 36 pluss Bilvamangala Krishna
 Karnamritam, Shamlaji Krishna, Taleju Bhawani ja Bali Tri Sandhya
@@ -244,8 +269,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 443/483 mantral on manustatud mängija; ülejäänud
-    40 juurde otsida kontrollitud
+10. **Videote täitmine** — 465/519 mantral on manustatud mängija; ülejäänud
+    54 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
