@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Seitsmendas laines on kokku **269 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast lainest;
+Kaheksandas laines on kokku **305 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„269 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„305 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -72,11 +72,24 @@ mängijaks Khadgamala kogumiklaul, Tvarital oma Gayatri salvestus) ning
 Sahasranama tuhande nime laulude algused (Vishnu, Lalita, Shiva — algussalm
 kaardil, täistekst laulus/allikas).
 
-Laulumängijad seitsmenda laine järel: **251 manustatud mängijat** ja **18 mantrat
-kuulamislingiga** (senised 15: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
+Kaheksas laine lisas Devi Mahatmyami osad algussalmiga (Argala, Keelaka,
+Devi Kavacham, Tantroktam Ratri Suktam, Aparajita ja Siddha Kunjika
+Stotram), Shiva vormid (Ardhanarishvara, Gangadhara, Chandrashekhara,
+Tripurantaka, Pashupati, Mahadeva), Krishna vormid (Bala Krishna,
+Venugopala, Vitthala/Panduranga, Jagannath, Srinathji, Guruvayurappan,
+Damodara, Madhusudana, Keshava), Rama vormid (Kodandarama, Pattabhirama)
+ning pühad paigad (Vrindavan, Badrinath, Dwarka, Puri, Ayodhya, Mathura,
+Haridwar, Kanchipuram, Kashi, Rishikesh, Prayagraj Triveni, Gaya Vishnupad,
+Pushkar). Tehniliselt näidatakse kaarte nüüd 60 kaupa ja „Näita rohkem
+mantrasid“ nupp toob järgmised, et leht mobiilis kiiresti avaneks; otsing,
+filtrid, lemmikud ja päeva mantra töötavad endiselt kogu kogumiku peal.
+
+Laulumängijad kaheksanda laine järel: **285 manustatud mängijat** ja **20 mantrat
+kuulamislingiga** (senised 18: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
 Devi Suktam, Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi,
-Sapta Nadi ja 8 kuumaja; uutest Jala, Pancha Bhoota ja Shiva
-Sahasranamam — kontrollitud lauluvideot ei leitud, ID-d ei mõeldud välja). Mõni kogumiklaul
+Sapta Nadi, 8 kuumaja, Jala, Pancha Bhoota ja Shiva Sahasranamam; uutest
+Gaya Vishnupad ja Pushkar Brahma — kontrollitud lauluvideot ei leitud,
+ID-d ei mõeldud välja). Mõni kogumiklaul
 (nt Dashavatara, Ashta Lakshmi stotram) on mängijaks mitmel kaardil, mille
 nimi laulus kõlab; pealkiri ütleb selle ausalt välja. Mängija ID-d on võetud ainult
 kontrollitud otsingutulemuste URL-idest. Mõni salvestus on sama jumaluse
@@ -88,7 +101,8 @@ kaardil ausalt nimetatud.
 
 - Päeva mantra (kuupäeva järgi vahelduv)
 - „Mida ma praegu vajan?“ valikud: kaitse, rahu, julgus, küllus, tarkus, hommik, õhtu
-- Otsing (sõna, tähendus, eesmärk) ja rühmafiltrid
+- Otsing (sõna, tähendus, eesmärk) ja rühmafiltrid; kaardid 60 kaupa,
+  „Näita rohkem mantrasid“ nupp toob järgmised (kiire avanemine mobiilis)
 - Kaardi avamine detailvaateks, seotud mantrate soovitused
 - Lemmikud südamenupuga (localStorage), mantra kopeerimine, jagamislink `#mantra-nimi`
 - Suur teksti režiim (localStorage)
@@ -122,8 +136,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 251/269 mantral on manustatud mängija; ülejäänud
-    18 juurde otsida kontrollitud
+10. **Videote täitmine** — 285/305 mantral on manustatud mängija; ülejäänud
+    20 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
