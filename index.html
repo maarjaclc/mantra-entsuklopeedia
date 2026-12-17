@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mantra entsüklopeedia — sanskriti mantrad, sõnad, hääldus ja laulud</title>
+<meta name="description" content="Sanskritikeelsed mantrad koos sõnade, häälduse, tähenduse, mõju, kasutamise, lugude ja laululinkidega.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ॐ</text></svg>">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="om" aria-hidden="true">ॐ</div>
+    <h1>Mantra entsüklopeedia</h1>
+    <p class="lead">Sanskritikeelsed mantrad koos laulude, sõnade ja hääldusega — iga mantra juures põhjalik seletus, mõju ja see, milleks seda kasutada.</p>
+    <p class="lead"><strong>Praegu entsüklopeedias: <span id="mantraTotal">…</span> mantrat</strong> — ja kogu kasvab lainetena edasi.</p>
+    <p class="lead">🎧 <strong>Lauluhäält ei ole vaja.</strong> Vajuta suurele ▶ nupule ja kuula — kuulamine, vaikne ümisemine või mõttes kordamine on samuti mantra kasutamine, sama päris kui valjusti laulmine.</p>
+    <div class="hero-actions">
+      <a class="btn gold" href="#mantrad">Sirvi mantrid</a>
+      <a class="btn ghost" href="#paeva-mantra">Päeva mantra</a>
+      <button class="btn ghost" id="largeTextBtn" type="button" aria-pressed="false">Suur tekst</button>
+    </div>
+    <p class="note-small">Häälduses: <strong>sh</strong> kõlab nagu š, <strong>ch</strong> nagu tš, <strong>j</strong> nagu dž, pikk täishäälik on märgitud kriipsuga (ā, ī, ū).</p>
+  </div>
+</header>
+
+<main>
+  <section id="paeva-mantra" class="section">
+    <h2>☀ Päeva mantra</h2>
+    <p class="section-lead">Iga päev tõuseb esile üks mantra. Kuula, loe tähendust ja laula kaasa omas rütmis.</p>
+    <div id="dailyMantra"></div>
+  </section>
+
+  <section class="section" id="vajadus">
+    <h2>Mida ma praegu vajan?</h2>
+    <p class="section-lead">Vali tunne või hetk — leht näitab sobivad mantrad.</p>
+    <div class="need-buttons" id="needButtons" role="group" aria-label="Vali vajadus"></div>
+  </section>
+
+  <section class="section" id="mantrad">
+    <h2>Mantrad</h2>
+    <div class="tools">
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input id="search" type="search" placeholder="Otsi sõna, tähendust või eesmärki… nt kaitse, Durga, rahu" aria-label="Otsi mantratest">
+      </label>
+      <button class="btn ghost dark" id="favToggle" type="button" aria-pressed="false">♥ Lemmikud</button>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Rühmafiltrid"></div>
+    <p id="resultCount" class="result-count" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Sellise otsinguga mantrat ei leidunud. Proovi teist sõna või vali rühm „Kõik“.</p>
+  </section>
+
+  <section class="section counter-section" id="loendur">
+    <h2>Muusika, loendur ja hingamisring</h2>
+    <p class="section-lead">Korda mantrat rahulikult. Vali eesmärk 9, 27 või 108 kordust ja vajuta iga korduse järel nuppu. Hingamisring aitab hoida ühtlast, rahulikku rütmi — hinga omas tempos.</p>
+    <div class="music-box">
+      <h3>🎵 Lisavõimalus: saateheli vaikseks ümisemiseks</h3>
+      <p>Põhiline on iga mantra juures olev suur ▶ mängijanupp — laul koos muusikaga mängib otse lehel ja sõnad on kuulamise ajal suurelt nähtaval. Kui soovid hoopis ise vaikselt ümiseda või mõttes korrata, aitab lehe enda tanpura-sarnane burdoon (Sa–Pa–Sa) pehme kellukese ja aeglase rütmipulsiga. See on lehe enda saateheli, mis sünnib sinu seadmes.</p>
+      <div class="music-controls">
+        <button class="btn gold" id="musicBtn" type="button" aria-pressed="false">▶ Esita burdooni</button>
+        <label>Helitugevus <input id="volume" type="range" min="0" max="100" value="55" aria-label="Helitugevus"></label>
+        <label class="check"><input id="pulseToggle" type="checkbox" checked> Rütmipulss</label>
+      </div>
+    </div>
+    <div class="counter-wrap">
+      <div class="breath-area">
+        <div class="breath-ring" id="breathRing"><span id="breathText">hinga</span></div>
+        <button class="btn ghost dark" id="breathBtn" type="button" aria-pressed="false">Käivita hingamisring</button>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number"><span id="count">0</span><span class="counter-goal"> / <span id="goalLabel">108</span></span></div>
+        <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+        <div class="goal-buttons" role="group" aria-label="Korduste eesmärk">
+          <button type="button" data-goal="9">9</button>
+          <button type="button" data-goal="27">27</button>
+          <button type="button" data-goal="108" class="active">108</button>
+        </div>
+        <button class="btn gold big" id="countBtn" type="button">+1 kordus</button>
+        <button class="btn ghost dark" id="resetBtn" type="button">Nulli</button>
+        <p id="counterMsg" class="counter-msg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="seemnehaaled">
+    <h2>Seemnehäälte sõnastik <span class="subtitle">(bīja)</span></h2>
+    <p class="section-lead">Seemnehääl on lühike püha silp, milles peitub mantra jõud nagu seemnes puu. Need silbid korduvad paljudes mantrates.</p>
+    <div id="bijaGrid" class="bija-grid"></div>
+  </section>
+
+  <section class="section about">
+    <h2>Kuidas seda lehte kasutada?</h2>
+    <ol>
+      <li>Vali mantra kas päeva mantra, vajaduse või otsingu kaudu.</li>
+      <li>Avage kaart ja lugege sõnad, hääldus ja tähendus läbi.</li>
+      <li>Vajutage suurele ▶ nupule ja kuulake laulu koos muusikaga. Lauluhäält ei ole vaja — kuulamine, vaikne ümisemine või mõttes kordamine on samuti mantra kasutamine.</li>
+      <li>Korrake mantrat 9, 27 või 108 korda loenduri abil.</li>
+      <li>Märkige lemmikud südamega — need jäävad sellesse seadmesse alles.</li>
+    </ol>
+    <p class="honest"><strong>Aus märkus:</strong> sanskriti traditsioonides on mantrid tuhandeid ja ühtset lõplikku nimekirja ei ole olemas — eri koolkonnad, templid ja õpetajad kannavad eri kogusid. See entsüklopeedia kasvab lainetena rühmade kaupa (jumalannad, Shiva, Vishnu ja Krishna, planeedimantrad, rahumantrad, guru-mantrad, pikemad stotrad ja teised), kuni kõik tuntud mantrad on koos. Mõju kirjeldused on antud traditsiooni ja lauljate kogemuse keeles — need ei ole lubadused, vaid teeviidad, mille järgi igaüks saab ise tunnetada, milline mantra teda kõnetab.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="om small" aria-hidden="true">ॐ</div>
+  <p>Mantra entsüklopeedia · koostatud armastusega</p>
+  <p class="signature">:maarja :hiiekivi</p>
+</footer>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-backdrop" data-close></div>
+  <article class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="Sulge">✕</button>
+    <div id="modalContent"></div>
+  </article>
+</div>
+
+<div id="toast" class="toast" hidden aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
