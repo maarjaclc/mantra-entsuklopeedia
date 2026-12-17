@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kahekümne kaheksandas laines on kokku **1018 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast lainest;
+Kahekümne üheksandas laines on kokku **1050 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„1018 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„1050 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -481,6 +481,31 @@ salvestus on AI abiga tehtud ja pealkirjas ausalt nimetatud).
 Pennari, Keni, Banase ja Bhadari kindlat laulu ei leidnud —
 need jäid kuulamislingiga, ID-sid ei mõeldud välja.
 
+Kahekümne üheksas laine lisas aarti-laulud igaüks oma kaardina
+(Om Jai Jagdish Hare, Jai Ganesh Deva, Om Jai Shiv Omkara,
+Jai Ambe Gauri, Jai Lakshmi Mata, Jai Saraswati Mata,
+Aarti Kunj Bihari, Jai Hanuman Gyan Gun Sagar, Om Jai Surya Bhagwan,
+Jai Kali Mata, Jai Durga Mata, Jai Parvati Mata, Om Jai Gange Mata,
+Om Jai Yamuna Mata, Jai Jai Tulsi Mata, Jai Santoshi Mata,
+Om Jai Vaishno Mata, Radha Rani Ki Aarti, Sita Ram Jai Sita Ram,
+Jai Krishna Aarti, Aarti Keeje Raghuvarji Ki, Narasimha Aarti,
+Varaha Roopam, Hari Vaman, Om Jai Parashudhari, Gautam Buddha Aarti,
+Chalo Kalki Dham, Matsya Avatar, Kurma Avatar,
+Sri Krishna Balaram Kirtan, Jai Jagannath ja Yei Oh Vitthale —
+igaühel aarti lugu, sõnade tähendus, mõju, kasutus ja kuulamisjuhis).
+Mängijas kõlab aarti enda laul või pealkirjas ausalt märgitud
+lähedane vorm (nt Saraswati ja Vitthala kaardil marathikeelne aarti,
+Durga kaardil Jai Ambe Gauri, Krishna kaardil Aarti Kunj Bihari,
+Varaha kaardil filmilaul, Kalki ja Vamana kaardil bhajan,
+Balarama kaardil Krishna-Balarama kirtan). Surya, Buddha ja Matsya
+kindlat nimetatud lauljaga salvestust ei leidnud (Buddha oma oli
+AI abiga tehtud) — need jäid kuulamislingiga, ID-sid ei mõeldud välja.
+
+Laulumängijad kahekümne üheksanda laine järel: **923 manustatud
+mängijat** ja **127 mantrat kuulamislingiga** (senised 124 pluss 3
+uut lingiga kaarti kahekümne üheksandast lainest; 29 uuel mantral
+on kontrollitud mängija).
+
 Laulumängijad kahekümne kaheksanda laine järel: **894 manustatud
 mängijat** ja **124 mantrat kuulamislingiga** (senised 120 pluss 4
 uut lingiga kaarti kahekümne kaheksandast lainest; 28 uuel mantral
@@ -617,8 +642,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 894/1018 mantral on manustatud mängija; ülejäänud
-    124 juurde otsida kontrollitud
+10. **Videote täitmine** — 923/1050 mantral on manustatud mängija; ülejäänud
+    127 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
