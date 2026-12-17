@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kuuendas laines on kokku **231 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast lainest;
+Seitsmendas laines on kokku **269 mantrat** (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - devanaagari kiri, transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„231 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„269 / 1000+ mantrat kogutud“ (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -62,12 +62,21 @@ pealkirjas ausalt märgitud), 5 Shakti Peetha jumalannat (Kamakhya, Kalighat
 Kali, Jwalamukhi, Vindhyavasini, Ambaji) ja 8 Ashta Bhairava vormi
 (Asitanga kuni Samhara).
 
-Laulumängijad kuuenda laine järel: **216 manustatud mängijat** ja **15 mantrat
-kuulamislingiga** (Om Gum Gurubhyo Namaha, Om Akashaya Namaha, Devi Suktam,
-Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi, Sapta Nadi,
-Ashwini, Purva Phalguni, Vishakha, Mula, Uttara Ashadha, Dhanishta,
-Purva Bhadrapada ja Uttara Bhadrapada kuumajad —
-kontrollitud lauluvideot ei leitud, ID-d ei mõeldud välja). Mõni kogumiklaul
+Seitsmes laine lisas 7 Sapta Matrika emajumalannat (Brahmi, Maheshwari,
+Kaumari, Vaishnavi, Varahi, Indrani, Chamunda), 10 piirkondlikku jumalannat
+(Meenakshi, Kamakshi, Vishalakshi, Padmavati, Mariamman, Tulja Bhavani,
+Saptashrungi, Mahalaxmi Ambabai, Ekvira, Yellamma), elemendid (Jala, Agni ja
+Pancha Bhoota viie elemendi seemnehääled; Prithvi, Vayu ja Akasha olid juba
+olemas), kõik 15 Nitya Devi tithi-jumalannat (Kameshvari kuni Chitra;
+mängijaks Khadgamala kogumiklaul, Tvarital oma Gayatri salvestus) ning
+Sahasranama tuhande nime laulude algused (Vishnu, Lalita, Shiva — algussalm
+kaardil, täistekst laulus/allikas).
+
+Laulumängijad seitsmenda laine järel: **251 manustatud mängijat** ja **18 mantrat
+kuulamislingiga** (senised 15: Om Gum Gurubhyo Namaha, Om Akashaya Namaha,
+Devi Suktam, Narayana Suktam, Om Brim Brihaspataye Namaha, Sapta Rishi,
+Sapta Nadi ja 8 kuumaja; uutest Jala, Pancha Bhoota ja Shiva
+Sahasranamam — kontrollitud lauluvideot ei leitud, ID-d ei mõeldud välja). Mõni kogumiklaul
 (nt Dashavatara, Ashta Lakshmi stotram) on mängijaks mitmel kaardil, mille
 nimi laulus kõlab; pealkiri ütleb selle ausalt välja. Mängija ID-d on võetud ainult
 kontrollitud otsingutulemuste URL-idest. Mõni salvestus on sama jumaluse
@@ -113,8 +122,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 216/231 mantral on manustatud mängija; ülejäänud
-    15 juurde otsida kontrollitud
+10. **Videote täitmine** — 251/269 mantral on manustatud mängija; ülejäänud
+    18 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
