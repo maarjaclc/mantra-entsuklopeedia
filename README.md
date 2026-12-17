@@ -5,7 +5,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 ## Sisu
 
-Kolmekümne viiendas laines on kokku **1245 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast lainest;
+Kolmekümne kuuendas laines on kokku **1277 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -40,7 +40,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„1245 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„1277 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -624,6 +624,35 @@ kogumik). Kartikeya, Shukra ja Omkara kindlat inimhäälega laulu
 ei leidnud — need jäid kuulamislingiga, ID-sid ei mõeldud välja;
 AI-häälega variandid jäeti kõrvale.
 
+Kolmekümne kuues laine lisas kavacham kaitserüü palved igaüks oma
+kaardina (Narayana, Shiva, Ganesha, Hanuman, Lakshmi, Saraswati,
+Kali ja Tara; Tripura, Bhairava, Kartikeya, Ayyappa, Surya,
+Chandra, Mangala ja Budha; Guru ehk Brihaspati, Shukra, Shani,
+Rahu, Ketu, Navagraha, Rudra ja Chandi; Gayatri, Omkara,
+Narasimha, Rama, Krishna, Durga Kubjika Tantra variant, Vishnu
+ja Devi Varaha Purana redaktsioon — viimased kaks ausalt
+eristatuna olemasolevatest Devi ja Durga kaartidest ning Chandi
+Saptashati Devi Kavachamina oma nime all). Mängijas kõlab
+kavachami enda laul või pealkirjas ausalt märgitud lähedane vorm
+või kogumik (Hanumani kõrval tantriline Panchamukhi vorm,
+Lakshmi kõrval kogumik umbes 27:42 kohalt, Ayyappa kõrval
+tamilikeelne albumisalvestus, Kali kõrval kiire esitus, mille
+tekstivariant võib erineda, Rama kõrval Rama Raksha Stotram,
+Devi Varaha redaktsiooni kõrval üldsalvestus, mille redaktsioon
+on kontrollimata). Omkara kaardil on aus märkus, et
+eraldiseisvat kanoonilist teksti ei leitud, ja salm on Bhagavad
+Gita Om-salm. Narayana, Tara, Tripura, Bhairava, Kartikeya,
+Surya, Chandra, Mangala, Budha, Shukra, Shani, Rahu, Ketu,
+Navagraha, Rudra, Gayatri, Omkara, Krishna, Durga variandi ja
+Vishnu kindlat inimhäälega muusikasalvestust ei leitud — need
+jäid kuulamislingiga, ID-sid ei mõeldud välja; AI-häälega
+variandid jäeti kõrvale.
+
+Laulumängijad kolmekümne kuuenda laine järel: **1108 manustatud
+mängijat** ja **169 mantrat kuulamislingiga** (senised 149 pluss 20
+uut lingiga kaarti kolmekümne kuuendast lainest; 12 uuel mantral
+on kontrollitud mängija).
+
 Laulumängijad kolmekümne viienda laine järel: **1096 manustatud
 mängijat** ja **149 mantrat kuulamislingiga** (senised 146 pluss 3
 uut lingiga kaarti kolmekümne viiendast lainest; 29 uuel mantral
@@ -795,8 +824,8 @@ kontrollitud video lisatakse `VIDEOS` kaardile slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 1096/1245 mantral on manustatud mängija; ülejäänud
-    149 juurde otsida kontrollitud
+10. **Videote täitmine** — 1108/1277 mantral on manustatud mängija; ülejäänud
+    169 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
