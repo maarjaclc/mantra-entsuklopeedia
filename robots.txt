@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mantra-entsuklopeedia.vercel.app/sitemap.xml
