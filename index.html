@@ -13,6 +13,10 @@
   <div class="hero-inner">
     <div class="om" aria-hidden="true">ॐ</div>
     <h1>Mantra entsüklopeedia</h1>
+    <div class="langbar" style="display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0;">
+      <span>🌐 Keel / Language / Язык:</span>
+      <span id="google_translate_element"></span>
+    </div>
     <p class="lead">Sanskritikeelsed mantrad koos laulude, sõnade ja hääldusega — iga mantra juures põhjalik seletus, mõju ja see, milleks seda kasutada.</p>
     <p class="lead"><strong><span id="mantraTotal">…</span> / 1000+ mantrat kogutud</strong> — entsüklopeedia kasvab lainetena, kuni kõik tuntud mantrad on koos. Neid on kokku tuhat või rohkemgi.</p>
     <div class="collection-progress" role="img" aria-label="Kogumiku edusamm tuhande mantra sihi poole"><div id="collectionBar"></div></div>
@@ -143,5 +147,16 @@
 <script src="data-16.js"></script>
 <script src="data-videos.js"></script>
 <script src="script.js"></script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'et',
+      includedLanguages: 'et,en,ru,de,fi,fr,es,uk,lv,lt,sv,pl,hi',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

@@ -13,6 +13,10 @@
   <div class="hero-inner">
     <div class="om" aria-hidden="true">ॐ</div>
     <h1>Jumalad ja jumalannad</h1>
+    <div class="langbar" style="display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0;">
+      <span>🌐 Keel / Language / Язык:</span>
+      <span id="google_translate_element"></span>
+    </div>
     <p class="lead">Kokkuvõte neist, kellele selle entsüklopeedia mantrad on pühendatud — kes nad on, milline on nende kuju ja lugu, mille eest nad hoolitsevad ja millal nende poole pöördutakse.</p>
     <p class="lead">Üks jumalus võib kanda paljusid nimesid ja kujusid ning üks lugu võib eri paikades kõlada veidi teisiti. Siin on antud traditsiooni üldtuntud jooned teeviidana mantra kuulamise kõrvale.</p>
     <div class="hero-actions">
@@ -129,5 +133,16 @@
   <p>Mantra entsüklopeedia · koostatud armastusega</p>
   <p class="signature">:maarja :hiiekivi</p>
 </footer>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'et',
+      includedLanguages: 'et,en,ru,de,fi,fr,es,uk,lv,lt,sv,pl,hi',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
