@@ -35,7 +35,9 @@ main{max-width:1120px;margin:0 auto;padding:10px 18px 60px}
 .chip{padding:8px 17px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--cream);cursor:pointer;font-family:inherit;font-size:.98rem}
 .chip:hover{border-color:var(--gold)}
 .chip.active{background:var(--gold);color:#2a1a05;font-weight:bold}
-.need-buttons .chip{padding:12px 22px;font-size:1.05rem}
+.need-buttons .chip{padding:14px 24px;font-size:1.12rem;min-height:52px}
+.topic-count{display:inline-block;background:rgba(232,184,75,.22);border-radius:999px;padding:1px 10px;margin-left:6px;font-size:.95rem;font-weight:bold}
+.chip.active .topic-count{background:rgba(42,26,5,.25)}
 .result-count{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
 .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:8px;position:relative}

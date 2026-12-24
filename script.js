@@ -23,10 +23,33 @@ const BIJA = [
 {seed:"Svaha",dev:"स्वाहा",pr:"Svaa-haa",meaning:"„Olgu nii“ — palve antakse tulele üle, nagu annetus leekidesse."}
 ];
 
-const NEEDS = [
-{key:"kaitse",label:"🛡 Kaitse"},{key:"rahu",label:"🕊 Rahu"},{key:"julgus",label:"🔥 Julgus"},
-{key:"küllus",label:"🌸 Küllus"},{key:"tarkus",label:"📚 Tarkus"},{key:"hommik",label:"☀ Hommik"},{key:"õhtu",label:"🌙 Õhtu"}
+/* Teemakaustad „Mida ma praegu vajan?“ — kuuluvus tuletatakse kaardi
+   olemasolevatest väljadest (needs, cats, t, use, effect, expl) märksõnade
+   järgi, andmefaile ümber kirjutamata. Üks mantra võib olla mitmes kaustas. */
+const TOPICS = [
+{key:"raha",label:"💰 Raha ja küllus",need:"küllus",re:/raha|rikkus|küllus|varandus|aare/,fields:["t","use","effect"]},
+{key:"ebaõigus",label:"⚖️ Ebaõiguse kaitse",re:/õiglus|ebaõig|vaenlas|koht|vaidlus|kurja vastu|deemon|asura|mahishasura/,fields:["t","use","effect"]},
+{key:"tervis",label:"🌿 Tervis ja paranemine",re:/tervis|paranem|haigus|valu|elujõud|pikk elu|pikaealis|keha|värskus|puhastum|tasakaal|hingamine/,fields:["t","use","effect"]},
+{key:"kaitse",label:"🛡 Kaitse",need:"kaitse"},
+{key:"rahu",label:"🕊 Rahu",need:"rahu"},
+{key:"julgus",label:"🔥 Julgus",need:"julgus"},
+{key:"tarkus",label:"📚 Tarkus ja õppimine",need:"tarkus",re:/õppim|teadm|mälu|eksam/,fields:["t","use","effect"]},
+{key:"armastus",label:"❤️ Armastus ja pere",re:/armastus|perekond|lapsed|abielu|sõprus|vanemad/,fields:["t","use","effect"]},
+{key:"kodu",label:"🏠 Kodu",re:/kodu kaitse|kodu rahu|kodu õnnistus|kodus|maja|lävepakk|kodu ja|kodu jaoks/,fields:["t","use","effect"]},
+{key:"uni",label:"🌙 Uni ja õhtu",need:"õhtu",re:/(^|[^a-zõäöü])uni([^a-zõäöü]|$)|une |õhtu|õhtune|magama/,fields:["t","use"]},
+{key:"hommik",label:"☀ Hommik",need:"hommik",re:/hommik|koit|päikesetõus/,fields:["t","use"]},
+{key:"algus",label:"🌱 Uus algus",re:/uus algus|uue algus|alguse õnnistus|takistuste eemaldamine|teekond|uus tee/,fields:["t","use","effect"]},
+{key:"tänu",label:"🙏 Tänulikkus",re:/tänu|tänulik/,fields:["t","use"]},
+{key:"lein",label:"🕯 Lein ja lahkumine",re:/lein|lahkumine|surm|esivanemad|mälestus|hüvastijätt|lahkunud/,fields:["t","use","effect","expl"]}
 ];
+MANTRAS.forEach(m=>{
+  m.topics = new Set(TOPICS.filter(tp =>
+    (tp.need && m.needs.includes(tp.need)) ||
+    (tp.re && tp.re.test(tp.fields.map(f=>m[f]||"").join(" ").toLowerCase()))
+  ).map(tp=>tp.key));
+});
+const TOPIC_COUNTS = {};
+TOPICS.forEach(tp=>{ TOPIC_COUNTS[tp.key]=MANTRAS.filter(m=>m.topics.has(tp.key)).length; });
 const CATS = ["Kõik","Jumalannad","Shiva","Vishnu/Krishna","Planeedid","Rahu","Kaitse","Küllus","Tarkus","Hommik"];
 
 let activeCat="Kõik", activeNeed=null, query="", favOnly=false;
@@ -88,7 +111,7 @@ function filtered(){
   return MANTRAS.filter(m=>{
     if(favOnly && !favorites.has(m.slug)) return false;
     if(activeCat!=="Kõik" && !m.cats.includes(activeCat)) return false;
-    if(activeNeed && !m.needs.includes(activeNeed)) return false;
+    if(activeNeed && !m.topics.has(activeNeed)) return false;
     if(query){
       const hay=(m.t+" "+m.g+" "+m.tr+" "+m.trans+" "+m.use+" "+m.effect+" "+m.expl+" "+m.cats.join(" ")+" "+m.needs.join(" ")).toLowerCase();
       if(!query.toLowerCase().split(/\s+/).every(w=>hay.includes(w))) return false;
@@ -165,7 +188,7 @@ function closeModal(){
 $("#mantraTotal").textContent=MANTRAS.length;
 $("#collectionBar").style.width=Math.min(100,MANTRAS.length/1000*100)+"%";
 $("#filters").innerHTML=CATS.map(c=>`<button type="button" class="chip" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
-$("#needButtons").innerHTML=NEEDS.map(n=>`<button type="button" class="chip" data-need="${esc(n.key)}">${esc(n.label)}</button>`).join("");
+$("#needButtons").innerHTML=TOPICS.map(tp=>`<button type="button" class="chip topic-chip" data-need="${esc(tp.key)}">${esc(tp.label)} <span class="topic-count">${TOPIC_COUNTS[tp.key]}</span></button>`).join("");
 $("#bijaGrid").innerHTML=BIJA.map(b=>`<div class="bija"><div class="seed">${esc(b.seed)} <span class="seed-dev">${esc(b.dev)}</span></div>
 <p class="pron">Hääldus: <strong>${esc(b.pr)}</strong></p><p>${esc(b.meaning)}</p></div>`).join("");
 
