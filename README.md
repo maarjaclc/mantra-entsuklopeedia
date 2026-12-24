@@ -1,7 +1,7 @@
 # Mantra entsüklopeedia
 
 Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
-`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-32.js`
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-33.js`
 (mantrad osadena) ja `data-videos.js` (kontrollitud videod).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
 
@@ -9,7 +9,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
 hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
-laadib failid järjekorras `data-1.js` … `data-32.js`, `data-videos.js` ja
+laadib failid järjekorras `data-1.js` … `data-33.js`, `data-videos.js` ja
 viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
 `window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
 jumalatest ja jumalannadest, kellele mantrad on pühendatud.
@@ -26,7 +26,7 @@ jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
 
 ## Sisu
 
-Kaheksakümne kuuendas laines on kokku **2952 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast lainest;
+Kaheksakümne seitsmendas laines on kokku **2988 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -61,7 +61,7 @@ Satyabhama), Vishnu avataarad ja jumalad (Narasimha, Hayagriva, Dhanvantari,
 Garuda, Matsya, Kurma, Varaha, Vamana, Parashurama) ning Kartikeya/Murugan,
 Ayyappa, Brahma, Vishvakarma, Kala Bhairava, Dakshinamurti, Nataraja,
 Brahmaarpanam toidupalve ja Vastu kodu mantra. Lehe päises on edusammunäitaja
-„2952 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
+„2988 / 1000+ mantrat kogutud" (arv uuendub lehel dünaamiliselt andmetest) koos ribaga.
 
 Neljas laine lisas Navadurga üheksa vormi (Shailaputri … Siddhidatri) ja
 Ashta Lakshmi kaheksa vormi (Adi … Vidya Lakshmi), Veda/pühad hümnid
@@ -1838,6 +1838,36 @@ kuulamislingiga** (senised 408 pluss 5 uut lingiga
 kaarti kaheksakümne kuuendast lainest; 31 uuel
 mantral on kontrollitud mängija).
 
+Kaheksakümne seitsmes laine lisas Prantsusmaa, Belgia, Hollandi ja
+Luksemburgi mantrad, palved ja pühad paigad (uues failis `data-33.js`):
+Prantsusmaa (Pariis Eiffeli torni ja Seine'iga, Notre-Dame ausalt iidse
+pühakojana, Montmartre ja Sacré-Cœur, Loire'i lossid, Mont Saint-Michel,
+Bretagne ja Saint-Malo bombarde/biniou traditsiooniga, Carnac kivid ausalt
+iidsete kividena, Bordeaux ja Dordogne, Toulouse roosa linn, Carcassonne,
+Provence ja Avignon, Marseille ja Nice, Korsika paghjella, Lyon ja
+Bourgogne, Alsace ja Strasbourg, Champagne ja Reims, Lille ja Pikardia,
+Auvergne ja Puy de Dôme, La Rochelle ja Île de Ré, Biarritz ja Baski maa,
+Püreneed Gavarnie'ga ja Lourdes ausalt, Alpid Chamonix' ja Mont Blanciga,
+chanson française ja Edith Piaf, musette akordion), Belgia (Brüssel
+Grand-Place ja Jacques Brel, Bruges ja Gent kanalitega, Antwerpen ja
+Leuven, Ardennes ja Dinant, Binche karneval), Holland (Amsterdami kanalid,
+Kinderdijki tuulikud, Giethoorn ja Volendam, Fryslân ja Groningen,
+Maastricht ja Limburg, Keukenhofi tulbid draaiorgeli ja kariljoniga) ning
+Luksemburg (Luksemburg linn, Vianden, Mullerthal, Echternach ausalt).
+Mängijas kõlab paiga, laulja või rahva enda laul muusika ja inimhäälega
+või pealkirjas ausalt märgitud lähedane vorm/kogumik; ID-d on kontrollitud
+täpsetest otsingutulemuste URL-idest ja helifaile lehele ei kopeerita.
+alpid-chamonix, musette-akordion ja binche-karneval jäid kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud — ID-sid ei mõeldud välja ja
+AI-häälega variandid jäeti kõrvale. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad kaheksakümne seitsmenda laine järel:
+**2572 manustatud mängijat** ja **416 mantrat
+kuulamislingiga** (senised 413 pluss 3 uut lingiga
+kaarti kaheksakümne seitsmendast lainest; 33 uuel
+mantral on kontrollitud mängija).
+
 Kaheksakümne neljas laine lisas Türgi, Kaukaasia ja Musta mere
 mantrad, palved ja pühad paigad (uues failis `data-30.js`): Istanbul
 ja Türgi linnad (Hagia Sophia ausalt iidse pühakojana, Sinine mošee,
@@ -2386,8 +2416,8 @@ uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 2539/2952 mantral on manustatud mängija; ülejäänud
-    413 juurde otsida kontrollitud
+10. **Videote täitmine** — 2572/2988 mantral on manustatud mängija; ülejäänud
+    416 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -2417,7 +2447,7 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
 **Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
-`data-1.js` … `data-32.js` ja `data-videos.js` failideks (igaüks alla
+`data-1.js` … `data-33.js` ja `data-videos.js` failideks (igaüks alla
 ~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
 kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
