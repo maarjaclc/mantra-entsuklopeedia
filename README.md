@@ -1,32 +1,35 @@
 # Mantra entsüklopeedia
 
 Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
-`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-60.js`
-(mantrad osadena) ja `data-videos.js` (kontrollitud videod).
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-160.js`
+(mantrad osadena) ning `data-videos-1.js` ja `data-videos-2.js`
+(kontrollitud videod osadena).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
 
 ## Failistruktuur ja avaldamine
 
 Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
 hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
-laadib failid järjekorras `data-1.js` … `data-60.js`, `data-videos.js` ja
+laadib failid järjekorras `data-1.js` … `data-160.js`,
+`data-videos-1.js`, `data-videos-2.js` ja
 viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
 `window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
 jumalatest ja jumalannadest, kellele mantrad on pühendatud.
 
 Tulevased lained: iga uus laine lisab **uue** `data-N.js` faili (järgmine
 number, alla ~750 KB; vajadusel mitu) ja lisab selle `index.html`
-laadimisjärjekorda enne `data-videos.js` faili — olemasolevaid andmefaile
-ei kasvatata. Uued videod lähevad `data-videos.js` faili; kui see kasvab
-üle ~750 KB, jagatakse see `data-videos-1.js`, `data-videos-2.js` jne
-osadeks. Avaldamisel saadetakse korraga ainult muudetud/uued failid
+laadimisjärjekorda enne videofaile — olemasolevaid andmefaile
+ei kasvatata. Uued videod lähevad viimasesse videofaili
+(`data-videos-2.js`); kui see kasvab üle ~750 KB, lisatakse
+`data-videos-3.js` jne osa ja see pannakse `index.html`
+laadimisjärjekorda. Avaldamisel saadetakse korraga ainult muudetud/uued failid
 (mitte kogu kausta), et päring jääks mahupiirist allapoole; esimesel
 jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
 `index.html` + `script.js` viimasena, et leht töötaks kogu ülemineku aja.
 
 ## Sisu
 
-Saja neljateistkümnendas laines on kokku **3961 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast + 36 saja viiendast + 37 saja kuuendast + 36 saja seitsmendast + 36 saja kaheksandast + 36 saja üheksandast + 36 saja kümnendast + 36 saja üheteistkümnendast + 36 saja kaheteistkümnendast + 36 saja kolmeteistkümnendast + 36 saja neljateistkümnendast lainest;
+Kahesaja neljateistkümnendas laines on kokku **7561 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast + 36 saja viiendast + 37 saja kuuendast + 36 saja seitsmendast + 36 saja kaheksandast + 36 saja üheksandast + 36 saja kümnendast + 36 saja üheteistkümnendast + 36 saja kaheteistkümnendast + 36 saja kolmeteistkümnendast + 36 saja neljateistkümnendast + 36 saja viieteistkümnendast + 36 saja kuueteistkümnendast + 36 saja seitsmeteistkümnendast + 36 saja kaheksateistkümnendast + 36 saja üheksateistkümnendast + 36 saja kahekümnendast + 36 saja kahekümne esimesest + 36 saja kahekümne teisest + 36 saja kahekümne kolmandast + 36 saja kahekümne neljandast + 36 saja kahekümne viiendast + 36 saja kahekümne kuuendast + 36 saja kahekümne seitsmendast + 36 saja kahekümne kaheksandast + 36 saja kahekümne üheksandast + 36 saja kolmekümnendast + 36 saja kolmekümne esimesest + 36 saja kolmekümne teisest + 36 saja kolmekümne kolmandast + 36 saja kolmekümne neljandast + 36 saja kolmekümne viiendast + 36 saja kolmekümne kuuendast + 36 saja kolmekümne seitsmendast + 36 saja kolmekümne kaheksandast + 36 saja kolmekümne üheksandast + 36 saja neljakümnendast + 36 saja neljakümne esimesest + 36 saja neljakümne teisest + 36 saja neljakümne kolmandast + 36 saja neljakümne neljandast + 36 saja neljakümne viiendast + 36 saja neljakümne kuuendast + 36 saja neljakümne seitsmendast + 36 saja neljakümne kaheksandast + 36 saja neljakümne üheksandast + 36 saja viiekümnendast + 36 saja viiekümne esimesest + 36 saja viiekümne teisest + 36 saja viiekümne kolmandast + 36 saja viiekümne neljandast + 36 saja viiekümne viiendast + 36 saja viiekümne kuuendast + 36 saja viiekümne seitsmendast + 36 saja viiekümne kaheksandast + 36 saja viiekümne üheksandast + 36 saja kuuekümnendast + 36 saja kuuekümne esimesest + 36 saja kuuekümne teisest + 36 saja kuuekümne kolmandast + 36 saja kuuekümne neljandast + 36 saja kuuekümne viiendast + 36 saja kuuekümne kuuendast + 36 saja kuuekümne seitsmendast + 36 saja kuuekümne kaheksandast + 36 saja kuuekümne üheksandast + 36 saja seitsmekümnendast + 36 saja seitsmekümne esimesest + 36 saja seitsmekümne teisest + 36 saja seitsmekümne kolmandast + 36 saja seitsmekümne neljandast + 36 saja seitsmekümne viiendast + 36 saja seitsmekümne kuuendast + 36 saja seitsmekümne seitsmendast + 36 saja seitsmekümne kaheksandast + 36 saja seitsmekümne üheksandast + 36 saja kaheksakümnendast + 36 saja kaheksakümne esimesest + 36 saja kaheksakümne teisest + 36 saja kaheksakümne kolmandast + 36 saja kaheksakümne neljandast + 36 saja kaheksakümne viiendast + 36 saja kaheksakümne kuuendast + 36 saja kaheksakümne seitsmendast + 36 saja kaheksakümne kaheksandast + 36 saja kaheksakümne üheksandast + 36 saja üheksakümnendast + 36 saja üheksakümne esimesest + 36 saja üheksakümne teisest + 36 saja üheksakümne kolmandast + 36 saja üheksakümne neljandast + 36 saja üheksakümne viiendast + 36 saja üheksakümne kuuendast + 36 saja üheksakümne seitsmendast + 36 saja üheksakümne kaheksandast + 36 saja üheksakümne üheksandast + 36 kahesajandast + 36 kahesaja esimesest + 36 kahesaja teisest + 36 kahesaja kolmandast + 36 kahesaja neljandast + 36 kahesaja viiendast + 36 kahesaja kuuendast + 36 kahesaja seitsmendast + 36 kahesaja kaheksandast + 36 kahesaja üheksandast + 36 kahesaja kümnendast + 36 kahesaja üheteistkümnendast + 36 kahesaja kaheteistkümnendast + 36 kahesaja kolmeteistkümnendast + 36 kahesaja neljateistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -2578,6 +2581,3121 @@ vola-vabanemine-rinavimochana, toe-rakimine-satyam-vada,
 kohtu-ameti-ees-dharma-rahulikkus;
 26 uuel kaardil on kontrollitud mängija).
 
+Saja viieteistkümnes laine jätkas hingamise, vaikuse ja sisemise
+teega sügavamalt (uues failis `data-61.js`): hingamine ja lukud
+(anuloma viloma eristatuna nadi shodhanast, sheetkari, surya ja
+chandra bhedana, ida, pingala ja sushumna, antara, bahya ja kevala
+kumbhaka ausalt ilma sundimiseta, mula, uddiyana, jalandhara ja
+maha bandha ausalt ainult kogenud õpetaja juures), sisemine tee
+(pratyahara, dharana, dhyana eristatuna jumaluste dhyana
+kaartidest, samadhi, antar mouna ausalt hilisema harjutusena,
+mauna, viveka, mumukshutva, shat sampat kuue varandusega —
+shama, dama, uparati, titiksha, shraddha, samadhana — ning
+titiksha eristatuna kshanti kaardist, shraddha Rigveda salmiga ja
+samadhana) ning Vedanta ja olekud (atma vichara, neti neti,
+sarvam khalvidam brahma, ekam sat, satyam jnanam anantam, sat
+chit ananda ausalt hilisema valemina, turiya, jagrat, svapna,
+sushupti, avastha traya Mandukya järgi ja chit). Olemasolevatest
+lähedastest kaartidest on uued ausalt eristatud; duplikaate ei ole.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja viieteistkümnenda laine järel:
+**3455 manustatud mängijat** ja **542 mantrat
+kuulamislingiga** (senised 538 pluss 4 uut lingiga kaarti
+saja viieteistkümnendast lainest — kevala-kumbhaka, maha-bandha,
+pratyahara-meeled-sisse, antar-mouna-sisemine-vaikus;
+32 uuel kaardil on kontrollitud mängija).
+
+Saja kuueteistkümnes laine jätkas Veda hümnide ja upanishadide
+salmidega sügavamalt (uues failis `data-62.js`): Rigveda jumalused
+(Mitra ja Varuna paarina, Daksha Adityana, Aditi emana, Diti ausalt,
+Kashyapa, Marutid, Vayu hümn, Apas veed, Sarama ja Panid,
+Vishvamitra ja jõed, Aksha Sukta täringulaul ausalt, Manduka Sukta
+konnad), Atharvaveda hümnid ja nägijad (Aranyani metsa hääl,
+Prithivi Sukta, Skambha, Ucchishta, Vratya, Brahmachari, Yama
+ausalt, Shraddha Sukta, Vasishtha, Bharadvaja, Atri ja Gritsamada
+hümnid) ning nägijad ja upanishadid (Vamadeva, Kanva, Angiras ja
+Bhrigu hümnid, Kaushitaki ja Maitri upanishad, Taittiriya
+Anandavalli, Chandogya Shandilya-vidya, Brihadaranyaka
+Madhu-vidya, Katha Nachiketa tuli, Mundaka kaks lindu, Kena yaksha
+lugu). Olemasolevatest lähedastest kaartidest on uued ausalt
+eristatud; duplikaate ei ole. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja kuueteistkümnenda laine järel:
+**3465 manustatud mängijat** ja **568 mantrat
+kuulamislingiga** (senised 542 pluss 26 uut lingiga kaarti
+saja kuueteistkümnendast lainest; 10 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Saja seitsmeteistkümnes laine lisas Bhagavad Gita, Ramayana ja
+Mahabharata salme sügavamalt (uues failis `data-63.js`): Gita
+karma yoga ja nishkama karma, sthitaprajna, loka sangraha,
+jnana yoga, dhyana yoga, bhakti yoga, vishvarupa ausalt, kala,
+kshetra-kshetrajna, guna traya, purushottama ja daivasura
+sampad ausalt koos shraddha traya'ga; Ramayana seitse kandat
+(Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha ja Uttara
+ausalt Sita looga väärikalt); Mahabharata parvad Adist
+Svargarohanani (Sabha Draupadi ebaõiglus ausalt väärikalt,
+Udyoga rahukatsed, Sauptika ja Mausala ausalt rahulikult,
+Stri lein väärikalt, Shanti rahu, Anushasana dana ja ahimsa,
+Ashvamedhika koos Ashramavasikaga, Mahaprasthanika ja
+Svargarohana legendina) ning Harivamsha. Duplikaate ei ole,
+olemasolevatest lähedastest kaartidest on uued ausalt eristatud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmeteistkümnenda laine järel:
+**3489 manustatud mängijat** ja **580 mantrat
+kuulamislingiga** (senised 568 pluss 12 uut lingiga kaarti
+saja seitsmeteistkümnendast lainest; 24 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Saja kaheksateistkümnes laine lisas puranasid ja upapuranasid
+sügavamalt (uues failis `data-64.js`): Mahapurana lood
+(Brahma Gautami Ganga, Padma Tulsi/Vrinda ausalt, Vishnu Dhruva,
+Shiva Arunachala, Bhagavata Gajendra, Narada Rukmangada ja
+Ekadashi, Markandeya Madalasa hällilaul, Agni deepa dana,
+Bhavishya Samba ja Surya ausalt, Brahmavaivarta Prakriti Devi,
+Linga Pashupata yoga, Varaha Nachiketa, Skanda Kashi Khanda,
+Vamana Bali dana, Kurma Ishvara Gita, Matsya manvantara,
+Garuda Preta Khanda ausalt rahulikult, Brahmanda Lalita
+Mahatmya), upapuranad (Sanatkumara, Narasimha, Brihannaradiya,
+Shiva Rahasya, Durvasa ausalt, Kapila, Varuna, Kalika Kamakhya,
+Maheshvara, Samba Surya, Saura, Parashara) ning teised puranad
+(Devi Bhagavata Himalaya Devi, Kalki ausalt tulevikuloona,
+Mudgala, Ganesha Krida Khanda, Vishnudharmottara, Brihaddharma).
+Üldülevaate kaartidest on uued lood ausalt eristatud, legend ja
+tekst on eristatud, duplikaate ei ole. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kaheksateistkümnenda laine järel:
+**3517 manustatud mängijat** ja **588 mantrat
+kuulamislingiga** (senised 580 pluss 8 uut lingiga kaarti
+saja kaheksateistkümnendast lainest — padma-purana-tulsi-vrinda-ausalt,
+varaha-purana-nachiketa, vamana-purana-bali-dana,
+garuda-purana-preta-khanda-ausalt, sanatkumara-upapurana,
+durvasa-upapurana-ausalt, kapila-upapurana ja varuna-upapurana;
+28 uuel kaardil on kontrollitud mängija — kindlat inimhäälega
+laulu ei leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Saja üheksateistkümnes laine lisas tantrad, agama ja Sri Vidya
+sügavamalt ausalt (uues failis `data-65.js`): Tantra ja Agama
+ülevaated ausalt, Shaiva Siddhanta, Kashmiri shaivism ja Trika,
+Spanda, Pratyabhijna, Kaula ausalt rahulikult, Krama, Kularnava,
+Mahanirvana, Rudrayamala, Brahmayamala, Todala ja Meru tantrad,
+Lakshmi Tantra, Pancharatra samhitad (Ahirbudhnya, Jayakhya,
+Paushkara, Sattvata, Parameshvara, Narada Pancharatra), Gopala
+Tapani, Krishna Upanishad ausalt, Tripura Tapani, Tripura, Devi,
+Kali ausalt, Tara, Sarasvati Rahasya, Saubhagya Lakshmi ja
+Bhavana upanishadid, Sri Chakra Navavarana ja osad (Bhupura,
+Bindu), Bala Tripurasundari lugu, Rajarajeshvari ja Tripura
+Bhairavi Sri Vidyas. Salajasi initsiatsiooni detaile ei ole välja
+mõeldud ega õpetatud; kaartides on ausalt kirjas, et osa
+õpetusest antakse õpetajalt. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja üheksateistkümnenda laine järel:
+**3540 manustatud mängijat** ja **601 mantrat
+kuulamislingiga** (senised 588 pluss 13 uut lingiga kaarti
+saja üheksateistkümnendast lainest — spanda-karika, pratyabhijna,
+kaula-traditsioon-ausalt, krama-traditsioon, kularnava-tantra,
+mahanirvana-tantra, rudrayamala-tantra, brahmayamala-tantra,
+todala-tantra, jayakhya-samhita, paushkara-samhita,
+sattvata-samhita ja parameshvara-samhita; 23 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Saja kahekümnes laine lisas budistlikud mantrad ja dharanid
+sügavamalt (uues failis `data-66.js`): dharani ülevaade,
+Ushnisha Vijaya, Mahapratisara, Maha Mayuri, Maha
+Sahasrapramardani, Maha Sitavati ja Maha Mantranusarini
+dharanid, Pancharaksha viis kaitset, Vajravarahi, Guhyasamaja
+(Mongoolia kaardist eristatuna), Mahakala budistliku kaitsjana
+(Shiva Mahakala ja Bernagcheni kaartidest eristatuna) ja Dorje
+Shugden ausalt neutraalselt, vaidlused ausalt kirjas ja poolt
+võtmata; budistlik Hayagriva (Vishnu Hayagriva kaartidest
+eristatuna), Amitayus, Bhaisajyaguru sinine valgus nimetusena
+traditsioonis ilma lubadusteta, Samantabhadra, Akshobhya,
+Ratnasambhava, Amoghasiddhi ja Vairocana ning Avatamsaka,
+Gandavyuha Sudhana teekonnaga, Lankavatara ja Vimalakirti
+suutrad; Surangama suutra ausalt päritoluvaidlusega,
+Nilakantha dharani, Karandavyuha ja Sukhavativyuha suutrad,
+Bhadracari Samantabhadra tõotus, seitsme osa palve, kolm
+varjupaika, neli mõõdamatut, Metta suutra, Anapanasati
+hingamine, Satipatthana neli alust ja kuus paramitat.
+Olemasolevatest kaartidest on uued ausalt eristatud; salajasi
+initsiatsiooni detaile ei õpetata. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja kahekümnenda laine järel:
+**3568 manustatud mängijat** ja **609 mantrat
+kuulamislingiga** (senised 601 pluss 8 uut lingiga kaarti
+saja kahekümnendast lainest — maha-sahasrapramardani-dharani,
+maha-sitavati-dharani, maha-mantranusarini-dharani,
+pancharaksha-viis-kaitset, amitayus-pika-elu-buddha,
+samantabhadra-budistlik, lankavatara-suutra ja
+vimalakirti-suutra; 28 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale).
+
+Saja kahekümne esimene laine lisas džainismi, sikhismi ja
+zoroastrismi sügavamalt ausalt (uues failis `data-67.js`):
+džainismist Logassa ehk Chauvisattho, viis tõotust igaüks oma
+kaardina (ahimsa, satya, asteya, brahmacharya, aparigraha),
+anekantavada ja syadvada mitme vaate õpetus, jiva ja ajiva,
+samvara ja nirjara, samayika ja pratikramana, Paryushana püha
+ja Das Lakshan Dharma kümme voorust (Navkar, viis
+Parameshthi rida ja kõik 24 tirthankarat olid juba olemas);
+sikhismist gurud Angadist Gobind Singhini igaüks oma kaardina
+(Guru Nanak, Mool Mantar, Japji, Anand ja Sukhmani Sahib olid
+juba olemas), Guru Granth Sahib igavese guruna, Khalsa ja
+Panj Pyare ning langar ja seva; zoroastrismist Ahura Mazda ja
+asha, kuus Amesha Spentat ning Vohu Manah, Asha Vahishta,
+Spenta Armaiti, Haurvatat ja Ameretat oma kaartidena, Anahita
+ja Aban Yasht, Mithra ja Mehr Yasht, Sraosha, fravashid,
+Ahunavar ja Ashem Vohu palved ning Zarathustra Gathad
+(Nowruz oli juba olemas). Algkiri on devanagari, gurmukhi või
+avesta kirjas; märtrilood ja paastumine on kirjutatud
+rahulikult traditsioonina, ajalugu ja legend ausalt
+eristatuna. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kahekümne esimese laine järel:
+**3583 manustatud mängijat** ja **630 mantrat
+kuulamislingiga** (senised 609 pluss 21 uut lingiga kaarti
+saja kahekümne esimesest lainest — logassa-chauvisattho,
+jain-ahimsa-vrata, jain-satya-vrata, jain-asteya-vrata,
+jain-brahmacharya-vrata, jain-aparigraha-vrata,
+anekantavada-syadvada, jiva-ajiva-jain, samvara-nirjara-jain,
+guru-hargobind, guru-har-rai, khalsa-panj-pyare, langar-seva,
+vohu-manah, asha-vahishta, spenta-armaiti,
+haurvatat-ameretat, anahita-aban-yasht, mithra-mehr-yasht,
+sraosha-yasht ja fravashi; 15 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Saja kahekümne teine laine lisas sufi, bahai ja teised maailma
+palvetraditsioonid ausalt (uues failis `data-68.js`): sufismist
+dhikri ülevaate, Allah Hu, La ilaha illallah, Subhanallah ja
+Alhamdulillah, Astaghfirullah, Hasbunallah ning nimed Ya Latif,
+Ya Rahman ja Ya Rahim, Ya Salam, Ya Nur, Ya Hayyu Ya Qayyum ja
+Ya Wadud; õpetajad Rabia al-Adawiyya, Hafiz, Ibn Arabi,
+al-Ghazali ja Abdul Qadir Gilani, ordud Chishti, Naqshbandi ja
+Mevlevi sema ning Bektashi ja Alevi semah (qawwali, Rumi Konya
+sema ja Ajmer Sharif olid juba olemas, duplikaate ei tehtud);
+bahai usust Bahaullah, Peidetud sõnad ja Allah-u-Abha; teistest
+traditsioonidest jeziidid, mandaealased, rastafari, Candomblé,
+Umbanda, Santería ehk Regla de Ocha, Vodou, Wicca ja
+druidism ning Balti omad: leedu Romuva, läti Dievturība ja
+eesti maausk hiiemetsa, allika ja ohvrikiviga. Traditsioonid on
+kirjutatud rahulikult rahvaste oma nimedega, ajalugu ja legend
+ausalt eristatuna, poliitiliste loosungiteta. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kahekümne teise laine järel:
+**3609 manustatud mängijat** ja **640 mantrat
+kuulamislingiga** (senised 630 pluss 10 uut lingiga kaarti
+saja kahekümne teisest lainest — astaghfirullah, hasbunallah,
+ya-latif, ya-rahman-ya-rahim, ya-salam, ya-nur, ya-wadud,
+rabia-al-adawiyya, al-ghazali ja mandaean-ausalt; 26 uuel
+kaardil on kontrollitud mängija — kindlat inimhäälega laulu
+ei leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Saja kahekümne kolmas laine lisas kristlikud, juudi ja islami
+palved ning laulud ausalt sügavamalt (uues failis `data-69.js`):
+kristlusest Jeesuse palve, Kyrie eleison, Gloria, Sanctus,
+Agnus Dei, Te Deum, Magnificat, Ave Maria, Salve Regina,
+Veni Creator Spiritus, Stabat Mater ja Taizé Ubi caritas;
+juudi traditsioonist Shema Yisrael, Amidah, Kaddish, Aleinu,
+Adon Olam, Modeh Ani, Mah Tovu, Hallel, shabbat-laulud,
+Havdalah, Kol Nidre ja niguni ülevaade; islamist Al-Fatiha,
+Ayat al-Kursi, Al-Ikhlas, Al-Falaq, An-Nas, Ya-Sin,
+Ar-Rahman, Al-Mulk, salawat, nasheedi ülevaade, adhan ja dua
+ülevaade (dhikri fraasid olid juba saja kahekümne teises
+laines olemas, duplikaate ei tehtud). Algkiri on vastavalt
+ladina, kreeka, heebrea või araabia kirjas; traditsioonid on
+kirjutatud rahulikult ja ausalt, ajalugu ja legend eristatuna,
+poliitiliste loosungiteta. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja kahekümne kolmanda laine järel:
+**3643 manustatud mängijat** ja **642 mantrat
+kuulamislingiga** (senised 640 pluss 2 uut lingiga kaarti
+saja kahekümne kolmandast lainest — amidah ja hallel;
+34 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale; Koraani kaartidel kõlab ausalt märgitud
+recitatsioon).
+
+
+
+Saja kahekümne neljas laine lisas India piirkonnad sügavamalt,
+mida veel ei olnud (uues failis `data-70.js`): Kashmirist
+Sharada Peeth, Himachalist Bijli Mahadev Kullus, Uttarakhandist
+Jageshwar, Haryanast Kurukshetra Brahma Sarovar, Punjabist
+Anandpur Sahib, Delhist Lootose tempel, Uttar Pradeshist
+Ayodhya Saryu aarti, Biharist Mithila Janaki Mandir,
+Jharkhandist Maluti templid, Lääne-Bengalist Belur Math,
+Odishast Dhauli Shanti Stupa, Chhattisgarhist Danteshwari
+Dantewadas, Madhya Pradeshist Sanchi stuupa, Rajasthanist
+Salasar Balaji, Gujaratist Ranni Kutch, Maharashtrast Shani
+Shingnapur, Goast Mangueshi tempel, Karnatakast Badami koopad,
+Keralast Sabarimala Ayyappa, Tamil Nadust Kapaleeshwarar
+Mylapore'is, Andhra Pradeshist Lepakshi Veerabhadra,
+Telanganast Yadadri Lakshmi Narasimha, Assamist Barpeta satra,
+Sikkimist Samdruptse, Arunachalist Dongi org, Nagalandist
+Khonoma ja naga morung, Manipurist Govindajee tempel,
+Mizoramist cheraw bambustants, Tripurast Unakoti,
+Meghalayast Mawphlangi püha mets ja elavad juuresillad,
+Andamanist Cellular Jail ausalt rahulikult, Lakshadweepist
+Kavaratti, Ladakhist Shanti Stupa Lehis ja Jammust Raghunath
+tempel. Kohalikud jumalannad ja jumalad, templid, jõed, mäed,
+pühad ja rahvalaulud on kirjutatud rahvaste oma nimedega,
+ajalugu ja legend ausalt eristatuna; olemasolevate
+piirkonnakaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja kahekümne viies laine lisas Nepali, Bhutani, Tiibeti ja
+Himaalaja sügavamalt, mida veel ei olnud (uues failis `data-71.js`):
+Nepalist Mustang ja Lo Manthang, Manangi org, Dolpo ja Shey
+Phoksundo järv, Rara järv Mugus, Tilicho järv, Khaptad,
+Panch Pokhari, Dudh Kunda Solus, Api mägi Darchulas, Makalu,
+Dhaulagiri ja Manaslu; Bhutanist Tamshing Lhakhang Bumthangis,
+Wangdue Phodrang Dzong, Trashigang Dzong, Mongari, Zhemgangi,
+Dagana, Tsirangi, Samtse ja Chhukha orud, Gasa Dzong, Laya küla
+ja Lunana org; Tiibetist ja Himaalajast Norbulingka Lhasas,
+Namtso ja Yamdroki järved, Gyantse Kumbum, Shigatse linn,
+Rongbuki klooster, Tingri org, Tsurphu, Mindrollingi ja
+Palpungi kloostrid ning Cho Oyu ja Shishapangma mäed.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate Himaalaja kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kahekümne kuues laine lisas Kagu-Aasia sügavamalt, mida veel
+ei olnud (uues failis `data-72.js`): Myanmarist Irrawaddy jõgi,
+Mrauk U, Sagaingi mäed ja Chini mäed; Taist Chao Phraya jõgi,
+Phi Ta Khon, Bun Bang Fai ning Asalha ja Khao Phansa; Laosest
+That Ing Hang, Bolaveni platoo ja Tad Fane, Nam Song ja Mekongi
+jõgi; Kambodžast Chol Chnam Thmay, Koh Ker, Phnom Kulen ja
+Sambor Prei Kuk; Vietnamist Ha Longi laht, Phong Nha koopad,
+Po Nagar ja Mekongi delta Can Tho; Indoneesiast Sumba Pasola,
+Banda saared, Baliemi org ja Mentawai saared; Malaisiast Hari
+Raya, Mulu koopad, Langkawi ja Pongal; Filipiinidelt Moriones,
+Pahiyas, Bohol Sokolaadimäed ja Batanes; Singapurist Deepavali,
+Bruneist Ulu Temburong ning Timor Lestest Cristo Rei ja Ramelau
+mägi. Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate Kagu-Aasia kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kahekümne seitsmes laine lisas Ida-Aasia sügavamalt, mida veel
+ei olnud (uues failis `data-73.js`): Hiinast Song Shan, põhja ja
+lõuna Heng Shan, Maijishan koopad, Dazu kiviraid, Leshani suur
+Buddha, Yangtze ja Huang He jõed, Qinghai järv, Xihu Läänejärv,
+Qingming ja Chongyang; Jaapanist Dewa Sanzan, Kinkaku-ji ja
+Ryoan-ji Kyotos, Dazaifu Tenmangu, Sumiyoshi Taisha, Kashima ja
+Atsuta Jingu, Suwa Taisha, Togakushi, Zenko-ji, Eiheiji ning
+Arashiyama ja Tenryu-ji; Koreast Gyeongju, Tongdosa, Songgwangsa,
+Beopjusa, Hwaeomsa, Jogyesa ja Seoraksan; Mongooliast Gobi kõrb,
+Khövsgöl järv ning Erdene Zuu ja Orkhoni org; Taiwanist Yushan
+ning Hong Kongi Tian Tan Buddha ja Macao A-Ma tempel koos.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate Ida-Aasia kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kahekümne kaheksas laine lisas Kesk-Aasia, Iraani, Afganistani
+ja Pakistani sügavamalt, mida veel ei olnud (uues failis
+`data-74.js`): Kasahstanist Almatõ, Astana ja Ishim, Balhaši järv,
+Araali meri ausalt, Taraz ja Šõmkent; Kirgistanist Biškek, Tian
+Shan, Karakol ja Narõn; Tadžikistanist Hudžand ja Panji jõgi;
+Türkmenistanist Köneürgenç ja Ašgabat; jõgedest Sõr-Darja,
+Amu-Darja ja Zeravšan ning Fergana org; Iraanist Teheran, Qom,
+Kerman ja Zagrodse mäed; Afganistanist Helmandi ja Kabuli jõed
+ning Hindu Kush; Pakistanist Karakoram ja K2, Nanga Parbat,
+Rakaposhi, Chitral, Gilgit ja Skardu, Karachi, Peshawar, Quetta
+ja Belutšistan, Gwadar ja Makran, Thari ja Cholistani kõrb.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kahekümne üheksas laine lisas Araabia maailma, Türgi,
+Kaukasuse ja Musta mere sügavamalt, mida veel ei olnud (uues
+failis `data-75.js`): Araabia maailmast Sanaa, Muscat, Doha,
+Baghdad, Erbil, Damaskus, Amman, Beirut, Jeruusalemm ausalt,
+Kairo, Luxor ja Marrakech; Türgist Ankara, Izmir, Bursa,
+Antalya, Trabzon, Mardin, Pamukkale, Efesos, Trooja ausalt,
+Bosporus, Ararat mägi ja Şanlıurfa; Kaukasusest Tbilisi,
+Mtskheta, Kazbegi, Svaneti, Jerevan, Geghard, Sevani järv,
+Bakuu, Şəki, Dagestan ning Must meri ja Kaspia meri.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümnes laine lisas Euroopa sügavamalt, mida veel ei
+olnud (uues failis `data-76.js`): Kreekast Thessaloniki ja
+Olympuse mägi; Albaaniast Tirana ja Shkodra; Montenegrost
+Podgorica ja Cetinje; Kosovo ausalt ja Pristina; Põhja-
+Makedooniast Bitola; Bulgaariast Sofia ja Veliko Tarnovo;
+Rumeeniast Bukarest ja Brașov; Slovakkiast Košice; Ungarist
+Debrecen; Šveitsist Genf; Saksamaalt Berliin ja München;
+Hollandist Rotterdam; Belgiast Brüssel; Luxembourg;
+Prantsusmaalt Pariis; Hispaaniast Sevilla; Itaaliast Rooma ja
+Veneetsia; Taanist Aarhus; Norrast Oslo; Rootsist Göteborg;
+Soomest Turku ja Tampere; Ahvenamaalt Mariehamn; Eestist
+Osmussaar, Vaindloo ausalt ja Võhandu jõgi; Lätist
+Daugavpils; Leedust Kaunas ja Klaipėda.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne esimene laine lisas Aafrika sügavamalt, mida veel ei
+olnud (uues failis `data-77.js`): jõed Sinine Niilus/Abbay, Valge
+Niilus/Bahr al-Jabal, Atbara, Omo, Awash, Jubba ja Shebelle, Benue,
+Kasai, Lualaba, Kunene, Limpopo, Orange/Gariep, Vaal, Kafue ja
+Ruvuma; järved Turkana, Tanganyika, Malawi/Nyasa ja Kivu; mäed
+Elgon, Kenya/Kirinyaga, Rwenzori/Margherita, Virunga vulkaanid,
+Simien, Toubkal/Atlas, Tibesti/Emi Koussi ja Nimba; Tugela juga,
+Luangwa org ja Kalahari kõrb; rahvad maasai, oromo, dinka, luba,
+herero ja himba ning san rahvad.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne teine laine lisas Ameerika sügavamalt, mida veel ei
+olnud (uues failis `data-78.js`): Põhja-Ameerika jõed ja järved
+Mackenzie/Deh Cho, Suur Orjajärv/Tu Nedhé, Suur Karujärv/Sahtú,
+Athabasca, Saskatchewan/Kisiskatchewan, Nelson/Kischi Sipi,
+Winnipeg järv, Columbia/Nch'i-Wana, Snake/Pikúunen, Missouri ja
+Yukon ning Denali mägi; rahvad oma nimedega Diné, Lakota,
+Tsalagi, Haudenosaunee, Anishinaabe, Nêhiyaw, Yup'ik, Tlingit,
+Haida, Nimiipuu, Hopi ja Rarámuri; Kesk- ja Lõuna-Ameerika jõed
+Usumacinta, Magdalena, Orinoco, Putumayo, Napo, Marañón, Ucayali,
+Madre de Dios, Paraná, São Francisco ja Xingu ning Aconcagua mägi.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne kolmas laine lisas Okeaania sügavamalt, mida veel ei
+olnud (uues failis `data-79.js`): Austraaliast Kakadu ja
+Bininj/Mungguy, Daintree ja Eastern Kuku Yalanji, Suur Vallrahu ja
+rannikurahvad, Murray jõgi ja Ngarrindjeri, takayna/Tarkine ja
+palawa, Kimberley ja Wunambal Gaambera, Pilbara ja
+Ngarluma/Yindjibarndi ning Torresi väina saared; Aotearoast
+Tongariro ja Ngāti Tūwharetoa, Aoraki ja Ngāi Tahu, Te Urewera ja
+Tūhoe ning Rēkohu/Chatham ja Moriori ausalt; Melaneesiast ja
+Mikroneesiast Mount Hagen sing-sing, Trobriand/Kiriwina ja
+Kilivila, Uus-Britannia ja Tolai, Bougainville ausalt, Vanua Levu
+ja iTaukei, Rotuma, Tanna kastom ausalt, Malaita ja Kwara'ae,
+Palau/Belau, Yap rai kiviraha, Pohnpei Nan Madol ja Bikini atoll
+ausalt; Polüneesiast Savai'i, Vava'u, Niue, Tokelau, Aitutaki,
+Mo'orea, Bora Bora, Raiatea Taputapuātea, Nuku Hiva, Hiva Oa,
+Rangiroa ja Moruroa ausalt.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatuna; olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne neljas laine lisas sanskriti sügavamalt Devi ja
+jumalannade uued vormid ja palved ning pühad jõed, mida veel ei
+olnud (uues failis `data-80.js`): jumalannad Jagaddhatri,
+Shakambhari, Bhramari, Kaushiki, Aparajita, Mangala Chandika,
+Sarvamangala, Shivaduti, Akilandeshwari, Abhirami, Sharada Devi
+Sringeris, Ugra Tara, Neela Saraswati, Raksha Kali, Bhudevi,
+Sridevi, Neeladevi ja Arundhati; jõed Sarada, Varaha, Gosthani,
+Champavathi, Bahuda, Mahendratanaya, Langulya, Wainganga, Wardha,
+Penganga, Manjira, Ghataprabha, Malaprabha, Vedavati, Hemavati,
+Kabini, Bhavani ja Kollidam. Ajalugu ja legend on ausalt
+eristatud, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne viies laine lisas Shiva, Vishnu ja nende vormide
+uued palved ja lood, mida veel ei olnud (uues failis
+`data-81.js`): Shiva vormid ja lood Virabhadra ja Daksha yajna,
+Kamadeva põletamine, Markandeya päästmine, Atmalinga Gokarnas,
+Sharabha, Nandi, Bhringi, Panchamukha, Ekadasha Rudra, Pancha
+Bhuta lingad, Gangadhara ja Parvati tapas; Vishnu sümbolid ja
+lood Garuda, Ananta Shesha, Sudarshana ketas, Panchajanya karp,
+Kaumodaki nui, Sharanga vibu, Nandaka mõõk, Kaustubha
+kalliskivi, Vaijayanti pärg, Gajendra päästmine, Ambarisha ja
+Durvasa ning Rantideva; Ramayana tegelased Ravana ausalt, Atikaya,
+Prahasta, Khara ja Dushana, Maricha kuldsest hirvest, Tataka,
+Kabandha, Sampati, Trijata, Guha, Anjana ning Lava ja Kusha.
+Ajalugu ja legend on ausalt eristatud, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Saja kolmekümne kuues laine lisas Krishna, Rama, Mahabharata ja
+Ramayana uued lood ja palved, mida veel ei olnud (uues failis
+`data-82.js`): Krishna lood Keshi, Vyomasura, Aristasura, Chanura
+ja Mushtika Mathura areenil ausalt, Shishupala, Dantavakra,
+Paundraka vale Vasudeva ausalt, Salva ja Saubha lendav linn,
+Ugrasena, Sandipani õpetaja, Muchukunda ja Kalayavana ning
+Dvaraka linn; Ramayana lood Sita svayamvara ja Shiva vibu,
+Parashurama ja Rama kohtumine, Atri ja Anusuya, Viradha,
+Sharabhanga, Sutikshna ja Agastya, Jatayu võitlus Ravanaga,
+Hanuman otsib Sitad Lankal, Ashoka salu, Lanka põlemine ausalt,
+Rama sild üle mere ning Sita tuleproov ausalt ebaõiglusena;
+Mahabharata lood Shantanu ja Ganga, Devavrata tõotus, Draupadi
+svayamvara, Indraprastha, Yudhishthira rajasuya, täringumäng ja
+Draupadi alandamine ausalt, Kichaka ja Draupadi ausalt, Karna ja
+Kunti kohtumine, Ghatotkacha ja Karna, Eklavya ja Drona ausalt,
+Khandava metsa põlemine ausalt ning Mahaprasthana ja
+Yudhishthira koer. Ajalugu ja legend on ausalt eristatud,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne seitsmes laine lisas pühakud, luuletajad ja
+lauljad — bhakti pühakute uued lood ja laulud, mida veel ei
+olnud (uues failis `data-83.js`): Maharashtra ja Põhja-India
+pühakud Eknath, Jnaneshwar Pasaydan palvega (olemasolevast
+Alandi kohakaardist ausalt eristatuna), Gorakhnath,
+Matsyendranath, Dadu Dayal, Swami Haridas, Sahajo Bai, Daya
+Bai, Sen Bhagat, Dhanna Bhagat, Soyarabai ja Gora Kumbhar;
+Savata Mali, Narhari Sonar, Premanand Bhatt, Jalaram Bapa,
+Gangasati, Kamalakanta, Bamakhepa, Salabega, Bhima Bhoi ning
+alvarid Poigai, Bhutath ja Pey; alvarid Thirumalisai,
+Thondaradippodi ja Thiruppan, Karaikkal Ammaiyar, Devara
+Dasimayya, Sripadaraja, Vijaya Dasa, Syama Sastri, Papanasam
+Sivan, Gopalakrishna Bharati, Bhadrachala Ramadas ja
+Melpathur Narayana Bhattathiri Narayaneeyamiga. Naised ja
+mehed eri piirkondadest, rahvad ja kastid oma nimedega,
+kasti ebaõiglus rahulikult välja öelduna, ajalugu ja legend
+ausalt eristatud, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne kaheksas laine lisas templid, pühad linnad ja
+palverännuteed Indias sügavamalt, mida veel ei olnud (uues
+failis `data-84.js`): Põhja-India Yamunotri, Gangotri,
+Hemkund Sahib, Panch Kedari üksiktemplid Rudranath,
+Kalpeshwar ja Madhyamaheshwar (olemasolevast Panch Kedari
+ülevaatekaardist ausalt eristatuna), Kasar Devi Almoras,
+Dhari Devi, Surkanda Devi, Kunjapuri Devi, Baijnath
+Uttarakhandis ja Chandrabadni Devi; Lääne- ja Kesk-India
+Khatu Shyam Ji, Jeen Mata, Tanot Mata, Ramdevra, Mehndipur
+Balaji, Kaila Devi, Sawariya Seth, Gogamedi, Shri Mahavirji,
+Charbhuja, Galta Ji ja Datia Pitambara Peeth; Lõuna-India
+Kanipakam Varasiddhi Vinayaka, Vijayawada Kanaka Durga,
+Mangalagiri Panakala Narasimha, Bhadrachalam Sita
+Ramachandra, Basara Gnana Saraswathi, Vemulawada
+Rajarajeshwara, Kaleshwaram, Jogulamba Alampur, Warangal
+Bhadrakali, Hanamkonda Tuhande samba tempel, Ramappa tempel
+ja Annavaram Satyanarayana. Ajalugu ja legend on ausalt
+eristatud, raskem ajalugu rahulikult, rahvad oma nimedega,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kolmekümne üheksas laine lisas Lõuna-India templid,
+pühad linnad ja traditsioonid sügavamalt, mida veel ei olnud
+(uues failis `data-85.js`): Tamil Nadu Srivilliputhur Andal
+(Andal Tiruppavai kaardist ausalt eristatuna kohakaardina),
+Thiruvannamalai Arunachaleswarar (Arunachala mäe ja Girivalami
+kaartidest eristatuna templina), Thiruparankundram Murugan,
+Alagar Koil Kallazhagar, Sankaranarayanar Koil, Nellaiappar
+Thirunelvelis, Courtallam Kutralanathar, Papanasam Agasthiyar
+(Papanasam Sivan helilooja kaardist eristatuna), Nagaraja
+Nagercoilis, Thiruvattar Adikesava, Kumbakonam Sarangapani ja
+Thiruvarur Thyagaraja; Kerala Padmanabhaswamy
+Thiruvananthapuramis (varakambri lugu rahulikult ja ausalt,
+avamata kambri lood legendina), Varkala Janardhana,
+Ambalapuzha Krishna, Haripad Subrahmanya, Chettikulangara
+Bhagavathy, Mannarasala Nagaraja, Thiruvalla Srivallabha,
+Chengannur Mahadeva, Aranmula Parthasarathy, Pandalam
+Ayyappa (Sabarimalast eristatuna lapsepõlvekoduna), Kalady
+Shankara ja Thrissur Vadakkunnathan; Mantralayam Raghavendra
+(mantra kaardist eristatuna kohakaardina), Kanchipuram
+Varadaraja ja Ekambareswarar, Thiruvanaikaval Jambukeshwarar,
+Thiruvaiyaru Panchanadeeswarar, Nagapattinam Soundararaja,
+Velankanni Maarja pühamu kristliku palverännupaigana ausalt
+ja austusega, Thiruchengode Ardhanareeswarar, Namakkal
+Anjaneyar, Kodumudi Magudeswarar, Karur Pasupatheswarar ja
+Vaikom Mahadeva (Vaikom satyagraha ja kasti ebaõiglus
+rahulikult välja öelduna). Ajalugu ja legend on ausalt
+eristatud, raskem ajalugu rahulikult, rahvad oma nimedega,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne esimene laine lisas pühad ja pühad päevad
+läbi aasta sügavamalt, mida veel ei olnud (uues failis
+`data-87.js`): uusaastapühad Gudi Padwa, Ugadi, Vishu,
+Baisakhi, Pohela Boishakh ja Puthandu; Jagannathi
+Ratha Yatra, Snana Yatra, Bahuda Yatra ja Hera Panchami
+ning Sitalasasthi ja Raja Parba Odishas; Tulsi Vivah,
+Dev Uthani ja Devshayani Ekadashi, Sankashti Chaturthi,
+Radha Ashtami, Vijaya Dashami, Jagadhatri, Manasa ja
+Vishwakarma Puja, Thaipusam, Aadi Perukku,
+Varalakshmi Vratam, Mahalaya Amavasya, Hartalika Teej
+ja Jitiya; ning Gajan ja Ambubachi Mela, Misingi
+Ali Ai Ligang, Garo ehk A'chiki Wangala, Pnari
+Behdienkhlam, Mizo Chapchar Kut, Bhutani Drukpa
+Tshechi, Labh Pancham ja Santhali Bandna. Ajalugu ja
+legend on ausalt eristatud, raskem ajalugu rahulikult,
+rahvad oma nimedega, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja neljakümne teine laine lisas looduse, jõed, mäed,
+metsad ja järved sügavamalt, mida veel ei olnud (uues
+failis `data-88.js`): järved Chilika, Bhimtal, Roopkund
+ausalt, Kedartal, Satopanth, Deoria Tal, Renuka, Prashar,
+Chandra Tal, Suraj Tal, Dodital ja Nachiketa Tal; metsad
+ja rahvuspargid Bhitarkanika, Gir, Bandhavgarh, Kanha,
+Tadoba, Nagarhole, Bandipur, Silent Valley, Eravikulam,
+Namdapha, Manas ja Simlipal; Himaalaja mäed ja liustikud
+Nanda Devi, Trisul, Chaukhamba, Neelkanth Garhwalis,
+Kamet, Dunagiri, Changabang, Shivling, Pindari liustik,
+Gangotri liustik Gaumukhiga (Gangotri templist ausalt
+eristatuna), Milam liustik ja Sunderdhunga. Ajalugu ja
+legend on ausalt eristatud, raskem ajalugu rahulikult,
+rahvad oma nimedega, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne kolmas laine lisas naised, emad, tüdrukud ja
+naisenergia traditsioonis sügavamalt, mida veel ei olnud (uues
+failis `data-89.js`): naisluuletajad ja õpetajad Akka Mahadevi,
+Avvaiyar, Ubhaya Bharati ja Mata Amritanandamayi; kuningannad ja
+naised ajaloos Lakshmibai Jhansist, Ahilyabai Holkar, Jijabai,
+Savitribai Phule, Rani Durgavati, Kittur Chennamma, Velu Nachiyar
+ja Jhalkaribai; tüdrukute, naiste ja emade pühad Kanya Puja,
+Bathukamma, Bonalu, Gangamma Jatara, Gangaur, Madhushravani,
+Khudurukuni Osha ja Kumar Purnima; pere õnnistused Simantonnayana,
+Jatakarma, Annaprashana ja Grihalakshmi; naisenergia ja vanad
+naised Prakriti, Vak Ambhrini, Vishpala, Mudgalani, Indrani/Sachi,
+Sinivali, Ila, Devahuti, Kadru ja Vinata, Surasa ning ausalt
+Surpanakha ja Manthara. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu rahulikult, rahvad oma nimedega, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja neljakümne neljas laine lisas eluolukorrad ja igapäevaelu
+sügavamalt, mida veel ei olnud (uues failis `data-90.js`): elu
+etapid ja pere — lapse nimepanek Namakarana, esimene juukselõikus
+Mundan tavana, esimeste tähtede õppimine Vidyarambha, püha niit
+Upanayana koos ausa märkusega ajaloolisest piirangust, pulma
+seitse sammu Saptapadi, pereelu Grihastha, metsa etapp
+Vanaprastha, lahtiütlemine Sannyasa, esivanemate vesi Pitru
+Tarpana, õnnistuspäev Punyaha, viimane hüvastijätt Antyeshti ja
+ärkamine enne koitu Brahma Muhurta; töö, raha ja aus elu — aus
+kauplemine Vyapara, säästmine Dhana Sanchaya, mõõdukas
+kulutamine Vyaya, tööinimese väärikus Shramika, teenimine
+Sevaka, juhi vastutus Netritva, kogukonna koosolek Sabha,
+tunnistaja tõde Sakshi, vanne Shapatha, rahu tegemine Sandhi,
+võõrsil elamine Pravasa ja kannatlik ootamine Pratiksha;
+sisemine elu ja tunded — rahulolu Santosha, viha jahutamine
+Krodha, ahnuse lahtilaskmine Lobha, kiindumuse pehmendamine
+Moha, uhkuse pehmendamine Ahankara, kadeduse vabastamine
+Irshya, hirmu öö Bhaya, pettumus Nirasha, lootus Asha,
+lahkusolek Viyoga, taaskohtumine Milana ja vaikuse päev Mauna.
+Ajalugu ja legend on ausalt eristatud, raskem ajalugu rahulikult,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne viies laine lisas hingamise, vaikuse ja sisemise
+tee sügavamalt, mida veel ei olnud (uues failis `data-91.js`):
+viis praanat ja naadid — praana, apaana, samaana, udaana ja
+vyaana eluhingused Prashna upanishadi õpetuses, ida kuu tee,
+pingala päikese tee, sushumna keskmine vaikne tee ning gandhari,
+hastijihva, saraswati ja shankhini naadid nimekirjade
+erinevust ausalt märkides; viis koshat ja sisemine meel —
+annamaya, praanamaya, manomaya, vijnanamaya ja aanandamaya
+kihid Taittiriya upanishadist (ausalt: ka õndsuse kiht on
+kiht, mitte lõpp), antahkarana nelja osaga, manas, buddhi,
+chitta ja ahamkara sisemise meele osana ning sattva ja rajas
+omadused; omadused, hingamise rütmid ja pilgu vaikus — tamas
+puhkuse ja une vajadusena, dirgha kolmeosaline täishhingamine,
+sama vritti võrdne rütm, vishama vritti erinev rütm, sahita
+kumbhaka ausalt kogenud õpetajaga, trataka, shambhavi ja
+shanmukhi mudrad, nasikagra ja bhrumadhya pilgud, samyama ning
+nirbija samadhi seemneta vaikus. Ajalugu ja legend on ausalt
+eristatud, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne kuues laine lisas Veda hümnid ja Upanishadide
+salmid sügavamalt, mida veel ei olnud (uues failis `data-92.js`):
+Rigveda hümnid — Keshin pikajuukseline tuule rändaja,
+Indra ja Vritra vete vabastamine, Vishnu kolm sammu,
+Agni Jatavedas, Ashvinid koidiku kaksikud, Ribhud osavad
+vennad, Dyava-Prithivi taevas ja maa, Rodasi, Danastuti
+andmise kiitus, Suparna kaunistiibne, Rakshas-hümn Agni
+kaitseks ausalt vägivalda ülistamata ja Surya hümn;
+Yajurveda, Samaveda ja Atharvaveda — Sri Rudram Chamakam
+Namakamist ausalt eristatuna, Agnihotra hommikune tuleohver,
+Darsha-Purnamasa kuuohvrid, Soma yajna ülevaade, Brihat ja
+Vamadevya samanid, Rohita punase päikese hümn, Ayus pika elu
+palve ilma lubadusteta, unehümn, Dyavaprithivi maa ja taeva
+paar, Vaishvanara vidya ja Abhaya hirmutuse palve, salajasi
+talitusdetaile õpetamata; Upanishadide salmid ja lood —
+Satyakama Jabala tõe rääkimine, Raikva vankri all, Shvetaketu
+ja sool vees, Bhrigu Varuni, Nachiketa kolm soovi, Mundaka
+Om vibu ja nool, Katha keha vanker, Isha lahtiütlemine,
+Shvetashvatara ämblikuvõrk, Katha hea ja meeldiv, Mundaka
+kaks teadmist ning Indra ja Virochana peegelpilt. Ajalugu ja
+legend on ausalt eristatud, olemasolevate kaartidega
+duplikaate ei tehtud (Maitreyi, Gargi, Kena Yaksha ja Apala
+olid juba olemas, asendati uute nurkadega). Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne seitsmes laine lisas Bhagavad Gita, Ramayana
+ja Mahabharata salmid ja stseenid sügavamalt, mida veel ei
+olnud (uues failis `data-93.js`): Gita salmid 2.11, 2.23,
+2.41, 3.27, 4.11, 5.10, 6.6, 6.35, 7.7, 8.7, 10.41 ja
+13.27; Ramayana stseenid — Vishvamitra ja Tataka ausalt,
+Ahalya vabanemine, Shiva vibu murdmine, Rama tõotus metsa
+minna, Bharata ja padukad, Chitrakooti erakla, Panchavati
+ja Shurpanakha ausalt, Sita röövimine, Hanuman annab Sitale
+sõrmuse, ookeani ületus ja Setu sild, Mandodari nõu
+Ravanale ning Rama kroonimine; Mahabharata stseenid —
+Yayati, Devayani ja Sharmishtha ausalt, Dushyanta ja
+Shakuntala, Nala ja Damayanti, Savitri ja Satyavan, Vidura
+niti, Kunti ja Karna sünni saladus ausalt, Draupadi
+tõotus, Arjuna Brihannala tantsuõpetajana, Krishna
+vishvarupa saalis, Bhishma noolevoodil, Draupadi ja Krishna
+sõprus ning Yudhishthira valitsemine pärast sõda. Ajalugu
+ja legend on ausalt eristatud, ebaõiglus rahulikult välja
+öeldud, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja neljakümne kaheksas laine lisas Puranad ja Upapuranad
+sügavamalt, mida veel ei olnud (uues failis `data-94.js`):
+Bhagavata lood — Jada Bharata ja Rahugana, Chitraketu ja
+Narada, Vritrasura ja Indra ning Mohini amrita jagamine;
+Vishnu Purana — Khatvanga ja Sagara pojad Bhagirathaga;
+Markandeya Purana — Harishchandra ausalt ja Alarka; Brahma
+Purana Indradyumna ja Jagannath; Padma Purana Shankhachuda
+ja Tulsi ausalt; Shiva Purana — linga algus Brahma ja
+Vishnu vaidlusest ning Ganesha sünd ausalt; Devi Bhagavata
+Devi Gita ja Janaka; Brahmavaivarta Ganesha sünd ja Shani
+pilk; Skanda Purana Prabhasa Somnath, Reva Narmada ja
+Avantya Ujjain; Agni Purana templi ehituse traditsioon
+ülevaatena; Garuda Purana Yama ja dharma ausalt; Narada
+Purana Mohini Ekadashi; Bhavishya Purana Konark; Kurma
+Purana Vyasa Gita; Matsya Purana Savitri; Kalika Purana
+Shiva ja Parvati pulm; Upapuranad — Adi, Bhargava, Devi,
+Mahabhagavata, Shiva Dharma, Shiva Dharmottara, Nandi,
+Ekamra Bhubaneswar, Nilamata Kashmir, Pashupati Kathmandu,
+Kriyayoga Sara ja Vasishtha. Ajalugu ja legend on ausalt
+eristatud, ebaõiglus rahulikult välja öeldud, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Saja neljakümne üheksas laine lisas Tantrad, Agama ja Sri Vidya
+sügavamalt ausalt, mida veel ei olnud (uues failis `data-95.js`):
+Shaiva tantra ja aagama — Vijñāna Bhairava Tantra 112 dhāraṇā
+ülevaatena, Shiva Sutrad ja Vasugupta, Tantraloka ja
+Abhinavagupta, Malini Vijayottara, Svacchanda ja Netra Tantra
+ning Shaiva Siddhanta aagamad Mrigendra, Raurava, Kamika,
+Karana, Suprabheda ja Ajita; Shakta ja Sri Vidya — kõne neli
+tasandit Parā kuni Vaikharī, Mātṛkā tähed jumalannadena
+(Sapta Matrikast eristatuna), Kadi, Hadi ja Sadi vidya liinid
+ülevaatena, Kalikula ja Shrikula, Kubjika ja Gandharva Tantra,
+Prapanchasara, Sharada Tilaka, Nityashodashikarnava, Yogini
+Hridaya, Tripura Rahasya ja Bhaskararaya; Vaishnava aagama ja
+mõisted — Vaikhanasa Agama, Pancharatra vyuha, Ishvara, Padma
+(Padma Puranast eristatuna), Sanatkumara, Vishvaksena ja
+Hayashirsha samhitad ning diksha, nyasa, mantra shastra
+(bija, kilaka, argala), dakshinachara ja vamachara ning
+panchamakara ausalt ja rahulikult. Salajasi pühitsusdetaile ei
+õpetata ega mõelda välja — kaart ütleb ausalt, et osa
+õpetusest antakse õpetaja käest ja kuulub traditsiooni enda
+juurde; siin on avalik ülevaade, ajalugu ja kuulamine.
+Ajalugu ja legend on ausalt eristatud, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Saja viiekümnes laine lisas budistlikud mantrad ja dharanid
+sügavamalt, mida veel ei olnud (uues failis `data-96.js`):
+dharanid, jumalannad ja bodhisattvad — Vasudhara, Marici,
+Parnasabari, Janguli, Grahamatrika, Hariti ausalt,
+Akashagarbha, Mahasthamaprapta, Candraprabha, Suryaprabha,
+Bhrikuti ja Amoghapasha Avalokiteshvara (tuhatkätelisest
+Chenrezigist ja Nilakanthast eristatuna); suutrad ja õpetajad —
+Lalitavistara, Suvarnaprabhasa, Astasahasrika Prajnaparamita,
+Mahaparinirvana suutra, Ullambana, Shantideva ja
+Bodhicaryavatara, Asanga ja Vasubandhu, Chandrakirti, Aryadeva,
+Kamalashila, Dharmakirti ning Tilopa ja Saraha (Marpa ja Naropa
+olid juba Mongoolia kaartidena olemas, seega asendati need
+Kamalashila ja Dharmakirtiga); teekond, harjutus ja sümbolid —
+neli aadlikku tõde, aadlik kaheksaosaline tee,
+pratityasamutpada, viis skandhat, kolm tunnust, seitse
+virgumistegurit, kümme bhumit, trikaya, ashtamangala, lojong ja
+tonglen, mahamudra ülevaade ning ngondro ülevaade. Salajasi
+pühitsusdetaile ei õpetata ega mõelda välja — kaart ütleb
+ausalt, et osa õpetusest antakse õpetaja käest ja kuulub
+traditsiooni enda juurde; siin on avalik ülevaade, ajalugu ja
+kuulamine. Ajalugu ja legend on ausalt eristatud,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne esimene laine lisas jainismi, sikhismi ja
+zoroastrismi sügavamalt ausalt, mida veel ei olnud (uues
+failis `data-97.js`): jainism — Uvasaggaharam Parshvanatha
+kaitsehümn, Bhaktamar stotra, Kalyan Mandir stotra, Micchami
+Dukkadam andestuse sõnad, Samvatsari aasta suur andestuspäev,
+Kayotsarga, Sallekhana ausalt ja rahulikult (vaidlused ausalt,
+kaart teadmiseks, mitte järeletegemiseks), Shikharji,
+Digambara ja Shvetambara ausalt (naiste vabanemise erinevus
+ebaõiglusena välja öeldud), jain munkade ja nunnade elu, jain
+toit ja ahimsa köögis ning Trishala, Mahavira ema; sikhism —
+Asa di Var, Jaap Sahib, Tav Prasad Savaiye, Salok Mahalla 9,
+Raagmala ja aus vaidlus selle üle, Harmandir Sahib
+Kuldtempel, Akal Takht, kolm sammast (Naam japo, kirat karo,
+vand chakko), Sarbat da bhala, Khanda ja Nishan Sahib, Panj
+Kakar viis K-d ausalt ülevaatena ning sikh'i naised Mata
+Khivi ja Mai Bhago; zoroastrism — Humata, Hukhta, Hvarshta,
+Yenghe Hatam, Kem Na Mazda, Hormazd Yasht, Tir Yasht ja
+Tishtrya vihma täht, Bahram Yasht ja Verethragna, Ashi Yasht,
+Atar püha tuli ja Yazd Atash Behram, Sudreh ja Kusti,
+Gahambar pühad, Sadeh tulepüha ning Saoshyant ja
+Frashokereti maailma uuenemine. Salajasi pühitsusdetaile ei
+õpetata ega mõelda välja — kaart ütleb ausalt, et osa
+õpetusest antakse õpetaja käest ja kuulub traditsiooni enda
+juurde; siin on avalik ülevaade, ajalugu ja kuulamine.
+Ajalugu ja legend on ausalt eristatud, rahvad oma nimedega,
+olemasolevate kaartidega duplikaate ei tehtud (Navkar,
+Palitana, Paryushana, Anandpur Sahib, Hemkund Sahib ja Nowruz
+olid juba olemas). Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Saja viiekümne teine laine lisas sufi, Bahai ja teised maailma
+palvetraditsioonid ausalt sügavamalt, mida veel ei olnud (uues
+failis `data-98.js`): sufi pühakud ja luuletajad — Shams
+Tabrizi, Yunus Emre, Attari Lindude konverents, Mansur
+al-Hallaj ja Ana al-Haqq ausalt (hukkamine ebaõiglusena välja
+öeldud), Bayazid Bastami, Junayd Bagdadist, Hasan al-Basri,
+Ibrahim ibn Adham, Fatima Nishapurist, Sultan Bahu, Sachal
+Sarmast ja Waris Shahi Heer; sufi ordud ja kuulamine —
+Suhrawardi, Shadhili, Rifa'i, Khalwati ja Jerrahi ord ning
+qawwali ja sama kuulamine Mevlevi sema'st eristatuna; Bahai —
+Báb ausalt (tagakiusamine ja hukkamine rahulikult),
+'Abdu'l-Bahá, Kitáb-i-Aqdas, Kitáb-i-Íqán, Seitsme oru,
+Ridváni püha, Bahai Naw-Rúz pärsia Nowruzist eristatuna,
+Ayyám-i-Há, üheksateistkümne päeva püha, Mashriqu'l-Adhkár,
+raskuste kõrvaldaja palve ja Ahmadi tahvel; teised
+traditsioonid — Cao Đài ja Hòa Hảo Vietnamist (tagakiusamise
+ajalugu rahulikult), Tenrikyo ja Konkōkyō Jaapanist
+(Nakayama Miki naisõpetajana ausalt), kveekerite vaikne
+palvus ja shakerite laulud (naised ja mehed võrdselt ausalt).
+Salajasi pühitsusdetaile ei õpetata ega mõelda välja — kaart
+ütleb ausalt, et osa õpetusest antakse õpetaja käest ja
+kuulub traditsiooni enda juurde; siin on avalik ülevaade,
+ajalugu ja kuulamine. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, olemasolevate kaartidega duplikaate ei
+tehtud (Rumi, Bulleh Shah, Shah Abdul Latif, Chishti,
+Naqshbandi, Mevlevi sema, Bektashi semah, Bahá'u'lláh,
+Peidetud sõnad ja Alláh-u-Abhá olid juba olemas). Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne kolmas laine lisas kristlikud, juudi ja islami
+palved ja laulud ausalt sügavamalt, mida veel ei olnud (uues
+failis `data-99.js`): kristlikud — Meie Isa palve ehk Pater
+Noster, Psalm 23 ja Psalm 121, Õndsakskiitmised, Benedictus,
+Nunc Dimittis, Trisagion, Assisi Fransiscuse Päikeselaul,
+Hildegard von Bingeni laulud, Amazing Grace ausalt (John
+Newtoni orjalaeva-kapteni minevik, kahetsus ja orjanduse
+ebaõiglus välja öeldud), Wade in the Water orjastatud
+inimeste spirituaalina (legendid ausalt eristatud) ja Taizé
+Nada te turbe Ubi caritas kaardist eristatuna; juudi —
+Lecha Dodi Shabati laulude kaardist eristatuna, Kiddush,
+Birkat Hamazon, Shehecheyanu, Birkat Kohanim, Psalm 150,
+Mi Sheberach, Avinu Malkeinu, Oseh Shalom, Ma'oz Tzur,
+Dayenu ja Hava Nagila; islami — Asma ul-Husna 99 kaunist
+nime, Qasida Burda, Tala al-Badru Alayna legend ausalt,
+Talbiyah, Laylat al-Qadr, Yunuse palve, Ayyubi
+kannatlikkus, Maryam Koraanis lugupidavalt kristlikust
+traditsioonist eristatuna, Bilal ibn Rabah (orjanduse
+ebaõiglus välja öeldud), Khadija, dua vanemate eest ja
+Al-Kahf. Koraani ettelugemine on ausalt ettelugemisena
+märgitud. Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, olemasolevate kaartidega duplikaate ei tehtud
+(Jeesuse palve, Kyrie, Gloria, Sanctus, Agnus Dei, Te Deum,
+Magnificat, Ave Maria, Salve Regina, Shema, Amidah, Kaddish,
+Hallel, Adhan, Al-Fatiha ja teised varasemad olid juba
+olemas). Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne neljas laine lisas India piirkonnad
+sügavamalt igaüks oma kaardina: põhja ja lääne —
+Kullu Dussehra, Masroori kaljutemplid, Spiti Key klooster,
+Jyotisar Kurukshetras, Patiala Kali Devi, Jodhpur
+Mehrangarh ja Chamunda, Jaipur Govind Dev Ji, Udaipur
+Jagdish, Bikaner Junagarh, Vrindavan Govind Dev, Mathura
+Vishram Ghat ja Lucknow Bada Imambara; kesk- ja ida-India —
+Patna Sahib Takht, Deoghar Baidyanath, Khajuraho templid,
+Indore Khajrana Ganesh, Bhojpur Shiva tempel, Bhedaghat
+Marble Rocks, Gwalior kindlus, Rajim Rajiv Lochan,
+Bamleshwari Dongargarh, Cuttack Chandi, Rourkela Hanuman
+Vatika ja Kanpur Bithoor; kirre, lõuna ja saared — Dzükou
+org Nagalandis, Aizawl Mizoramis, Neermahal Tripuras,
+Shillong ja Sohra Meghalayas, Nartiang Durga, Dibrugarh ja
+Tezpur Mahabhairav Assamis, Auroville Matrimandir, Manakula
+Vinayagar Puducherrys, Nicobari saared ja Minicoy
+Lakshadweepis. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu rahulikult,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne viies laine lisas Nepali, Bhutani, Tiibeti ja
+Himaalaja sügavamalt igaüks oma kaardina (uues failis
+`data-101.js`): Nepal — Bhaktapur Nyatapola ja Bisket Jatra,
+Patan Krishna Mandir Rato Machhindranathi kaardist eristatuna,
+Kirtipur ja Bagh Bhairav (1768 vastupanu ja ninade lõikamise
+ebaõiglus rahulikult), Gorkha Durbar ja Gorakhnathi koobas,
+Kapilvastu ja Tilaurakot Lumbini kaardist eristatuna, Devghat
+Kali Gandaki ja Trishuli kohtumisel, Kali Gandaki
+shaligram-kivid Gandaki jõe kaardist eristatuna, Kagbeni
+Ülem-Mustangi väravana, Namche Bazaar ja Tengboche klooster,
+Gokyo järved, Kangchenjunga Nepali poolelt Sikkimi ja
+Pathibhara kaartidest eristatuna ning Sinja org ja Karnali;
+Bhutan — Paro Rinpung Dzong, Jakar Dzong Bumthangis, Lhuentse
+Dzong ja Kurto kishuthara kudujate naistega, Pemagatshel,
+Samdrup Jongkhar, Sarpang ja Gelephu (teadlikkuse linna plaan
+ausalt plaanina, mitte lubadusena), Thimphu mälestustšorten,
+Drametse Ngacham maskitants, Tangi org Bumthangis, Drukgyal
+Dzong, Simtokha Dzong ja vibulaskmine rahvussporti ja
+lauludega; Tiibet ja Himaalaja — Milarepa koobas ja laulud,
+Marpa Lhodrakis Dagmemaga, Atisha ja Kadampa Retingi
+kloostriga, Sakya klooster, Drikung Thil klooster (phowa
+ainult ülevaatena, salajasi detaile õpetamata), Menri Boni
+klooster Tsangis, Kailashi kora ja Dolma La kuru, Tholing ja
+Guge kuningriik Tsaparangiga, Lhasa Barkhori ring,
+Yumbulagang ja Yarlungi org, Changthangi kõrgmaa drokpa
+rändkarjastega ning punane panda ehk habre Ida-Himaalajas.
+Ajalugu ja legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu rahulikult, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja viiekümne kuues laine lisas Kagu-Aasia sügavamalt
+igaüks oma kaardina (uues failis `data-102.js`): Myanmar ja
+Tai — Pyay ja Sri Ksetra Pyu linn, Mrauk U Rakhine
+kuningriik (raske ajalugu rahulikult), Bago Shwemawdaw ja
+Mon rahvas, Mawlamyine Kyaikthanlan ja Thanlwin jõgi,
+Loikaw ja Kayah/Karenni rahvas, Taunggyi ja Pa-O rahvas
+Tazaungdaingi kaardist eristatuna, Chiang Rai Wat Rong
+Khun valge tempel ausalt tänapäevase kunstina, Wat Phra
+That Lampang Luang ja Lanna, Phitsanulok Wat Yai ja Phra
+Phuttha Chinnarat, Nakhon Si Thammarat Wat Phra Mahathat,
+Mae Hong Son Wat Chong Kham ja Shan/Tai Yai rahvas ning
+Nan ja Wat Phumin seinamaalingud; Laos, Kambodža ja
+Vietnam — Savannakhet ja That Ing Hang, Vang Vieng ja
+Nam Song jõgi, Pakse ja Wat Luang Wat Phou Champasaki
+kaardist eristatuna, Kampot ja Bokori mägi (raske ajalugu
+rahulikult), Koh Rong saared, Kampong Cham ja Mekongi
+delfiinid ausalt, Sa Pa ja Fansipan Hmong/Dao rahvastega,
+Hà Giang ja Đồng Văn karstikõrgmaa, Phong Nha koopad,
+Đà Lạt ja Lang Biang K'Ho rahvaga, Cần Thơ ujuv turg ja
+Phú Quốc saar; Indoneesia, Malaisia ja Filipiinid —
+Lombok ja Rinjani Sasak rahvaga, Komodo ja Flores
+Manggarai rahvaga, Kelimutu kolmevärvilised järved Lio
+rahvaga, Raja Ampat, Tanjung Puting ja Sekonyeri jõgi,
+Aceh ja Baiturrahmani mošee (tsunami ajalugu rahulikult),
+Kuching ja Sarawaki jõgi, Niah koopad ja Penan rahvas
+ausalt, Ipoh koobatemplid Perakis, Vigan ja Calle
+Crisologo Ilocano rahvaga, Sagada rippuvad kirstud
+Kankanaey rahvaga ausalt ning Puerto Princesa
+maa-alune jõgi Palawanil Tagbanua rahvaga. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud
+(Bolaveni platoo, Sumba Pasola ja Batanes olid juba
+olemas, asendati uute nurkadega). Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne seitsmes laine lisas Ida-Aasia sügavamalt
+igaüks oma kaardina (uues failis `data-103.js`): Hiina —
+Beijingi Tiantan Taevatempel, Qufu Konfutsiuse tempel,
+Huangshan Kollased mäed, Zhangjiajie, Guilin ja Li jõgi,
+Dujiangyan niisutussüsteem, Xi'an Suure Metsahane pagood,
+Pingyao vanalinn, Fujiani tulou ja Hakka rahvas, Dali ja
+Bai rahvas, Lijiang ja Naxi rahvas ning Turpan ja uiguuri
+rahvas ausalt (raske tänapäeva ajalugu rahulikult); Jaapan —
+Asakusa Senso-ji, Meiji Jingu mets, Kamakura Suur Buddha,
+Matsushima laht, Himeji loss, Hiroshima rahupark ja
+Nagasaki ausalt ja rahulikult, Takayama festival,
+Shirakawa-go gassho majad, Yakushima mets, Dogo onsen
+ning Akan järv ja Ainu kotan (Ainu rahvas oma nimega,
+ajalugu ausalt); Korea, Mongoolia ja Taiwan —
+Changdeokgung ja Salajane aed, Suwon Hwaseong, Jeonju
+hanok küla, Gangneung Danoje, Buyeo ja Baekje, Ulleungdo
+saar, Gandantegchinlen klooster, Terelji org, Altai ja
+kasahhi kotkakütid ausalt, Taipei Longshan tempel,
+Päikese ja Kuu järv ja Thao rahvas ning Taroko kuristik
+ja Truku rahvas ausalt. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu rahulikult,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Saja viiekümne kaheksas laine lisas Kesk-Aasia, Iraani,
+Afganistani ja Pakistani sügavamalt igaüks oma kaardina
+(uues failis `data-104.js`): Kesk-Aasia — Turkestan ja
+Khoja Ahmed Yasawi mausoleum, Otrar ja Al-Farabi, Kolsai
+järved, Song-Köl järv ja kirgiisi karjased, Sary-Chelek
+järv, Arslanbob pähklimets, Yangykala kanjon, Mangystau
+ja Bozzhyra, Altyn-Emel ja laulev liiv (ausalt: heli
+seletused erinevad), Uzgeni minarett, Yaghnobi org ja
+yaghnobi rahvas ning Gonur Depe; Iraan — Kashan ja Fin
+aed, Abyanehi küla, Masulehi astmeküla, Golestani palee
+Teheranis, Choqa Zanbili ziggurat, Bisotuni raidkiri,
+Takht-e Soleyman, Alamuti org ausalt, Hormuzi saar, Luti
+kõrb ja kalutid, Anzali laguun ning Shushtari ajalooline
+veesüsteem; Afganistan ja Pakistan — Nuristan ja
+nuristani rahvad ausalt, Jami minarett Ghoris, Istalifi
+savinõud, Makli nekropol Thattas, Rohtasi kindlus, Katas
+Raji templid, Derawari kindlus, Kalashi orud ja kalashi
+rahvas ausalt, Fairy Meadows ja Nanga Parbat, Deosai
+tasandik, Mohenjo-daro ning Astola saar. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja viiekümne üheksas laine lisas Araabia maailma, Türgi,
+Kaukaasia ja Musta mere sügavamalt igaüks oma kaardina
+(uues failis `data-105.js`): Araabia maailm — Shibam
+Hadramawtis, Marib ja Saba kuningriik, Bahla kindlus,
+Musandam ja Khasab, Zubarah, Manama ja Bahreini
+pärlipüük ausalt, Failaka saar, Sharjah, Liwa oaas,
+Diriyah, Farasani saared ning Basra ja Shatt al-Arab;
+Türgi ja Must meri — Aphrodisias, Aspendos, Perge,
+Sinop, Samsun, Amasya, Tokat, Sivas, Erzurum, Kars ja
+Ani varemed ausalt, Gaziantep ja Zeugma ning Harran;
+Kaukaasia — Batumi, Kutaisi, Uplistsikhe, Vardzia,
+Signagi, Borjomi, Davit Gareja, Gyumri, Dilijan,
+Noravank, Tatev ning Khinalug ja khinalugi rahvas.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu rahulikult, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja kuuekümnes laine lisas Euroopa sügavamalt igaüks oma
+kaardina (uues failis `data-107.js`): Lõuna ja Balkan —
+Ioannina, Kerkyra ehk Korfu, Rhodos, Mystras Sparta kohal,
+Nessebar, Koprivshtitsa, Sibiu, Maramureș, Doonau delta,
+Novi Sad, Zagreb ning Ljubljana; Kesk- ja Lääne-Euroopa —
+Bledi järv, Piran, Valletta, Paphos, Napoli, Bologna,
+Verona, Siena, Salamanca, Mallorca, Braga ning Nantes;
+Põhja ja lääs — Dijon, Utrecht, Bern, Lugano ja Ticino,
+Frankfurt, Nürnberg, Regensburg Doonau ääres, Uppsala,
+Malmö, Oulu, Oxford ning Donegal. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem ajalugu
+rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne esimene laine lisas Aafrika sügavamalt igaüks oma
+kaardina (uues failis `data-107.js`): Põhja ja lääs — Tangier ja
+Tetouan, Meknes ja Volubilis, Aït Benhaddou ja Draa org, Constantine
+ja Cirta, Djerba saar, Tripoli ja Leptis Magna, Saqqara ja Memphis,
+Port Sudan ja Punane meri, Nouakchott ja Arguin, Kayes ja Senegal
+jõgi, Kankan ja Milo jõgi ning Tamale ja Dagbon; Kesk ja ida —
+Malabo ja Bioko, São Tomé ja Príncipe, Pointe-Noire ja Kouilou,
+Kisangani ja Kongo jõgi, Bukavu ja Kivu, Benguela ja Catumbela,
+Mekelle ja Tigray, Juba ja Valge Niilus, Garissa ja Tana jõgi,
+Mwanza ja Victoria järv, Mbeya ja Rungwe ning Dodoma ja gogo rahvas;
+Lõuna ja saared — Chipata ja ngoni, Mzuzu ja tumbuka, Nampula ja
+makhuwa, Mutare ja Manicaland, Francistown, Kasane ja Chobe jõgi,
+Keetmanshoop ja nama rahvas, Pretoria ja Tshwane, Bloemfontein ja
+Mangaung, Gqeberha, Toamasina ja betsimisaraka ning Antsirabe.
+Ajalugu ja legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne teine laine lisas Ameerika sügavamalt igaüks oma
+kaardina (uues failis `data-108.js`): Põhja-Ameerika — Victoria,
+Kelowna ja Okanagan Syilx rahvaga, Churchill, Thunder Bay, Charlottetown
+ja Mi'kmaq rahvas, Fredericton ja Wolastoq, Houston ja Buffalo Bayou,
+Austin, San Antonio tejano muusikaga, Milwaukee, Miami ning Utqiaġvik
+Iñupiat rahvaga; Mehhiko, Kesk-Ameerika ja Kariibid — Tijuana, Zacatecas,
+Querétaro Otomí rahvaga, Acapulco, Tulum, Quetzaltenango ehk Xelajú,
+San Salvador Pipil rahvaga, Tegucigalpa Lenca rahvaga, San José, Colón
+Afro-Panama congo traditsiooniga, Camagüey ning Bridgetown ja Barbados;
+Lõuna-Ameerika — Medellín, Villavicencio ja Llanose joropo, Galápagose
+saared, Esmeraldas Afro-Ecuadori marimbaga, Trujillo marinera,
+Chachapoyas ja Kuélap, Potosí ja Cerro Rico ausalt, Chiloé saar,
+Rapa Nui ausalt, Córdoba cuarteto muusikaga, Corrientes chamaméga ning
+Puerto Madryn ja Patagoonia. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu rahulikult, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne kolmas laine lisas Okeaania sügavamalt igaüks oma
+kaardina (uues failis `data-109.js`): Austraalia — Gold Coast
+Yugambeh rahvaga, Newcastle Awabakal rahvaga, Wollongong Dharawal
+rahvaga, Geelong Wadawurrung rahvaga, Bendigo Dja Dja Wurrung
+rahvaga, Toowoomba Giabal rahvaga, Townsville Wulgurukaba rahvaga,
+Broome Yawuru rahvaga, Katherine Jawoyn rahvaga, Port Lincoln
+Barngarla rahvaga, Launceston kanamaluka ääres ning Fremantle ehk
+Walyalup Perthist ausalt eristatuna; Uus-Meremaa ja lääs — Napier
+ehk Ahuriri, Tauranga Moana, New Plymouth ehk Ngāmotu, Whangarei
+Te Tai Tokerau, Invercargill ehk Waihōpai, Nelson ehk Whakatū,
+Gisborne ehk Tairāwhiti, Whakatane Mataatua maaga, Lautoka, Nadi
+ja Kadavu Fijil Suvast eristatuna ning Espiritu Santo Vanuatul
+Port Vilast eristatuna; Paapua, Mikroneesia ja Polüneesia — Gizo
+Saalomoni saartel Honiarast eristatuna, Lae, Goroka ja Madang
+Paapua Uus-Guineas, Majuro Marshalli saartel, Funafuti Tuvalul,
+Nauru ja Yaren fosfaadikaevandamise ajaloo ausa käsitlusega,
+Kiritimati Kiribatil Tarawast eristatuna, Chuuk, Saipan Mariaanidel
+Guamist eristatuna, Huahine Tahitist eristatuna ning Uvea ehk
+Wallis. Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu rahulikult, salajasi tseremooniadetaile
+ei õpetata, olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne neljas laine lisas sanskriti sügavamalt — Devi ja
+jumalannade uued vormid ja palved igaüks oma kaardina (uues failis
+`data-110.js`): lääs ja põhi — Ashapura Maa Kutchis, Khodiyar Maa,
+Meladi Maa, Chamunda Maa Chotilas, Sundha Mata, Gadkalika Devi
+Ujjainis, Jogeshwari Devi Mumbais, Kalubai Mandhardevi, Yamai Devi
+Aundhis, Maa Purnagiri Tanakpuris, Haat Kalika Gangolihatis ning
+Bawe Wali Mata Jammus; lõuna — Banashankari Devi Badamis,
+Rajarajeshwari Polalis, Kadampuzha Bhagavathy,
+Thirumandhamkunnu Bhagavathy, Paramekkavu Bhagavathy Thrissuris,
+Karumariamman Thiruverkadus, Bannari Amman, Masani Amman
+Pollachis, Peddamma Thalli Hyderabadis, Ujjaini Mahakali
+Secunderabadis, Pochamma Devi ning Navadurga Madkais Goas; ida ja
+kesk — Bargabhima Devi Tamlukis, Kankalitala Devi,
+Kiriteshwari Devi Murshidabadis, Sarvamangala Devi Bardhamanis,
+Sankata Devi Varanasis, Tamreswari Devi Sadiyas, Tripureshwari
+Udaipuris, Maa Hingula Talcheris, Kichakeswari Khichingis, Maa
+Chandrahasini Chandrapuris, Mahamaya Devi Ratanpuris ning
+Dhakeshwari Devi Dhakas. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu rahulikult, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne viies laine lisas Shiva, Vishnu ja nende vormide
+uued palved ja lood igaüks oma kaardina (uues failis
+`data-111.js`): Shiva vormid — Somaskanda, Bhikshatana,
+Kalyanasundara, Ekapada, Aghora, Tatpurusha, Sadyojata, Vamadeva
+(eristatud Vamadeva hümnide kaardist), Ishana (eristatud
+ilmakaare valvuri kaardist), Vrishabharudha, Kankalamurti ning
+Sukhasana; Shiva palved ja lood ning Vishnu vormid ja lood —
+Shiva Aparadha Kshamapana, Shiva Shadakshara Stotram,
+Tulsidase Rudrashtakam, Shiva ja Arjuna Pashupatastra lugu,
+Shiva ja Bhagiratha Ganga laskumine, Shiva ja Parvati Kailasa
+kodu, Vaikuntha Chaturmurti, Yoga Narasimha, Vishnu Matsya ja
+Manu paat, Vishnu Varaha ja Hiranyaksha, Vishnu Narasimha ja
+Prahlada kaitse (ebaõiglus ausalt, vägivalda ei ülistata) ning
+Vishnu Parashurama ja Kartavirya lugu ausalt; Vishnu palved ja
+lood — Vishnu Shatpadi Stotram, Jagannatha Ashtakam, Vedanta
+Desika Sri Stuti, Dayashatakam, Garuda Dandakam, Raghuveera
+Gadyam, Kamasikashtakam, Devanayaka Panchashat, Bhagavad
+Dhyana Sopanam, Balarama Haladhara, Vishnu ja Lakshmi
+ilmumine piimaookeanist (eristatud Kurma kaardist) ning
+Varadaraja Panchashat (eristatud Kanchipurami kohakaardist).
+Ajalugu ja legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu rahulikult, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne kuues laine lisas Krishna, Rama, Mahabharata ja
+Ramayana uued lood ja palved igaüks oma kaardina (uues failis
+`data-112.js`): Krishna — Nanda päästmine Varuna juurest,
+Sudarshana Vidyadhara vabastamine, Shankhachuda ja gopide kaitse,
+Aniruddha ja Usha, Pradyumna ja Shambara, Balarama ja Rukmi
+täringumäng ausalt, rahuettepanek Hastinapuras, viimane vestlus
+Karnaga ausalt, Gandhari lein ja needus ausalt, jahimees Jara ja
+andestus ausalt, Ashvatthama ja Parikshiti päästmine ausalt ning
+Barbarika legendina; Rama ja Ramayana — Shravana Kumara ausalt,
+Putrakameshti, Sumantra tühi vanker, Bharadvaja kohtumine,
+Jayanta vares ausalt, Jatayu matused, Sugriva kroonimine,
+Vibhishana kroonimine, Pushpaka vimaana, Kaikeyi andestus,
+Hanumani kohtumine Kishkindhas ning Hanumani igavene teenistus;
+Mahabharata — Arjuna ja Babhruvahana ausalt, Bhima ja Kirmira
+ausalt, Draupadi ja Satyabhama vestlus, Duryodhana ja Bhanumati
+legendina, Dushasana ausalt, Drona ja Drupada katkine sõprus
+ausalt, Arjuna ja Jayadratha ausalt, Kripa Acharya ausalt,
+Yudhishthira ja Yaksha küsimused, Yudhishthira ja Nahusha
+ausalt, Astika ja madude päästmine ning Iravan ausalt ja
+legendina. Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja kuuekümne seitsmes laine lisas pühakud, luuletajad ja
+lauljad — bhakti pühakute uued lood ja laulud igaüks oma
+kaardina (uues failis `data-113.js`): Nimbarka, Vishnuswami,
+Ramananda, Advaita Acharya, Rupa Goswami, Sanatana Goswami,
+Jiva Goswami, Haridasa Thakura, Narottama Dasa, Shyamananda,
+Srinivasa Acharya ja Vidyapati; Chandidas, Kumbhandas,
+Krishnadas, Govind Swami, Chhitswami, Nanddas, Hit Harivansh,
+Hariram Vyas, Malukdas, Sundardas, Rajjab ja Charandas;
+Garibdas, Dasopant, Mukundraj, Changdev, Visoba Khechar,
+Nivrittinath, Niloba, Vallalar ehk Ramalinga, Thayumanavar,
+Pattinathar, Thirumoolar ja Manikkavacakar. Ajalugu ja legend
+on ausalt eristatud, rahvad oma nimedega, raskem ajalugu ja
+kasti ebaõiglus rahulikult, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne kaheksas laine lisas templid, pühad linnad ja
+palverännuteed Indias sügavamalt igaüks oma kaardina (uues
+failis `data-114.js`): Martand ja Avantipora Kashmiris,
+Manikaran, Paonta Sahib, Trilokpur, Bhimakali Sarahanis,
+Hatkoti, Shoolini Solanis, Sthaneshwar Thanesaris, Pehowa,
+Kalinjar ja Pawapuri Jal Mandir; Taranga, Becharaji, Umiya
+Unjhas, Stambheshwar, Nishkalank Koliyakis, Bhalka Tirtha,
+Kirti Mandir Porbandaris, Polo metsa templid, Khedbrahma,
+Siddhpur Bindu Sarovar, Vadnagar Hatkeshwar ja Dabhoi Kalika;
+Kundalpur, Champapuri, Gridhrakuta, Venuvana ja Brahmakund
+Rajgiris, Amarkantak, Belur Chennakeshava, Halebidu
+Hoysaleswara, Somnathapura Keshava, Moodabidri basadid,
+Karkala Gomateshwara ja Melukote Cheluvanarayana. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kuuekümne üheksas laine lisas Lõuna-India templid, pühad
+linnad ja traditsioonid sügavamalt igaüks oma kaardina (uues
+failis `data-115.js`): Thirukadaiyur Amritaghateswarar,
+Vaitheeswaran Koil, Thirunageswaram, Thiruvengadu,
+Keezhperumpallam, Kanjanur, Thingalur, Alangudi ja Suryanar
+Koil Navagraha templitena, Thiruvinnagar Uppiliappan,
+Mannargudi Rajagopalaswamy ja Thirukoshtiyur Sowmya Narayana
+Tamil Nadus; Ettumanoor, Thirunakkara, Thriprayar,
+Thiruvilwamala, Thirunavaya, Kottiyoor ja Thiruvangad Keralas
+ning Nanjangud, Aihole, Pattadakal, Mahakuta ja Banavasi
+Karnatakas; Mahanandi, Yaganti, Kadiri, Ontimitta,
+Draksharamam, Amaravati, Kotappakonda, Antarvedi, Penugonda,
+Biccavolu, Mopidevi ja Dharmapuri Andhra Pradeshis ja
+Telanganas. Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu rahulikult, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja seitsmekümnes laine lisas Ida- ja Lääne-India templid,
+pühad linnad ja traditsioonid sügavamalt igaüks oma kaardina
+(uues failis `data-116.js`): Kalijai Chilika järvel, Tarini
+Ghatagaonis ja Bhattarika Badambas Odishas, Sitamarhi Janaki
+Biharis ning Bishnupuri terrakotatemplid, Gour ja Malda,
+Nalateshwari, Attahas, Kshirgrami Yogadhya, Bahula, Ujani
+Mangalchandi ja Ratnavali Lääne-Bengalis; Ashtavinayak kaheksa
+Ganesha templit Maharashtras (Morgaon, Siddhatek, Pali, Mahad,
+Theur, Lenyadri, Ozar ja Ranjangaon), Mahalakshmi ja Banganga
+Mumbais, Kanheri koopad ja Ganpatipule; Narayan Sarovar, Vadtal
+ja Gadhada Gujaratis, Nageshi, Ramnathi, Kamakshi, Chandreshwar
+ja Mallikarjun Goas, Osian Sachiya Mata ja Kiradu Rajasthanis
+ning Dewas Chamunda ja Mamleshwar Madhya Pradeshis. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Saja seitsmekümne esimene laine lisas pühad ja pühad päevad
+läbi aasta sügavamalt igaüks oma kaardina (uues failis
+`data-117.js`): Sheetala Ashtami, Ahoi Ashtami, Kajari Teej,
+Phulera Dooj, Barsana Lathmar Holi, Phool Walon Ki Sair,
+Kanwar Yatra, Ashadi Ekadashi Wari, Pola, Narali Purnima,
+Datta Jayanti ja Mysore Dasara; Bengaluru Karaga, Kambala,
+Thrissur Pooram, Makaravilakku, Kodungallur Bharani,
+Karthigai Deepam, Skanda Sashti, Vaikasi Visakam, Aadi
+Pooram, Avani Avittam, Tirupati Brahmotsavam ja Medaram
+Sammakka-Sarakka; Bastar Dussehra, Hareli, Bohag ja Kati
+Bihu, Jonbeel Mela, Hornbill festival, Nongkrem, Dree,
+Solung, Gai Jatra, Yomari Punhi ja Esala Perahera. Ajalugu
+ja legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne neljas laine lisas sanskriti Devi ja
+jumalannad sügavamalt igaüks oma kaardina (uues failis
+`data-140.js`): Navadurga üheksa vormi ükshaaval —
+Shailaputri, Brahmacharini, Chandraghanta, Kushmanda,
+Skandamata, Katyayani, Kalaratri, Mahagauri ja
+Siddhidatri — ning Ashtalakshmi, Vindhyavasini ja
+Shitala; piirkondlikud emajumalannad Shakumbhari,
+Bijasan, Marikamba, Kannaki Amman, Bageshwari,
+Panthoibi, Bolla Kali, Dewri Mata, Thawe Mata,
+Pateshwari, Guhyeshwari ja Jeshoreshwari; ning Devi
+elusituatsioonides ja aasta ringis — Sindoor Khela,
+Dhunuchi Naach, Haldi Kumkum, Mangala Gauri ja Vat
+Savitri, läve ja kodu Lakshmi (Griha Pravesh, Kolam,
+Alpana, Aipan, Rangoli), Ellaiamman piirijumalanna ja
+Shashthi emajumalanna. Rahvad on kirjutatud oma
+nimedega, ajalugu ja legend ausalt eristatud, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne viies laine lisas Shiva ja Vishnu
+sügavamalt igaüks oma kaardina (uues failis
+`data-141.js`): Shiva vormid ja kohad — Pinaki,
+Trilochana, Umapati, Chandramouli, Someshwara,
+Sadashiva, Kapali, Shatarudriya ülevaade, kaheteistkümne
+Jyotirlinga ülevaade, Kailasanathar Kanchipuramis,
+Sundareswarar Madurais ja Parli Vaijnath; Vishnu ja
+Krishna — Alamelu Mangapuram Padmavati, Triplicane
+Parthasarathy, Chaturvyuha, Shaligrama Gandakist,
+Srivatsa, Shridhara, Balabhadra, Satyanarayana vrata
+ülevaade, Samba, Gitopadesha Kurukshetras, Goloka ja
+Vaikuntha; ning pühad, märgid ja tavad — Shravan
+Somvar, Tripundra, Trishul, Vasuki, Tulasi Vivaha,
+Prabodhini Ekadashi, Masik Shivaratri, Dahi Handi,
+Annakut, Dev Deepawali Varanasis, Soma Pradosha ja
+Shiva ja Vishnu üksteise austamise ülevaade. Rahvad on
+kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatud, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Saja üheksakümne kuues laine lisas Krishna, Rama ja
+eeposed sügavamalt igaüks oma kaardina (uues failis
+`data-142.js`): Krishna — Bakasura, Vatsasura, Sharnga
+vibu, Syamantaka kalliskivi, Jambavati, Rohini
+Balarama ema, Revati, Satyaki, Kritavarma,
+Panchajanya karp, Kaumodaki nui ja mor mukut
+paabulinnu sulg; Rama ja Ramayana — Tamasa jõgi,
+Shringaverapura Guha juures, Pampa järv Shabari
+juures, Rishyamuka, Malyavan, Suvela ja Trikuta
+mäed Lankal ning Khara ja Dushana, Nikumbha,
+Trishira, Makaraksha ja Vajradamshtra ausalt;
+eeposed ja Mahabharata — Devayani ja Kacha,
+Ghatotkacha, Pandu Kunti ja Madriga, Hidimba,
+Babruvahana, Dhrishtadyumna, Kripa, Shalya, Vikarna,
+Yuyutsu, Parikshit ning Janamejaya ja Astika.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne seitsmes laine lisas pühakud,
+luuletajad ja lauljad (bhakti) sügavamalt igaüks oma
+kaardina (uues failis `data-143.js`): põhjapoolne
+bhakti — Raskhan, Rahimi dohad, Ghananand,
+Parmanand Das, Roop Goswami, Raghunath Das Goswami,
+Shrinivas Acharya, Bhaktivinod Thakur, Dariya Sahib,
+Paltoo Sahib, Tansen ja Baiju Bawra; Maharashtra,
+lõuna ja Karnataka — Banka, Manik Prabhu,
+Gondavalekar Maharaj, Tukdoji Maharaj, Gadge Maharaj,
+Tayumanavar, Thiruvalluvar, Subramania Bharati,
+Oothukkadu Venkata Kavi, Vyasaraya, Kanakadasa ja
+M. S. Subbulakshmi; ida, lääs ja sufi laul —
+Govindadas, Jnanadas, Lalon Fakir, Hason Raja,
+Madhavdev, Banamali, Bhalan, Dasi Jeevan, Toral ja
+Jesal, Habba Khatoon, Begum Akhtar ja Nusrat Fateh
+Ali Khan. Rahvad on kirjutatud oma nimedega, ajalugu
+ja legend ausalt eristatud, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne üheksas laine lisas Lõuna-India
+templid sügavamalt igaüks oma kaardina (uues failis
+`data-145.js`): Tamil Nadu — Darasuram
+Airavatesvara, Gangaikonda Cholapuram
+Brihadeeswara (Thanjavurist ausalt eristatuna),
+Sirkazhi Sattanathar, Thiruvellarai Pundarikakshan,
+Thirukkurungudi Nambi, Thirumayam Sathyamoorthy,
+Tenkasi Kasi Viswanathar, Thiruvidanthai Nithya
+Kalyana Perumal, Thiruneermalai Neervanna Perumal,
+Thiruvallur Veeraraghava, Thiruvottiyur Vadivudai
+Amman ja Thirukazhukundram Vedagiriswarar; Kerala
+ja Andhra — Lokanarkavu Bhagavathy, Thiruvallam
+Parasurama, Ambalappuzha Krishna, Kidangoor
+Subrahmanya, Peruvanam Mahadeva, Thrippunithura
+Poornathrayeesa, Thiruvanchikulam Mahadeva,
+Thiruvairanikulam Mahadeva, Vontimitta
+Kodandarama, Tadipatri Chintala Venkataramana,
+Kapila Theertham ja Govindaraja Tirupatis;
+Karnataka — Srirangapatna Ranganathaswamy,
+Melkote Cheluvanarayana, Male Mahadeshwara soliga
+rahva mäel, Shivagange Gangadhareshwara,
+Devarayanadurga Yoga Narasimha, Ikkeri
+Aghoreshwara, Keladi Rameshwara, Balligavi
+Kedareshwara, Doddagaddavalli Lakshmi Devi,
+Lakkundi Kasivisvesvara, Gadag Trikuteshwara ja
+Murudeshwara Shiva mere ääres. Rahvad on kirjutatud
+oma nimedega, ajalugu ja legend ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesajas laine lisas Ida- ja Lääne-India templid
+sügavamalt igaüks oma kaardina (uues failis
+`data-146.js`): ida — Kalna 108 Shiva templit,
+Chandannagari Jagaddhatri, Antpuri Radha Govinda,
+Guptipara Brindaban Chandra, Panchalingeswar,
+Basistha Guwahatis, Kangla Imphalis, Hanseshwari
+Bansberias, Nilamadhab Kantilos, Lalitgiri, Devi
+Dol Sivasagaris ja Lainingthou Sanamahi;
+Maharashtra ja Goa piiriala — Harihareshwar,
+Marleshwar, Kunkeshwar, Redi Ganpati, Titwala
+Ganpati, Bhuleshwar, Narayanpur Datta, Shegaon
+Gajanan Maharaj, Lonar Daitya Sudan, Koradi
+Mahalaxmi, Deekshabhoomi Nagpuris ja Anandwan;
+Gujarat ja Rajasthan — Kumbhariya ja Shankheshwar
+Jain templid, Mahudi Ghantakarna, Sarangpur
+Hanuman, Khodaldham, Rani Sati Jhunjhunus,
+Mehandipur Balaji, Galtaji Jaipur, Baroli templid,
+Nagda Sas Bahu, Nakoda Jain ja Kolayat Kapil.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kaheteistkümnes laine lisas sufismi ja
+bahai sügavamalt igaüks oma kaardina (uues failis
+`data-158.js`): sufi õpetajad, luuletajad ja
+tekst — Abu Sa'id ibn Abi'l-Khayr, Ayn al-Qudat
+Hamadani, Ruzbihan Baqli, Ibn al-Farid ja Taiyya,
+Fakhruddin Iraqi ja Lama'at, Mahmud Shabistari
+ja Gulshan-i Raz, Aisha al-Ba'uniyya,
+Sayyida Nafisa Kairos, Shah Hussain ja Madho Lal,
+Lal Shahbaz Qalandar Sehwanis, Sarmad Kashani
+ja Dara Shikoh Majma-ul-Bahrain; sufi ordud,
+tavad ja muusika — Ahmad Yasawi ja Yasawiyya
+(mausoleumi kohakaardist eristatuna), Haci Bayram
+Veli ja Bayramiyya, Ibrahim al-Desuqi ja
+Burhaniyya, Ahmad al-Badawi ja Badawiyya Tantas,
+Senusi ordu Liibuas, Darqawiyya Marokos,
+Nimatullahi ordu, suhba kaaslaste tee, adab,
+futuwwa, khanqah, zawiya ja tekke ning gnawa
+muusika Marokos (Essaouira kohakaardist
+eristatuna, orjuse ajalugu rahulikult ja ausalt);
+bahai — Mulla Husayn, Quddus, Munirih Khanum,
+Agnes Alexander, Ruhiyyih Khanum, Karmeli
+tahvel, Tarkuse tahvel, kohustuslikud palved
+ülevaatena, konsultatsioon, Huququllah, Akka
+vanglalinn (Bahji kohakaardist eristatuna) ja
+Ashgabat esimese palvemajana. Mängija on 18
+uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 18 jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja üheteistkümnes laine lisas džainismi,
+sikhismi ja zarathustraluse sügavamalt igaüks oma
+kaardina (uues failis `data-157.js`): džainism —
+anuvrata ilmiku väikesed tõotused (munkade
+mahavratast eristatuna), siddhachakra ehk navapada,
+kaheksa karma liiki, leshya hinge värvid,
+siddhashila vabanenute paik (üldisest moksha
+kaardist eristatuna), Uttaradhyayana Sutra,
+Bhagavati Sutra, chaityavandan templipalve,
+Dharanendra Parshvanatha kaitsjana, Haribhadra
+Suri, Gautam Swami ganadharana ja panch kalyanaka
+viis õnnistatud sündmust; sikhism — Guru Nanak
+isikukaardina (Dhan Guru Nanak, Kartarpuri ja
+Nankana kaartidest eristatuna), Baba Buddha,
+Bhai Mani Singh, Banda Singh Bahadur, Maharaja
+Ranjit Singh, Anand Karaj ja lavaan,
+amritvela varahommik (Nitnemist eristatuna),
+hukamnama päevasõna, akhand path katkestamatu
+lugemine, chardi kala tõusev vaim, panj chor viis
+varast ja Hola Mohalla; zarathustralus — Spenta
+Mainyu püha vaim, Angra Mainyu ja Druj rahulikult
+valiku õpetusena, Yasna Haptanghaiti, Vendidad
+ausalt ülevaatena, Haoma Yasht traditsiooni
+loona, Rashnu õigluse kaalud, Khorshed Niyayesh
+päikese palve, Atash Niyayesh tule palve
+(Atar ja Yazd kaardist eristatuna), Fravarane
+usutunnistus, Bundahishn loomislugu, Patet
+andestuspalve ja Arda Viraf teekond õpetusloona.
+Mängija on 10 uuel kaardil (džainismi anuvrata
+laul, Gautam Swami raas ja Janma Kalyanak
+lähedase vormina; sikhi Satgur Nanak Pargateya,
+Banda Singh Bahadur, Sher-E-Punjab, amritvela
+simran kogumikuna, hukamnama ja akhand path
+lähedase vormina ning Nanak Naam Chardi Kla);
+ülejäänud 26 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kümnes laine lisas budistlikud mantrad,
+dharanid ja õpetused sügavamalt igaüks oma
+kaardina (uues failis `data-156.js`): jumalused,
+mantrad ja dharanid — Vajrakilaya Dorje Phurba,
+Ushnisha Sitatapatra, Trailokya Vijaya,
+Ekadasha-mukha Avalokiteshvara, Cintamani-cakra
+Avalokiteshvara (Nyoirin Kannon, üldisest Kannon
+kaardist eristatuna), Yangchenma budistlik
+Sarasvati, Aparimitayur-jnana dharani (Amitayus
+kaardist eristatuna), Gyalwa Gyamtso punane
+Avalokiteshvara, Troma Nagmo (Chod ja Machig
+Labdron kaartidest eristatuna), kollane
+Dzambhala, budistlik Vaishravana (Bishamonten
+kaardist eristatuna) ja Tsheringma viis pika elu
+õde; suutrad, tekstid ja õpetused — Theragatha
+(Therigatha kaardist eristatuna), Sutta Nipata,
+Tipitaka paali kaanon (Haeinsa kohakaardist
+eristatuna), Vinaya Pitaka, Abhidhamma Pitaka,
+Milindapanha, Visuddhimagga ja Buddhaghosa,
+Samdhinirmocana suutra, Madhyamaka Karika
+(Nagarjuna isikukaardist eristatuna),
+Abhidharmakosha (Asanga-Vasubandhu kaardist
+eristatuna), Anattalakkhana suutra ja
+Saddharma Pundarika Lootosesuutra (Nam Myoho
+Renge Kyo ja Nichiren kaartidest eristatuna);
+õpetajad, teed ja inimesed — Anuruddha,
+Sanghamitta, Sujata (Sanatsujata kaardist
+eristatuna), Bhadda Kapilani, Honen ja Shinran
+puhta maa teel, nembutsu Namu Amida Butsu
+(Amitabha ja Kamakura kaartidest eristatuna),
+Rinzai zen, Ikkyu Sojun, Mumonkan koanid,
+Shobogenzo (Dogen isikukaardist eristatuna) ja
+shikantaza lihtsalt istumine (Eiheiji kaardist
+eristatuna). Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja üheksas laine lisas tantra, jooga ja
+siseteed sügavamalt igaüks oma kaardina
+(uues failis `data-155.js`): tantra tekstid ja
+traditsioonid — Spanda Nirnaya, Shiva Drishti,
+Ishvara Pratyabhijna Karika, Paratrishika,
+Kaulajnananirnaya, Jnana Sankalini, Niruttara,
+Sammohana ja Vishvasara Tantra, Akashabhairava
+Kalpa, Mantra Mahodadhi ja Kirana Agama; jooga
+upanišadid — Yoga Kundalini, Yoga Tattva, Yoga
+Chudamani, Dhyana Bindu, Nada Bindu, Amrita
+Nada, Tejo Bindu, Kshurika, Mandalabrahmana,
+Advaya Taraka, Yoga Shikha ja Brahma Vidya;
+siseteede õpetajad ja mõisted — turiya ja
+turiyatita, Ramakantha, Meykandar ja Shiva Jnana
+Bodham, Tirumular ja Tirumandiram, Bogar siddha,
+Vivekachudamani, Atma Bodha, Aparokshanubhuti,
+Panchadashi (Vidyaranya raamat, jumalanna
+mantrast eristatuna), Tattva Bodha, Drig Drishya
+Viveka ning pati, pashu ja pasha. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Kahesaja kaheksas laine lisas Puraanad ja
+upapuraanad sügavamalt igaüks oma kaardina
+(uues failis `data-154.js`): Skanda Puraana
+khandad ja Shiva Puraana samhitad — Suta ja
+Shaunaka Naimisha metsas, Maheshvara, Vaishnava,
+Brahma, Nagara ja Prabhasa khanda ülevaade
+(Somnathi kaardist eristatuna) ning Vidyeshvara,
+Rudra, Kotirudra, Uma, Kailasa ja Vayaviya
+samhita; mahatmya ja kuu-mahatmya — Kartika,
+Magha, Vaishakha, Shravana ja Adhika-masa
+Purushottama, Setu-mahatmya Rameshvaramis,
+Halasya-mahatmya Madurais, kshetra-, nadi- ja
+parvata-mahatmya ülevaated, tirtha-yatra ja
+sthala-puraana ülevaated; tamili puraana ja
+bhakti tekstid ning vrata-katha ja saptaha —
+Periyapuranam ja Sekkizhar, Thirumurai ülevaade,
+Tevaram ja muvar, Manikkavachagar Tiruvasagam,
+Nalayira Divya Prabandham, Azhvar pasuram,
+Thiruvilaiyadal Madurais, Bhagavata saptaha,
+Devi Bhagavata saptaha, Satyanarayana katha
+Skanda Puraanast (vrata ülevaatest eristatuna),
+ekadashi katha ülevaade ja Vaibhava Lakshmi
+vrata katha. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja seitsmes laine lisas Gita, eeposed ja
+õpetuslood sügavamalt igaüks oma kaardina
+(uues failis `data-153.js`): Gita salmid — 2.16,
+2.70 ookean, 3.42, 4.24, 5.22, 6.29, 7.19, 8.5,
+9.27, 10.8, 12.12 ja 18.61; Mahabharata ja
+eepose õpetuslood — Vidula ja Sanjaya, Manki
+Kama Gita, Bodhya kuus õpetajat, Ajagara ja
+Prahlada, Ruru ja Pramadvara, Chyavana ja
+Sukanya, Dilipa ja Nandini, Raghu ja Kautsa,
+Shuka ja Janaka, Vyasa ja Shuka, Sanatsujata ja
+Markandeya õpetus Yudhishthirale; Ramayana ja
+õpetuslood — Valmiki Maa Nishada, Narada ja
+Valmiki küsimused, Sumitra nõuanne, Sita
+tuleproov ausalt, Rama ja Sugriva sõprus, Jatayu
+vabanemine, Hanuman ja Sita juukse-ehe, Lankini,
+Lakshmana ja Sanjeevani, Arjuna ahastus,
+Panchatantra ja Hitopadesha. Ajalugu ja legend
+on ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kuues laine lisas Veda, upanišadid ja
+varased tekstid sügavamalt igaüks oma kaardina
+(uues failis `data-152.js`): Rigveda sügavamalt —
+Dyaus Pita, Vishvedevas, Kshetrapati, Apri hümnid,
+Lopamudra ja Agastya vestlus, Pururavas ja Urvashi
+vestlus, Yama ja Yami vestlus, Suryaa pulmahümn,
+Bharati, Dirghatamas, Kakshivan ja Kutsa;
+upanišadide vestlused ja õpetused — Dadhyanch,
+Shunahshepa, Kavasha Ailusha, Ushasti Chakrayana,
+Kahola Kaushitaki, Ashvapati Kaikeya, Pravahana
+Jaivali, Sanatkumara ja Narada Bhuma, Dahara-vidya,
+Antaryamin, Udgitha ja Brahma Sutra algus;
+varased tekstid ja shakha harud — Shakala ja
+Bashkala Rigveda, Kapishthala, Taittiriya ja Kanva
+Samhita, Kauthuma, Ranayaniya ja Jaiminiya
+Samaveda, Shaunaka Atharvaveda, Shadvimsha,
+Samavidhana ja Vamsha Brahmana. Ajalugu ja legend
+on ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud (Maitrayani Samhita
+oli juba olemas ja asendati Kapishthala
+Samhitaga). Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Kahesaja viies laine lisas hingamise, hommiku,
+õhtu ja sisemise rahu sügavamalt igaüks oma
+kaardina (uues failis `data-151.js`): hingamine
+elus — kõndides, metsas, mere ääres, vihmas, enne
+kõnet, vihastudes paus enne vastust, nuttes,
+lauldes, lapsega koos, külmas õhus, trepist üles
+ja kodutöid tehes; hommik — Pratah-kala
+hommikuaeg, vaikne istumine, päevakavatsus, akna
+avamine, jalutuskäik, tänu kehale, palve lastele,
+vaikne hommik enne teisi, esimene samm õue,
+riietumine tänuga, koti pakkimine ja loomade
+toitmine; õhtu ja sisemine rahu — Sayam-kala
+õhtuaeg, Madhyahna keskpäeva paus, Ardharatri
+kesköö, õhtune teetass, päeva ülevaade, pesemine,
+lugemine, muusika kuulamine, tänukiri, sisemine
+rahu tormis, rahu südames ja une-eelne hingamine
+voodis. Hingamine on kaartidel tunde järgi ja
+ilma pingeta. Rahvad on kirjutatud oma nimedega,
+ajalugu ja legend ausalt eristatud, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja neljas laine lisas elusituatsioonid
+sügavamalt igaüks oma kaardina (uues failis
+`data-150.js`): kodu ja pere igapäev — kodu
+korrastamine, vana asja parandamine, kadunud asja
+otsimine, elektrikatkestuse küünlaõhtu, vihmane päev
+kodus, talveks valmistumine, kingituse tegemine oma
+kätega, pere mälestuste õhtu, vanaema külastamine,
+lapsega koos töö aias, naabrile abi pakkumine ja
+vaikne õhtu ilma ekraanita; töö, õppimine ja raha
+ausalt — esimene tööpäev uues kohas, raske vestlus
+töö juures, kuu lõpu raha väärikalt, käsitöö
+valmimine, õpetaja tänamine, raamatu lõpetamise
+õhtu, tööriista rike, turul aus kauplemine, aia saagi
+jagamine, vabatahtlik töö kogukonnas, ameti õppimine
+meistri kõrval ja suure töö lõpetamine; sisemine tee
+ja aasta ring — iseendale andestamine, rahutu südame
+õhtu, palverännaku algus jalgsi, mäele tõusmine, jõe
+ääres istumine, noorkuu kavatsus, talvine pööripäev
+kodus, kevadine esimene lill, sügisene lehtede
+langemine, vana sõbra kohtumine aastate järel, üksi
+söömine väärikalt ja pika tee kõndimine koju.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmas laine lisas naised, emad, tüdrukud
+ja naiste hääled sügavamalt igaüks oma kaardina
+(uues failis `data-149.js`): India naised —
+Mangayarkkarasiyar, Thilakavathiyar, Velliveedhiyar,
+Bhadda Kundalakesa, Bhamati, Panna Dhai, Tarabai
+Bhonsle, Jahanara Begum, Mata Sulakhni, Gangubai
+Hangal, Siddheswari Devi ja Margam Kali naised;
+maailma naishääled — Kassia, Li Qingzhao, Munojat
+Yoʻlchiyeva, Maryam Mursal, Aziza Brahim, Mari
+Boine, Nina Matviyenko, Susana Baca, Luzmila
+Carpio, Joanne Shenandoah, Ruby Hunter ja Maisey
+Rika; tüdrukud, vanaemad ja naiste ringilaulud —
+eesti kiigelaul, seto pruudiitk, ukraina haivka,
+läti daina, soome kehtolaulu, Bistritsa vanaemad,
+tamili thalattu, jhumar, Bonalu naised, jaapani
+komoriuta, kasahhi besik zhyry ja maoori oriori.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Kahesaja teine laine lisas looduse, jõed, mäed ja
+puud sügavamalt igaüks oma kaardina (uues failis
+`data-148.js`): jõed — Gomati, Saryu, Barak, Kopili,
+Dhansiri, Kameng, Siang, Dibang, Pranahita, Eufrat,
+Jordan ja Zambezi; mäed ja metsad — Machhapuchhre,
+Lhotse, Kenya mägi, Mont Blanc, Matterhorn, Olympos,
+Etna, Sinai mägi, Atlase mäed, Altai mäed, Lääne-Ghatid
+ja Silent Valley; puud — amla, arjuna, mango,
+kookospalm, oliivipuu, seeder, tamm, kask, pihlakas,
+kadakas, kauri ja pohutukawa. Rahvad on kirjutatud oma
+nimedega, ajalugu ja legend ausalt eristatud, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Kahesaja esimene laine lisas pühad läbi aasta
+sügavamalt igaüks oma kaardina (uues failis
+`data-147.js`): India aasta ring — Poila Boishakh,
+Ashokashtami, Sita Navami, Hariyali Teej, Rishi
+Panchami, Ananta Chaturdashi, Mahalaxmi Vrat,
+Ayudha Puja, Kojagari Lakshmi Puja, Govatsa
+Dwadashi, Balipadyami ja Mauni Amavasya;
+piirkondlikud pühad — Poush Parbon, Prathamastami,
+Manabasa Gurubar, Bali Jatra, Baha Parab, Mage
+Porob, Madai püha, Bwisagu, Sajibu Cheiraoba,
+Yaoshang, Ningol Chakouba ja Gaan Ngai; maailma
+aasta ring — Tanabata, Hinamatsuri, Shichi-Go-San,
+Kesk-sügise püha, Dongzhi, ramadaan, Eid al-Fitr,
+Mawlid, jõulud, lihavõtted, Lucia päev ja Samhain.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne kaheksas laine lisas templid, pühad
+linnad ja palverännaku Indias sügavamalt igaüks oma
+kaardina (uues failis `data-144.js`): põhja ja
+Himaalaja — Sapta Puri seitse püha linna ülevaade,
+Hadimba tempel Manalis, Masrur kivitemplid,
+Triyuginarayan, Katarmal päikesetempel, Patal
+Bhuvaneshwar, Shiv Khori koobas, Kapal Mochan
+Yamunanagaris, Ukhimath, Guptkashi Vishwanath,
+Panch Badri ülevaade ja Gurudwara Bangla Sahib
+Delhis; kesk, lääs ja ida — Ashtavinayak ülevaade,
+Aundha Nagnath, Trinetra Ganesh Ranthambore
+kindluses, Abhaneri Harshat Mata ja Chand Baori,
+Bhoramdeo, Sirpuri Lakshmana tempel, Chitrakote
+juga Bastaris, Gangasagar ja Kapil Muni, Bakreswar
+Mahishmardini, Ramachandi Konarki lähedal,
+Patneswari Odisha Patnas ja Kanak Durga
+Chilkigarhi metsas; lõuna — Arasavalli
+päikesetempel, Yadagirigutta Lakshmi Narasimha,
+Chilkur Balaji, Oachira Parabrahma, Sivagiri ja
+Sree Narayana Guru, Mammiyur Shiva, Taliparamba
+Rajarajeshwara, Thirunelli Vishnu, Kadri
+Manjunatha ja Mangaladevi Mangalurus, Idagunji
+Ganapati ja Arupadaiveedu Murugani kuue kodu
+ülevaade. Rahvad on kirjutatud oma nimedega,
+ajalugu ja legend ausalt eristatud, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne kolmas laine lisas Okeaania sügavamalt
+igaüks oma kaardina (uues failis `data-139.js`):
+Austraalia — Ballarat, Sunshine Coast, Mackay,
+Rockhampton, Bunbury, Geraldton, Albany, Mildura,
+Port Augusta, Whyalla, Devonport ja Burnie;
+Uus-Meremaa — Palmerston North, Hastings, Masterton,
+Timaru, Blenheim, Greymouth, Kaitaia, Kerikeri,
+Waiheke, Taupō, Wānaka ja Kaikōura; Vaikse ookeani
+saared — Labasa, Levuka, Sigatoka ja Savusavu
+Fidžis, Haʻapai Tongas, Malekula Vanuatus, Rabaul
+Papua Uus-Guineas, Betio Kiribatis, Koror Palaus,
+Lifou Uus-Kaledoonias, Salelologa Sāmoas ja Mangaia
+Cooki saartel.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümne teine laine lisas Ameerika sügavamalt
+igaüks oma kaardina (uues failis `data-138.js`):
+Põhja-Ameerika — Edmonton, Saskatoon, Regina ja
+Yellowknife Kanadas ning Tulsa, Wichita, Omaha,
+Des Moines, Cincinnati, Columbus Ohios, Grand Rapids
+ja Providence Ameerika Ühendriikides; Mehhiko ja
+Kariibid — Hermosillo, Chihuahua linn, Durango, León
+Guanajuatos, Aguascalientes, San Luis Potosí,
+Tampico, Villahermosa, Campeche ja Chetumal Mehhikos
+ning Santiago de los Caballeros Dominikaani
+Vabariigis ja Ponce Puerto Ricos; Lõuna-Ameerika —
+Barranquilla, Bucaramanga, Pereira ja Pasto
+Colombias, Ambato ja Loja Ecuadoris, Chiclayo, Piura
+ja Huancayo Peruus, Cochabamba ja Santa Cruz de la
+Sierra Boliivias ning Antofagasta Tšiilis. Rahvad on
+kirjutatud oma nimedega, ajalugu ja legend ausalt
+eristatud, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kolmeteistkümnes laine lisas kristlikud,
+juudi ja islami palved ja laulud sügavamalt
+igaüks oma kaardina (uues failis `data-159.js`):
+kristlikud — Veni Sancte Spiritus, Alma
+Redemptoris Mater, Ave Regina Caelorum,
+Victimae Paschali Laudes, Lauda Sion
+Salvatorem, Adoro Te Devote, O Salutaris
+Hostia, Christus Vincit, Dona Nobis Pacem,
+Bless the Lord (Taizé), Epouro kopti kiituslaul
+ja Shen Khar Venakhi gruusia kirikulaul;
+juudi — Baruch She'amar, Yishtabach, Nishmat
+Kol Chai, Elohai Neshamah, Asher Yatzar,
+Ve'ahavta, Vayechulu, Eshet Chayil, Yedid
+Nefesh, D'ror Yikra, Yah Ribon Olam ja Mi
+Chamocha; islami — Ad-Duha, Ash-Sharh ja
+At-Tin suura, Al-Hashri viimased salmid, Rabbi
+zidni ilma, reisiduua, ärkamisduua, une-eelne
+duua, söögijärgne duua, Inna lillahi (Astaghfirullah
+oli juba olemas ja asendati), Eid takbir ja
+Salawat Ibrahimiyya. Mängija on 31 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt märgituna;
+ülejäänud 5 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja neljateistkümnes laine lisas India
+piirkonnad sügavamalt igaüks oma kaardina
+(uues failis `data-160.js`): põhja ja lääs —
+bhangra Punjabist, saang Haryanast, Tejaji ja
+Kesariya Balam Rajasthanist, Bhoja Bhagat
+Gujaratist, powada ja lavani Maharashtrast,
+mando Goast, jhoda Uttarakhandist, nati
+Himachalist ning rouf ja chakri Kashmirist;
+ida ja kesk — bhatiali ja jhumur Lääne-Bengalist,
+daskathia ja Dalkhai Odishast, ojapali Assamast,
+Dimasa rahva Busu Dima, Magahi jhumar Biharist,
+Munda rahva jadur Jharkhandist, Raut nacha
+Chhattisgarhilt, Malwi fag Madhya Pradeshist
+ning Braj rasiya ja birha Uttar Pradeshist;
+lõuna ja saared — Kandar Anubhuti, Abhirami
+Anthadhi ja Vinayagar Agaval Tamil Nadust,
+Jnanappana ja Harinama Keerthanam Keralast,
+Akkamahadevi vachana ja Shishunala Sharif
+Karnatakast, Kshetrayya padam ja Vemana
+Andhrast, Ramadasu Telanganast, Bharathiyar
+Puducherryst ning Agatti jeseri Lakshadweepilt.
+Mängija on 29 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+7 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud (kolm esialgset
+kandidaati asendati, sest teemad olid kogumikus
+juba olemas). Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja üheksakümne esimene laine lisas Aafrika sügavamalt
+igaüks oma kaardina (uues failis `data-137.js`): põhja ja
+lääs — Agadir ja Souss, Tlemcen, Annaba ja Hippo, Sousse
+ja Monastir, Ghadames, Wadi Halfa, Ségou ja Gao Malis,
+Yamoussoukro Elevandiluurannikul, Sunyani ja Ho Ghanas
+ning Porto-Novo Beninis; kesk ja ida — Enugu, Calabar ja
+Maiduguri Nigeerias, Garoua Kamerunis, Port-Gentil
+Gabonis, Mbandaka ja Kananga Kongos, Dire Dawa
+Etioopias, Hargeisa, Nakuru Kenyas, Arusha Tansaanias
+ning Mbale Ugandas; lõuna ja saared — Kabwe Sambias,
+Zomba Malawis, Quelimane Mosambiigis, Gweru Zimbabwes,
+Serowe Botswanas, Rundu Namiibias, Polokwane ja
+Kimberley Lõuna-Aafrikas, Mahajanga ja Fianarantsoa
+Madagaskaril, Rodrigues Mauritiusel ning Mayotte
+staatus ausalt märgituna. Rahvad on kirjutatud oma
+nimedega, ajalugu ja legend ausalt eristatud, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja üheksakümnes laine lisas Euroopa sügavamalt igaüks oma
+kaardina (uues failis `data-136.js`): Lõuna ja Balkan —
+Krujë ja Sarandë/Butrint Albaanias, Prizren ning
+Peja/Rugova Kosovos, Tetovo kirju mošee ja Kruševo
+Põhja-Makedoonias, Gabrovo/Etar, Bansko/Pirin ja
+Melnik Bulgaarias ning Cluj-Napoca, Timișoara ja Iași
+Rumeenias; Kesk-Euroopa — Miskolc ja Veszprém Ungaris,
+Banská Štiavnica, Levoča/Spiš ja Banská Bystrica
+Slovakkias, České Budějovice, Telč ja Kroměříž Tšehhis,
+Szczecin, Białystok ja Rzeszów Poolas ning Oradea
+Rumeenias; Põhja-Euroopa — Aalborg ja Esbjerg/Fanø
+Taanis, Kristiansand, Stavanger/Lysefjord ja Ålesund
+Norras, Kuopio, Jyväskylä ja Vaasa Soomes ning Luleå,
+Kiruna saamide maal, Helsingborg ja Lund Rootsis.
+Rahvad on kirjutatud oma nimedega, ajalugu ja legend
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne üheksas laine lisas Araabia maailma,
+Türgi ja Kaukaasia sügavamalt igaüks oma kaardina
+(uues failis `data-135.js`): Araabia maailm — Madaba
+mosaiigid ja Nebo mägi, Aleppo ausalt, Hama vesirattad
+Orontesel, Byblos ja Tüüros, Bosra basaltlinn, Qadisha
+org ja seedrid, Mosul Tigrise ääres, Samarra
+spiraalminaretiga, Tripoli Liibanonis, Aqaba Punase
+mere ääres, Rijal Almaa Asiris ning Abu Simbel
+nuubialaste maal; Türgi — Safranbolu vanalinn,
+Çatalhöyük, Edirne ja Selimiye, Hasankeyf uputatud
+vanalinnaga ausalt, Midyat ja Tur Abdin süüria
+kristlastega, İznik järve ja kahhelkividega, Sardis
+Lüüdia pealinnana, Assos ja Behramkale, Patara
+Lüükias, Sagalassos mägilinnana, Munzur ja Dersim
+ausalt ning Kazdağları ehk Ida mägi; Kaukaasia —
+Tušethi, Šatili ja Hevsurethi, Gelati Imerethis,
+Etšmiadzin, Khor Virap ja Ararat, Haghpat ja Sanahin
+Loris, Ganja, Lankaran ja talõšid, Elbrus Kabardi-
+Balkaariale, Telavi ja Kahethi qvevri ning supra
+lauluga, Lahıc vaseseppade ja tattidega ning Dargavs
+Osseetias tornide ja surnute linnaga. Olemasolevate
+kaartidega duplikaate ei tehtud: varem olemas olnud
+teemad asendati uutega. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne kaheksas laine lisas Kesk-Aasia,
+Iraani, Afganistani ja Pakistani sügavamalt igaüks oma
+kaardina (uues failis `data-134.js`): Kesk-Aasia —
+Aral järv ja karakalpakid, Mangystau ja Beket-Ata,
+Burabay Kasahstanis, Ala-Kul ja Jeti-Ögüz
+Kõrgõzstanis, Nukus ja Karakalpakstan, Termez ja
+Kokand Usbekistanis, Haft Kul seitse järve ning
+Khorog ja Gunt jõgi Tadžikistanis, Kow Ata
+maa-alune järv ja Köpetdag Türkmenistanis; Iraan —
+Qeshmi saar ja bandari rahvas, Pasargadae ja Kyros,
+Naqsh-e Rostam kaljuhauad, Bam kindluslinn, Nishapur
+turkiisi ja aedadega (Khayyami ja Attari olemasolevatest
+kaartidest eristatuna), Tus ja Ferdowsi, Hamadan ja
+Avicenna, Ardabil ja Sheikh Safi aserite maal, Urmia
+järv, Kandovani koopaküla, Palangan ja Hawraman
+hawrami kurdidega ning Hyrkaania mets ja Kaspia
+rannik gilakkide ja mazandarani rahvaga; Afganistan
+ja Pakistan — Jalalabad ja Nangarhar, Salangi kuru
+Hindu Kushis, Paghmani aiad, Samangan ja Takht-e
+Rustam, Koh-e Baba, Spin Ghar, Nagarparkar ja Jain
+templid Tharis, Ranikoti kindlus Sindhis, Uch Sharif
+ja Pakpattan Baba Faridiga Pandžabis, Harappa Induse
+oru linnana ning Khewra soolakaevandus Soolaahelikus.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+Tehniliselt jagati senine `data-videos.js` (743 KB)
+osadeks `data-videos-1.js` ja `data-videos-2.js`, et
+iga fail jääks mahupiirist allapoole; `index.html`
+laadib mõlemad osad.
+
+Saja kaheksakümne seitsmes laine lisas Ida-Aasia
+sügavamalt igaüks oma kaardina (uues failis
+`data-133.js`): Hiina — Shilin kivimets Kunmingi
+juures yi rahva maal, Xishuangbanna dai rahvas
+Lancang/Mekongi ääres (olemasolevatest Mekongi
+kaartidest eristatuna), Harbini jää- ja lumefestival
+Songhua jõe ääres, Laoshan mägi Qingdao juures,
+Nanjing ja Qinhuai jõgi raske ajalooga ausalt ja
+rahulikult, Wuhani Kollase Kure torn, Guangzhou
+kantoni ooper yueju, Quanzhou Kaiyuan tempel
+meresiiditee linnas, Xiameni Gulangyu klaverisaar,
+Jiayuguani kindlus Suure müüri lääneotsas, Zhangye
+Danxia värvilised mäed ja Kashgari vanalinn uiguuri
+rahvaga oma nimega (olemasolevast Turpani kaardist
+eristatuna, tänapäev ausalt ja rahulikult); Jaapan —
+Kasuga Taisha Nara hirvedega (olemasolevast Todai-ji
+kaardist eristatuna), Ginkaku-ji Hõbepaviljon Kyotos
+(olemasolevast Kinkaku-ji kaardist eristatuna),
+Byodo-in Uji Fööniksisaaliga, Osaka loss, Okayama
+Korakuen aed, Hakata Gion Yamakasa festival
+Fukuokas, Aso vulkaan Kumamotos, Sakurajima
+Kagoshima lahes, Takachiho kuristik Amaterasu
+legendiga ausalt legendina, Shuri loss Okinawal
+ryukyu rahvaga oma nimega (olemasolevast Okinawa
+sanshini kaardist eristatuna, tulekahju ja taastamine
+ausalt), Chuson-ji Hiraizumis kuldsaaliga ja Sado
+saar kaevurite raske tööga ausalt; Korea, Taiwan ja
+Mongoolia — Busan Gamcheon kultuuriküla
+(olemasolevast Haedong Yonggungsa kaardist
+eristatuna), Yeosu öine meri, Suncheoni laht
+pillirooga, Jinju laternafestival Nam jõe ääres,
+Seongsan Ilchulbong Jeju saarel (olemasolevast
+Hallasan/haenyeo kaardist eristatuna), Tainan ja
+Anping siraya rahva maal ausalt, Fo Guang Shan
+Kaohsiungis, Alishan mägi tsou rahvaga oma nimega,
+Lanyu saar tao rahvaga oma nimega, Naadam festival
+maadluse, ratsutamise ja vibulaskmisega,
+Amarbayasgalanti klooster ja Khangai mäed Orkhoni
+allikaid (olemasolevast Erdene Zuu kaardist
+eristatuna). Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja kaheksakümne kuues laine lisas Kagu-Aasia
+sügavamalt igaüks oma kaardina (uues failis
+`data-132.js`): Myanmar, Tai ja Laos — Sule pagood
+Yangonis, Shwethalyaungi lamav Buddha Bagos
+(olemasolevast bago-shwemawdaw kaardist eristatuna),
+Hsipaw ja shan rahvas, Kalaw Shani mägedes, Kuldne
+kolmnurk Sop Ruakis Mekongi ja Ruaki ühinemisel,
+Prang Sam Yot Lopburis, Erawani kosk
+Kanchanaburis, Phra Nakhon Khiri Phetchaburis,
+Chaiya ja Wat Phra Borommathat Tai lõunas, Don Det
+ja Si Phan Don nelja tuhande saarega, Luang Namtha
+ja akha rahvas ning Viengxay koopad Houaphanhis;
+Kambodža ja Vietnam — Beng Mealea džunglitempel,
+Banteay Chhmar khmeeride kindlus-tempel, Udongi
+mägi vana pealinna stuupadega, Kepi rannik ja Krabi
+turg, Cat Ba saar ja Lan Ha laht (olemasolevast
+ha-long-laht kaardist eristatuna), Tam Coc Ninh
+Binhis (olemasolevast bai-dinh-trang-an kaardist
+eristatuna), Ngu Hanh Son Marmormäed Da Nangis
+(olemasolevast da-nang-linh-ung kaardist
+eristatuna), Thap Doi chami tornid Quy Nhonis, Mui
+Ne punased ja valged duunid, Con Dao saared raske
+mäluga ausalt, Tra Su mangroovimets An Giangis ja
+Ca Mau neem Vietnami lõunatipus; Indoneesia,
+Malaisia, Filipiinid ja Ida-Timor — Candi Sukuh
+Lawu mäel Jaaval, Kawah Ijeni sinine tuli ja
+väävlikandjate raske töö ausalt, Pura Lempuyang
+Bali idas (olemasolevast besakih-pura kaardist
+eristatuna), Goa Gajah elevandikoobas Balil,
+Bunaken Sulawesi põhjas minahasa rahvaga, Wae Rebo
+küla Floresel manggaraide juures, Cheng Hoon Teng
+tempel Melakas, Cameron Highlandsi teeaiad orang
+asli rahvaste maal ausalt, Intramuros Manilas
+ajalooga ausalt, Taali vulkaan ja järv, Siquijori
+saar pärimustega legendina ja Atauro saar
+Ida-Timoris (olemasolevast cristo-rei-dili-timor
+kaardist eristatuna). Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne viies laine lisas Nepali, Bhutani,
+Tiibeti ja Himaalaja sügavamalt igaüks oma kaardina
+(uues failis `data-131.js`): Nepal — Chobari Jal
+Binayak Kathmandu oru väravas, Gokarna Mahadev Bagmati
+ääres (Karnataka Gokarna Mahabaleshwarist eristatuna),
+Banepa Chandeshwori newarite linnas, Panauti Indreshwar
+kolme jõe sangamas, Devdaha Maya Devi kodupaik
+(Lumbinist eristatuna), Ramgrami stuupa koliyade maal,
+Dolakha Bhimeshwar, Ghandruk gurungide küla Annapurna
+jalamil, Tal Barahi Phewa järve saarel (olemasolevast
+phewa-jarv kaardist eristatuna), Koshi jõgi seitsme
+harujõega, Ilam ja Kanyami teeaed limbu ja lepcha maal
+ning Ama Dablam sherpade Khumbu kohal; Bhutan —
+Changangkha Lhakhang Thimphus, Khamsum Yulley Namgyal
+Chorten Punakha orus, Jomolhari jumalanna mägi,
+Gangkhar Puensum ronimata püha mägi, Drukpa Kunley
+(olemasolevast chimi-lhakhang kaardist eristatuna), vibu
+laskmine rahvusspordina datse lauludega, rahvuslik õnn
+Bhutani mõõduna, Dechen Phodrang klooster, Trongsa Ta
+Dzong vahitorn (olemasolevast trongsa-dzong kaardist
+eristatuna), Lhuntse Dzong Kuri Chhu ääres, Nimalung
+klooster Bumthangis ja Drukgyel Dzong varemed Paro
+orus; Tiibet ja Himaalaja — Ramoche tempel Lhasas
+(Jokhangist eristatuna), Derge Parkhang puuplokk-
+trükikoda Khamis, Kumbum klooster Amdos Tsongkhapa
+sünnikohal (Gyantse Kumbumist eristatuna), Basum Tso
+järv Kongpos, Drak Yerpa koopad, Shalu klooster Butöni
+ajast, Trandruk tempel Yarlungi orus, Patrul Rinpoche
+ülevaatena, Shabkar Tsogdruk Rangdrol taimetoidu ja
+loomade kaastundega, Triten Norbutse Bon klooster
+Kathmandu orus (olemasolevast menri-bon-klooster
+kaardist eristatuna), Amnye Machen püha mägi Amdos ja
+Yumthangi org Sikkimis lepchade maal. Ajalugu ja legend
+on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne neljas laine lisas India piirkonnad
+sügavamalt igaüks oma kaardina (uues failis
+`data-130.js`): Põhja- ja Lääne-India — Punjabi naiste
+giddha boliyan ringilaul, Agroha Dham ja Agrasen
+Haryanas, Manimahesh yatra Chambas, Kartik Swami
+Rudraprayagis, Manganiyar ja Langa lauljakogukonnad
+Marwaris, Pabuji phad ja bhopa öölaul, Gujarati garba
+Navratri ring ja lok-dayro santvani õhtu, Kumar
+Gandharva Kabiri nirgun-laul Dewasist, Narmada
+parikrama, Jyotiba Kolhapuris ja warkari dindi-rühm
+ning ringan; Ida- ja Kesk-India — Mithila Sama-Chakeva
+õdede laul, Maa Mundeshwari Kaimuris, Sarna püha salu
+ja Jaher Than, ho rahva Mage Parab, Sambalpuri
+Rangabati, Boita Bandana paadilaul Odishas, Bhawaiya
+„Oo, gariyal vend“, Purulia Bhadu geet, Goalpariya
+lokgeet Assamis, kokboroki rahva Garia Puja Tripuras,
+Chhattisgarhi sua geet papagoilaul ja Guru Ghasidase
+Panthi geet; Lõuna-India — Arunagirinathari
+Thiruppugazh, Kannagi ja Silappadikaram, Kalpathy
+ratholsavam, Aranmula vallasadya paadisöök (olemasolevast
+Aranmula templikaardist eristatuna), Karnataka
+yakshagana, Kanakana Kindi Udupis (olemasolevast Udupi
+Krishna kaardist eristatuna), Kuchipudi Bhamakalapam,
+Godavari Pushkaram Rajahmundrys, gondide Nagoba jatara
+Adilabadis, Komuravelli Mallanna jatara, Goa shigmo ja
+Sao Joao püha. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja kaheksakümne kolmas laine lisas kristluse,
+judaismi ja islami palved ja laulud sügavamalt igaüks oma
+kaardina (uues failis `data-129.js`): kristlus — Alleluia
+gregoriaani kiitushüüd (olemasolevast Hallel kaardist
+eristatuna), Credo usutunnistus, Dies Irae reekviemi
+sekvents, Pange Lingua ja Tantum Ergo, Regina Caeli
+(olemasolevatest Ave Maria ja Salve Regina kaartidest
+eristatuna), Anima Christi, Memorare (omistus Clairvaux'
+Bernardile vaieldavana märgitud), Angelus palve, Be Thou
+My Vision iiri hümn, Abide with Me õhtuhümn, O Come, O
+Come Emmanuel advendihümn ja Swing Low, Sweet Chariot
+Aafrika-Ameerika spirituaal (orjuse ajalugu ausalt ja
+rahulikult, olemasolevast Wade in the Water kaardist
+eristatuna); judaism — Ana B'Koach kabala palve
+ülevaatena ilma salajaste juhenditeta, El Malei Rachamim
+mälestuspalve (olemasolevast Kaddish kaardist eristatuna),
+Yigdal, Ani Maamin (holokausti ajalugu ausalt ja
+rahulikult), Sim Shalom (olemasolevast Oseh Shalom
+kaardist eristatuna), Hashkiveinu õhtupalve, Ashrei
+Psalm 145 (olemasolevatest Psalm 150 ja Hallel kaartidest
+eristatuna), U'netaneh Tokef, Hinei Ma Tov, Etz Chayim
+Hi, Eliyahu Hanavi (olemasolevast Havdalah kaardist
+eristatuna) ja Chad Gadya (olemasolevast Dayenu kaardist
+eristatuna); islam — Bismillah iga alguse sõnad
+(olemasolevast Al-Fatiha kaardist eristatuna), Amana
+ar-Rasul Al-Baqarah viimased salmid, Al-Kafirun, Al-Asr,
+Al-Qadr suura tervikuna (olemasolevast Laylat al-Qadr
+kaardist eristatuna), Rabbana atina dua, Dua Qunut,
+Sayyidul Istighfar (olemasolevast Astaghfirullah kaardist
+eristatuna), La hawla wala quwwata, Tashahhud ehk
+Attahiyyat, Rabbi shrah li sadri Musa palve ja
+Al-Waqi'ah suura. Ajalugu ja legend on ausalt eristatud,
+rahvad ja traditsioonid oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata, salajasi
+tseremoonia- ega pühitsusjuhendeid ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne teine laine lisas sufismi ja bahai
+sügavamalt igaüks oma kaardina (uues failis
+`data-128.js`): sufi pühakud ja luuletajad — Rumi
+Mathnawi pilliroog (olemasolevast Konya sema kaardist
+eristatuna), Saadi Gulistan, Omar Khayyam Rubaiyat
+(autorluse ebakindlus ausalt märgitud), Jami Laila ja
+Majnun, Sanai Hadiqa, Ali Hujwiri Kashf al-Mahjub, Abu
+Talib al-Makki Qut al-Qulub, Harith al-Muhasibi, Dhu
+al-Nun al-Misri, Amir Khusrau, Baba Farid ja
+Nizamuddin Auliya; sufi ordud, mõisted ja litaniad —
+Kubrawiyya, Tijaniyya, Mouride ehk Muridiyya ja Amadou
+Bamba, fana ja baqa, wahdat al-wujud (olemasolevast Ibn
+Arabi kaardist eristatuna), maqamat ja ahwal, tawakkul,
+rida, muraqaba, khalwa ülevaatena (olemasolevast
+Khalwati ordu kaardist eristatuna), Hizb al-Bahr ja
+Dalail al-Khayrat; bahai — Tahirih Qurrat al-Ayn
+(hukkamine ausalt ja rahulikult), Bahiyyih Khanum, Lua
+Getsinger (Peidetud sõnad olid kogumikus juba olemas ja
+asendati), Neli orgu (olemasolevast Seitsme oru
+kaardist eristatuna), Shoghi Effendi, Universaalne
+Õiglusemaja, Haifa Maailmakeskus, Bahji
+Bahá’u’lláhi pühamu, Badi kalender, paastukuu ‘Alá
+ülevaatena, Wilmette palvemaja ja Martha Root.
+Ajalugu ja legend on ausalt eristatud, rahvad ja
+traditsioonid oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata, salajasi
+tseremoonia- ega pühitsusjuhendeid ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümne esimene laine lisas džainismi,
+sikhismi ja zoroastrismi sügavamalt igaüks oma kaardina
+(uues failis `data-127.js`): džainism — Bhaktamara
+Stotra, Kundakunda ja Samayasara, Umasvati Tattvartha
+Sutra, Hemachandra, Kalpa Sutra, Acaranga Sutra,
+Ratnatraya kolm kalliskivi, Nav Tattva üheksa tõde,
+Kevala Jnana, Brahmi ja Sundari, Padmavati ja
+Chakreshvari ning Das Lakshana Parva (Kalyan Mandir
+Stotra ja Logassa olid juba olemas ja asendati);
+sikhism — Bhai Mardana rabab, Bhai Gurdas Varan, Bhai
+Nand Lal Goya, Mata Gujri, Mata Sahib Kaur, Bibi Bhani,
+gurmukhi kiri, Nitnem viis bani ülevaatena, Dasam Granth
+ausalt (autorlus ja kuuluvus vaieldavana nimetatud),
+Zafarnama, Kartarpur Sahib ja Nankana Sahib;
+zoroastrism — Khshathra Vairya, Daena, Chinvat sild,
+Khordeh Avesta igapäevapalved, Mehregan, Tirgan, parsud
+ja Sanjan lugu pärimusena, Udvada Iranshah Atash Behram,
+Navjote ainult ülevaatena, Pouruchista, Gahanbar ja
+Khvarenah (Ashem Vohu, Yatha Ahu Vairyo, Yenghe Hatam,
+Haurvatat ja Ameretat ning Yalda olid juba olemas ja
+asendati). Ajalugu ja legend on ausalt eristatud, rahvad
+ja traditsioonid oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata, salajasi
+tseremoonia- ega pühitsusjuhendeid ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja kaheksakümnes laine lisas budistlikud mantrad,
+dharanid ja õpetused sügavamalt igaüks oma kaardina
+(uues failis `data-126.js`): dharanid ja bodhisattvad —
+Shurangama mantra (olemasolevast sitapatra kaardist
+eristatuna), Vajrasattva saja silbi mantra (lühikesest
+Vajrasattva kaardist eristatuna), üheteistkümne näoga
+Avalokiteshvara dharani, Pancaraksha viis kaitsedharanit
+ülevaatena, Vajra soomuse dharani, Maha Mani Vipula
+Vimana, Manjushri Namasangiti, kuuekäeline Mahakala
+(olemasolevast Mahakala kaardist eristatuna), Akasagarbha,
+Nairatmya ainult ülevaatena, Vajrabhairava (olemasolevast
+yamantaka kaardist eristatuna) ja Simhanada
+Avalokiteshvara; paali suutrad ja paritta kaitselaulud —
+Mangala Sutta, Ratana Sutta, Dhammapada, Sigalovada
+Sutta, paritta ülevaade, Dhammacakkappavattana Sutta,
+Bojjhanga paritta, Angulimala paritta ausalt ja
+rahulikult, Khandha paritta, Mora paritta, Atanatiya
+Sutta ja Jayamangala Gatha; õpetajad — Sariputta,
+Maha Moggallana, Maha Kassapa, Upali (kasti ebaõiglus
+rahulikult), Rahula Buddha poeg (Tiibeti kaitsjast
+eristatuna), Anathapindika, keiser Ashoka (Kalinga ausalt,
+vägivalda ülistamata), Hakuin, Ryokan, Ajahn Chah,
+Thich Nhat Hanh ja Ayya Khema (Buddha õpilasest Khemast
+eristatuna). Ajalugu ja legend on ausalt eristatud,
+rahvad ja traditsioonid oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata, salajasi
+juhendeid ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja seitsmekümne üheksas laine lisas tantra, yoga ja
+sisemised teed sügavamalt igaüks oma kaardina (uues failis
+`data-125.js`): tantra tekstid ja traditsioonid — Yogini,
+Kulacudamani, Shaktisangama ja Tantraraja tantra,
+Abhinavagupta Tantrasara, Kshemaraja, Utpaladeva,
+Vira-Shaiva ja Lingayat, Nath-traditsioon, Jalandharnath,
+Siddha-traditsioon ning Kapalika ausalt raskest ajaloost;
+yoga tekstid ja kaheksa liiget — Yoga Sutra salmid 1.14,
+2.1, 2.33 ja 2.42, ashtanga kaheksa liiget, yama viis
+tootust, niyama viis tava, Shiva Samhita, Goraksha
+Shataka, Yoga Yajnavalkya, Yoga Vasishtha ja
+Hatharatnavali; sisemised teed — 36 tattvat, kolm keha,
+prakriti ja purusha paarina (olemasolevast prakriti
+kaardist eristatuna), maya, avidya, samskara, vasana,
+pancha klesha, mumukshutva sügavamalt (olemasolevast
+nimekaardist eristatuna), shat-sampat, sadhana-chatushtaya
+ning atma-vichara ja Ramana Maharshi. Ajalugu ja legend
+on ausalt eristatud, tekstide kuuluvus ja dateering
+vaieldavana nimetatud, raskem ajalugu rahulikult,
+vägivalda ei ülistata, salajasi juhendeid ei õpetata,
+hingamine tunde järgi ilma pingeta, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Saja seitsmekümne kaheksas laine lisas Puranad ja
+upapuranad sügavamalt igaüks oma kaardina (uues failis
+`data-124.js`): Mahapuranade uued lood ja salmid —
+Bhagavata Rishabha õpetus poegadele, Shiva Purana
+Kartikeya sünd ja Tarakasura, Padma Purana Atmadeva,
+Dhundhukari ja Gokarna ning Papankusha Ekadashi ja
+Krodhana, Vishnu Purana Prithu ja Bhudevi, Markandeya
+Surya, Samjna ja Chhaya, Bhagavata Puranjana üheksa
+värava linn, Garuda Navagraha rahu palve, Brahma Purana
+Chandra, Tara ja Budha, Bhavishya Nagapanchami ja Astika,
+Linga Purana Shiva kaheksa kuju ning Vamana Saraswati
+Kurukshetras; upapuranad — Manava, Aushanas, Maricha
+(tark Marichi, mitte kuldhirv), Sanatana, Vishnu-dharma
+(olemasolevast Vishnudharmottarast eristatuna), Angirasa,
+Hamsa, Atma Purana, Dattatreya, Lakshmi Purana (Balaram
+Dasi odiakeelne teos), Renuka ja Kartikeya (nimekirjade
+erinevused ausalt märgitud); mahatmya'd ja õpetuslood —
+Venkatacala, Badarikashrama, Prayaga, Pushkara, Gaya,
+Arbuda (Abu mägi), Mathura ja Kaveri mahatmya, Ananta
+vrata lugu, Devi Bhagavata Navaratri mahatmya, Shibi
+dana lugu ning Shiva Purana Pradosha lugu (olemasolevast
+pradosha mantra kaardist eristatuna). Ajalugu ja legend on
+ausalt eristatud, tekstide kuuluvus ja dateering
+vaieldavana nimetatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate kaartidega
+duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Saja seitsmekümne seitsmes laine lisas Bhagavad Gita,
+eeposed ja õpetuslood sügavamalt igaüks oma kaardina (uues
+failis `data-123.js`): Bhagavad Gita uued salmid — 2.3
+Klaibyam Ma Sma, 2.13 Dehino Smin, 2.22 Vasansi Jirnani,
+2.48 Yogasthah Kuru, 2.62 Dhyayato Vishayan, 4.18 Karmany
+Akarma, 5.18 Vidya Vinaya, 6.16 Natyashnatas, 6.34
+Chanchalam Hi Manah, 9.29 Samo Ham, 12.8 Mayyeva Mana ja
+18.63 Vimrishyaitad; teised Gitad ja õpetusdialoogid — Anu
+Gita, Uttara Gita, Ashtavakra Gita, Avadhuta Gita, Shiva
+Gita (Padma Purana), Ganesha Gita, Hamsa Gita ja Bhikshu
+Gita (Bhagavata), Ribhu Gita, Brahma Gita (Skanda),
+Kapila ja Devahuti vestlus ning Pingala lugu Bhagavatast
+(olemasolevatest devahuti ja pingala-nadi kaartidest ausalt
+eristatuna); Mahabharata ja Ramayana õpetuslood — Guha ja
+Rama, Rishyasringa ja Shanta, Jabali ja Rama vestlus,
+Kabandha, Sharbhanga, Sita tuleproov ausalt ja väärikalt,
+Sita Valmiki ashramis, Tuladhara ja Jajali, Aruni ja
+Upamanyu, Uttanka, Parikshit ja Shringi ausalt ning
+Janamejaya madude ohver ausalt. Ajalugu ja legend on ausalt
+eristatud, tekstide kuuluvus ja dateering vaieldavana
+nimetatud, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Saja seitsmekümne kuues laine lisas Veda, Upanishadid ja
+varased tekstid sügavamalt igaüks oma kaardina (uues failis
+`data-122.js`): Rigveda ja Atharvaveda hümnid — Savitar
+(1.35), Pushan (1.42), Bhaga (7.41), Mitra (3.59), Rudra
+(2.33), Brihaspati/Brahmanaspati (2.23), Sarasvati jõehümn
+(6.61), Nadi Suktam jõgede hümn (10.75), Vishvakarman
+(10.81), Vata tuulehümn (10.168), Atharvaveda Prana Suktam
+(11.4) ja Vastoshpati kodu hümn (7.54; Samana ühtsuse hümn
+oleks olnud sisuline duplikaat Samjnana kaardiga ja asendati);
+Upanishadid — Muktika, Vajrasuchi (kes on braahmana, kasti
+ebaõiglus rahulikult ja ausalt), Garbha, Hamsa, Paramahamsa,
+Aruneyi, Ganapati, Sita, Dakshinamurti, Nadabindu,
+Tejobindu ja Mahavakya; Brahmana, Aranyaka, Samhita shakhad
+ja varased sutrad — Gopatha, Taittiriya, Jaiminiya ja
+Panchavimsha/Tandya Mahabrahmana, Aitareya ja Kaushitaki
+Aranyaka, Paippalada Atharvaveda, Kathaka ja Maitrayani
+Samhita, Baudhayana Sulba Sutra, Grihya Sutra ülevaade ja
+Panini Ashtadhyayi. Ajalugu ja legend on ausalt eristatud,
+austusvormid ausalt nimetatud, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kaheksakümne kuuenda laine järel:
+**5325 manustatud mängijat** ja **1228 mantrat
+kuulamislingiga** (senised 1214 pluss 14 uut lingiga
+kaarti saja kaheksakümne kuuendast lainest —
+yangon-sule-pagoda, bago-shwethalyaung,
+kalaw-shan-maed, golden-triangle-sop-ruak,
+kanchanaburi-erawan-kosk,
+phetchaburi-phra-nakhon-khiri, udong-magi,
+cat-ba-lan-ha, quy-nhon-thap-doi, pura-lempuyang,
+goa-gajah, melaka-cheng-hoon-teng, siquijor ja
+atauro; 22 uuel kaardil on kontrollitud mängija,
+lähedased vormid ja kogumikud pealkirjas ausalt
+märgitud, AI variandid kõrvale jäetud, ID-sid ei
+mõeldud välja).
+
+Laulumängijad saja kaheksakümne viienda laine järel:
+**5303 manustatud mängijat** ja **1214 mantrat
+kuulamislingiga** (senised 1214, uusi lingiga kaarte
+saja kaheksakümne viiendast lainest ei lisandunud;
+kõigil 36 uuel kaardil on kontrollitud mängija,
+lähedased vormid ja kogumikud pealkirjas ausalt
+märgitud, AI variandid kõrvale jäetud, ID-sid ei
+mõeldud välja).
+
+Laulumängijad saja kaheksakümne neljanda laine järel:
+**5267 manustatud mängijat** ja **1214 mantrat
+kuulamislingiga** (senised 1208 pluss 6 uut lingiga
+kaarti saja kaheksakümne neljandast lainest —
+kartik-swami-rudraprayag, boita-bandana-odisha,
+garia-puja-tripura, kannagi-silappadikaram,
+kuchipudi-bhamakalapam ja nagoba-jatara-adilabad;
+30 uuel kaardil on kontrollitud mängija, lähedased
+vormid ja kogumikud pealkirjas ausalt märgitud, AI
+variandid kõrvale jäetud, ID-sid ei mõeldud välja).
+
+Laulumängijad saja kaheksakümne kolmanda laine järel:
+**5237 manustatud mängijat** ja **1208 mantrat
+kuulamislingiga** (senised 1208, uusi lingiga kaarte
+saja kaheksakümne kolmandast lainest ei lisandunud;
+kõigil 36 uuel kaardil on kontrollitud mängija,
+lähedased vormid ja kogumikud pealkirjas ausalt
+märgitud, AI variandid kõrvale jäetud, ID-sid ei
+mõeldud välja).
+
+Laulumängijad saja kaheksakümne teise laine järel:
+**5201 manustatud mängijat** ja **1208 mantrat
+kuulamislingiga** (senised 1195 pluss 13 uut lingiga
+kaarti saja kaheksakümne teisest lainest —
+sanai-hadiqa, abu-talib-makki-qut-al-qulub,
+harith-al-muhasibi, dhu-al-nun-al-misri,
+kubrawiyya-ord, maqamat-ja-ahwal, rida-rahulolu,
+muraqaba-sudame-valve, lua-getsinger, neli-orgu,
+shoghi-effendi, badi-kalender ja martha-root;
+23 uuel kaardil on kontrollitud mängija, lähedased
+vormid ja kogumikud pealkirjas ausalt märgitud, AI
+variandid kõrvale jäetud, ID-sid ei mõeldud välja).
+
+Laulumängijad saja kaheksakümne esimese laine järel:
+**5178 manustatud mängijat** ja **1195 mantrat
+kuulamislingiga** (senised 1176 pluss 19 uut lingiga
+kaarti saja kaheksakümne esimesest lainest —
+kundakunda-samayasara, hemachandra-jain-opetaja,
+kalpa-sutra-jain, acaranga-sutra-jain,
+ratnatraya-kolm-kalliskivi, nav-tattva-jain,
+kevala-jnana-jain, brahmi-sundari-rishabha-tutred,
+jain-yakshini-padmavati-chakreshvari, gurmukhi-kiri,
+dasam-granth, khshathra-vairya-oige-voim,
+daena-sudametunnistus, chinvat-sild, tirgan-puha,
+parsi-sanjan-lugu, udvada-iranshah-atash-behram,
+pouruchista-zarathustra-tutar ja khvarenah-hiilgus;
+17 uuel kaardil on kontrollitud mängija, lähedased
+vormid ja kogumikud pealkirjas ausalt märgitud, AI
+variandid kõrvale jäetud, ID-sid ei mõeldud välja).
+
+Laulumängijad saja kaheksakümnenda laine järel:
+**5161 manustatud mängijat** ja **1176 mantrat
+kuulamislingiga** (senised 1166 pluss 10 uut lingiga
+kaarti saja kaheksakümnendast lainest —
+pancaraksha-dharanid, maha-mani-vipula-vimana,
+akasagarbha, nairatmya, dhammapada, sigalovada-sutta,
+upali, anathapindika, asoka-keiser ja ayya-khema;
+26 uuel kaardil on kontrollitud mängija, lähedased
+vormid ja kogumikud pealkirjas ausalt märgitud, AI
+variandid kõrvale jäetud, ID-sid ei mõeldud välja).
+
+Laulumängijad saja seitsmekümne üheksanda laine järel:
+**5135 manustatud mängijat** ja **1166 mantrat
+kuulamislingiga** (senised 1162 pluss 4 uut lingiga kaarti
+saja seitsmekümne üheksandast lainest — utpaladeva,
+siddha-traditsioon, goraksha-shataka ja hatharatnavali;
+32 uuel kaardil on kontrollitud mängija, lähedased vormid
+ja kogumikud pealkirjas ausalt märgitud, AI variandid
+kõrvale jäetud, ID-sid ei mõeldud välja).
+
+Laulumängijad saja seitsmekümne kaheksanda laine järel:
+**5103 manustatud mängijat** ja **1162 mantrat
+kuulamislingiga** (senised 1148 pluss 14 uut lingiga kaarti
+saja seitsmekümne kaheksandast lainest —
+bhagavata-rishabha-poegade-opetus,
+shiva-purana-tarakasura-kartikeya,
+vishnu-purana-prithu-bhudevi,
+markandeya-purana-surya-samjna-chhaya,
+bhagavata-puranjana-uheksa-varavat,
+garuda-purana-navagraha-shanti,
+brahma-purana-chandra-tara-budha,
+bhavishya-purana-nagapanchami-astika,
+linga-purana-ashtamurti-shiva, manava-upapurana,
+aushanas-upapurana, maricha-upapurana, angirasa-upapurana
+ja shibi-dana-katha-purana; 22 uuel kaardil on kontrollitud
+mängija, lähedased vormid ja kogumikud pealkirjas ausalt
+märgitud, AI variandid kõrvale jäetud, ID-sid ei mõeldud
+välja).
+
+Laulumängijad saja seitsmekümne seitsmenda laine järel:
+**5081 manustatud mängijat** ja **1148 mantrat
+kuulamislingiga** (senised 1128 pluss 20 uut lingiga kaarti
+saja seitsmekümne seitsmendast lainest — anu-gita,
+uttara-gita, ashtavakra-gita, avadhuta-gita,
+shiva-gita-padma-purana, ganesha-gita, hamsa-gita-bhagavata,
+bhikshu-gita-bhagavata, ribhu-gita, brahma-gita-skanda,
+kapila-devahuti-samvad, pingala-veshya-bhagavata,
+rishyasringa-shanta, jabali-rama-vestlus,
+sita-agni-pariksha-ausalt, tuladhara-jajali, aruni-upamanyu,
+uttanka-mahabharata, parikshit-shringi-ausalt ja
+janamejaya-sarpa-yajna-ausalt; 16 uuel kaardil on
+kontrollitud mängija — Gita salmidel peatükkide kogumikud ja
+täpsed salmid, eeposlugudel lähedased vormid pealkirjas
+ausalt märgitud; kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled ja loengud jäeti kõrvale, kus
+esitaja ei selgunud, on „tundmatu esitaja“).
+
+Saja seitsmekümne viies laine lisas hingamise, hommiku ja õhtu
+ning sisemise rahu igaüks oma kaardina (uues failis
+`data-121.js`): hingamise peenemad vormid — puraka
+sissehingamine, rechaka väljahingamine, nende tasakaal, bhramari
+pikem väljahingamine, moorchha ja plavini ainult ülevaatena ilma
+juhendamiseta, shavasana hingamine, yoga-nidra hingamisring,
+trataka hingamine, vairagya hingamine, sisemine vaikus ja
+nada-anusandhana; hommik — esimene valgus aknal, ärkamine enne
+koitu, hommikune vesi ja näo pesemine, hommikutee vaikus,
+linnulaul koidikul, päikesetõusu tervitus merel ja mäel,
+hommikune aed, tööle mineku hommik, vanaema hommik, hommik
+pärast vihma ja talvehommiku valgus; õhtu ja sisemine rahu —
+päikeseloojangu tänu, eha vaikus, õhtune lamp, päeva lõpetamine
+tänuga, andestus enne und, murede maha panemine, tähtede
+vaatamine, kuu tõus õhtul, õhtune aed, lapse õhtulugu,
+üksildane õhtu rahuga ja öövaikus enne und. Hingamine on alati
+tunde järgi ilma pingeta, hinge kinni hoidmist ei juhendata,
+ajalugu ja legend on ausalt eristatud, austusvormid ausalt
+nimetatud, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmekümne viienda laine järel:
+**5047 manustatud mängijat** ja **1110 mantrat
+kuulamislingiga** (senised 1102 pluss 8 uut lingiga kaarti saja
+seitsmekümne viiendast lainest — bhramari-pikem-valjahingamine,
+moorchha-ulevaade, plavini-ulevaade,
+hommikune-vesi-nao-pesemine, hommikune-aed, hommik-parast-vihma,
+ohtune-lamp ja oovaikus-enne-und; 28 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Saja seitsmekümne neljas laine lisas elusituatsioonid — kodu,
+pere, töö, reis, lein ja uus algus — sügavamalt igaüks oma
+kaardina (uues failis `data-120.js`): kodu ja pere — kolimine
+vanast kodust, esimene öö uues kodus, üürikodu rahulik
+elamine, naabritega rahu, pere söögilaud, lapse koolitee,
+noore lahkumine kodust, vanavanemate hool, lahkuminek
+väärikalt, üksilduse öö, kasulapse vastuvõtt ja lesk uuel
+hommikul; töö, reis ja otsused — töö kaotus väärikusega, uue
+töö otsimine, ametivahetus kesk-eas, pensionile jäämine,
+reisi algus, kojunaasmine reisilt, võõras linn esimesel
+päeval, keele õppimine täiskasvanuna, kirja saatmine
+kaugele, raske otsuse öö, vea parandamine ja võlast
+vabanemine ausalt; lein, tänu ja uus algus — sõbra kaotus,
+looma kaotus, lapse sünd perre, aia istutamine kevadel, kodu
+müük tänuga, sõbraga leppimine, saladuse hoidmine, ootamise
+päevad, aasta lõpu tänu, sünniaasta täis, uue nime võtmine
+ja esimene hommik pärast rasket aega. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmekümne neljanda laine järel:
+**5019 manustatud mängijat** ja **1102 mantrat
+kuulamislingiga** (senised 1100 pluss 2 uut lingiga kaarti
+saja seitsmekümne neljandast lainest —
+keele-oppimine-taiskasvanuna ja lapse-sund-perre; 34 uuel
+kaardil on kontrollitud mängija — kindlat inimhäälega laulu
+ei leitud ülejäänutele, AI-hääled jäeti kõrvale, lähedased
+vormid ja kogumikud on pealkirjas ausalt märgitud).
+
+Saja seitsmekümne kolmas laine lisas naised, emad, tüdrukud ja
+naiste hääled traditsioonides sügavamalt igaüks oma kaardina (uues
+failis `data-119.js`): budismi ja džainismi naised Mahaprajapati
+Gotami, Yasodhara, Kisa Gotami, Patacara, Ambapali, Visakha
+Migaramata, Uppalavanna, Khema, Dhammadinna, Therigatha vanemate
+nunnade laulud, Chandanbala ja Rajimati; India naised Chudala,
+Pramila naiste kuningriik legendina, Ambika ja Ambalika,
+Mangayarkarasi, Jahnava Devi, Vishnupriya Devi, Sachi Devi,
+Gauri Ma, Abbakka Chowta, Rudrama Devi, Didda ja Sembiyan
+Mahadevi; juudi, kristluse ja islami naishääled Miriam, Deborah,
+Hannah, Ruth ja Naomi, Esther, Maarja Magdaleena, Julian
+Norwichist, Fatima bint Muhammad, Aisha bint Abi Bakr, Hajar,
+Bilqis Sheba kuninganna ja Nana Asma'u. Ajalugu ja legend on
+ausalt eristatud, rahvad ja usundid oma nimedega, raskem ajalugu
+rahulikult, salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmekümne kolmanda laine järel:
+**4985 manustatud mängijat** ja **1100 mantrat
+kuulamislingiga** (senised 1079 pluss 21 uut lingiga kaarti
+saja seitsmekümne kolmandast lainest — mahaprajapati-gotami,
+patacara, visakha-migaramata, uppalavanna, khema, dhammadinna,
+therigatha-vanemad-nunnad, chudala, pramila-naiste-kuningriik,
+ambika-ambalika, jahnava-devi, vishnupriya-devi, abbakka-chowta,
+rudrama-devi, didda-kashmir, sembiyan-mahadevi,
+miriam-prohvetinna, deborah-kohtunik, aisha-bint-abi-bakr, hajar
+ja nana-asmau; 15 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas ausalt
+märgitud).
+
+Saja seitsmekümne teine laine lisas looduse, jõed, mäed, puud
+ja aastaaegade annid sügavamalt igaüks oma kaardina (uues
+failis `data-118.js`): Indravati, Musi, Koyna, Vaitarna,
+Ulhas, Purna, Girna, Panchganga, Varahi, Aghanashini, Bedti
+ja Chapora jõed; Ida-Ghatid, Anaimalai, Kardemomimäed,
+Shivalik, Dhauladhar, Pir Panjal, Seshachalam, Chamundi,
+Agasthyamalai, Similipal, Kalsubai ja Anjaneri mäed; amla,
+ashoka puu, mango, jamun, audumbara, durva rohi, kusha rohi,
+bambus, kookospalm, banaan, areeka ja suhkruroog. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu rahulikult, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmekümne teise laine järel:
+**4970 manustatud mängijat** ja **1079 mantrat
+kuulamislingiga** (senised 1068 pluss 11 uut lingiga kaarti
+saja seitsmekümne teisest lainest — koyna-jogi,
+vaitarna-jogi, ulhas-jogi, purna-jogi, girna-jogi,
+chapora-jogi, anaimalai-maed, kalsubai-magi,
+amla-amalaki-puu, kusha-darbha-rohi ja banaan-kadali;
+25 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas ausalt
+märgitud).
+
+Laulumängijad saja seitsmekümne esimese laine järel:
+**4945 manustatud mängijat** ja **1068 mantrat
+kuulamislingiga** (senised 1057 pluss 11 uut lingiga kaarti
+saja seitsmekümne esimesest lainest — kajari-teej,
+phulera-dooj, lathmar-holi-barsana, pola-bail-pola-maharashtra,
+narali-purnima, kambala-tulu, jonbeel-mela-tiwa,
+nongkrem-khasi, dree-apatani, gai-jatra-nepal ja
+esala-perahera-kandy; 25 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja seitsmekümnenda laine järel:
+**4920 manustatud mängijat** ja **1057 mantrat
+kuulamislingiga** (senised 1052 pluss 5 uut lingiga kaarti
+saja seitsmekümnendast lainest — gour-malda, kshirgram-yogadhya, bahula-ketugram, ujani-mangalchandi ja ratnavali-khanakul; 31 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja kuuekümne üheksanda laine järel:
+**4889 manustatud mängijat** ja **1052 mantrat
+kuulamislingiga** (senised 1047 pluss 5 uut lingiga kaarti
+saja kuuekümne üheksandast lainest — vaitheeswaran-koil, thirunageswaram-naganatha, keezhperumpallam-naganatha, kanjanur-agniswarar ja draksharamam-bhimeswara; 31 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja kuuekümne kaheksanda laine järel:
+**4858 manustatud mängijat** ja **1047 mantrat
+kuulamislingiga** (senised 1037 pluss 10 uut lingiga kaarti
+saja kuuekümne kaheksandast lainest — martand-paikese-tempel-kashmir, bhimakali-sarahan, shoolini-solan, kalinjar-neelkanth, siddhpur-bindu-sarovar, kundalpur-jain, brahmakund-rajgir, halebidu-hoysaleswara, moodabidri-jain-basadi ja melukote-cheluvanarayana; 26 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja kuuekümne seitsmenda laine järel:
+**4832 manustatud mängijat** ja **1037 mantrat
+kuulamislingiga** (senised 1023 pluss 14 uut lingiga kaarti
+saja kuuekümne seitsmendast lainest — vishnuswami-rudra-sampradaya, advaita-acharya, sanatana-goswami, jiva-goswami, haridasa-thakura, shyamananda, chandidas-bengali, kumbhandas-ashtachhap, krishnadas-ashtachhap, malukdas, charandas, mukundraj, changdev ja visoba-khechar; 22 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja kuuekümne kuuenda laine järel:
+**4810 manustatud mängijat** ja **1023 mantrat
+kuulamislingiga** (senised 1011 pluss 12 uut lingiga kaarti
+saja kuuekümne kuuendast lainest — rama-bharadvaja-kohtumine,
+rama-sugriva-kroonimine, rama-vibhishana-kroonimine,
+rama-hanuman-kohtumine-kishkindhas, bhima-kirmira-mets-ausalt,
+duryodhana-bhanumati-legend, drona-drupada-soprus-ausalt,
+arjuna-jayadratha-ausalt, kripa-acharya-ausalt,
+yudhishthira-yaksha-kusimused, yudhishthira-nahusha-ausalt ja
+iravan-ausalt; 24 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled
+jäeti kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja kuuekümne viienda laine järel:
+**4786 manustatud mängijat** ja **1011 mantrat
+kuulamislingiga** (senised 1001 pluss 10 uut lingiga kaarti
+saja kuuekümne viiendast lainest — sadyojata-shiva,
+vamadeva-shiva, shiva-pashupatastra-arjuna,
+vishnu-parashurama-kartavirya, sri-stuti-vedanta-desika,
+kamasikashtakam-vishnu, devanayaka-panchashat,
+bhagavad-dhyana-sopanam, vishnu-lakshmi-samudra-manthana ja
+varadaraja-panchashat; 26 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja kuuekümne neljanda laine järel:
+**4760 manustatud mängijat** ja **1001 mantrat
+kuulamislingiga** (senised 997 pluss 4 uut lingiga kaarti
+saja kuuekümne neljandast lainest — haat-kalika-gangolihat,
+kiriteshwari-devi, tamreswari-sadiya ja pochamma-devi; 32 uuel
+kaardil on kontrollitud mängija — kindlat inimhäälega laulu ei
+leitud ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja kuuekümne kolmanda laine järel:
+**4728 manustatud mängijat** ja **997 mantrat
+kuulamislingiga** (senised 988 pluss 9 uut lingiga kaarti
+saja kuuekümne kolmandast lainest — bendigo-dja-dja-wurrung,
+katherine-jawoyn, launceston-kanamaluka, napier-ahuriri,
+whangarei-te-tai-tokerau, invercargill-waihopai, nelson-whakatu,
+lautoka-fiji ja nauru-yaren; 27 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja kuuekümne teise laine järel:
+**4701 manustatud mängijat** ja **988 mantrat
+kuulamislingiga** (senised 982 pluss 6 uut lingiga kaarti
+saja kuuekümne teisest lainest — tulum-maya,
+san-salvador-pipil, colon-panama-congo, galapagos-sared,
+esmeraldas-marimba ja trujillo-marinera; 30 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja kuuekümne esimese laine järel:
+**4671 manustatud mängijat** ja **982 mantrat
+kuulamislingiga** (senised 976 pluss 6 uut lingiga kaarti
+saja kuuekümne esimesest lainest — saqqara-memphis-egiptus,
+kayes-senegal-jogi-mali, malabo-bioko, kisangani-kongo-jogi,
+benguela-catumbela ja antsirabe-vakinankaratra; 30 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja kuuekümnenda laine järel:
+**4641 manustatud mängijat** ja **976 mantrat
+kuulamislingiga** (senised 968 pluss 8 uut lingiga kaarti
+saja kuuekümnendast lainest — ljubljana-sloveenia,
+bled-jarv-sloveenia, piran-sloveenia, paphos-kupros,
+dijon-prantsusmaa, frankfurt-saksamaa, uppsala-rootsi ja
+oulu-soome; 28 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne üheksanda laine järel:
+**4613 manustatud mängijat** ja **968 mantrat
+kuulamislingiga** (senised 963 pluss 5 uut lingiga kaarti
+saja viiekümne üheksandast lainest — musandam-khasab,
+failaka-kuwait, sharjah-uae, farasan-saared ja
+samsun-turgi; 31 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne kaheksanda laine järel:
+**4582 manustatud mängijat** ja **963 mantrat
+kuulamislingiga** (senised 960 pluss 3 uut lingiga kaarti
+saja viiekümne kaheksandast lainest — yaghnob-org,
+lut-korbe-kalutid ja nuristan-rahvad; 33 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei
+leitud ülejäänutele, AI-hääled jäeti kõrvale, lähedased
+vormid ja kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne seitsmenda laine järel:
+**4549 manustatud mängijat** ja **960 mantrat
+kuulamislingiga** (senised 954 pluss 6 uut lingiga kaarti
+saja viiekümne seitsmendast lainest —
+qufu-konfutsiuse-tempel, zhangjiajie, pingyao-vanalinn,
+turpan-uiguuri-rahvas, takayama-festival ja
+gandantegchinlen-klooster; 30 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne kuuenda laine järel:
+**4519 manustatud mängijat** ja **954 mantrat
+kuulamislingiga** (senised 953 pluss 1 uus lingiga kaart
+saja viiekümne kuuendast lainest — aceh-baiturrahman;
+35 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja viiekümne viienda laine järel:
+**4484 manustatud mängijat** ja **953 mantrat
+kuulamislingiga** (senised 947 pluss 6 uut lingiga kaarti
+saja viiekümne viiendast lainest — atisha-kadam-tibet,
+sakya-klooster, menri-bon-klooster, lhasa-barkhor,
+yumbulagang-yarlung, punane-panda-habre; 30 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne neljanda laine järel:
+**4454 manustatud mängijat** ja **947 mantrat
+kuulamislingiga** (senised 943 pluss 4 uut lingiga kaarti
+saja viiekümne neljandast lainest — vrindavan-govind-dev,
+neermahal-tripura, nicobar-saared, minicoy-maliku;
+32 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas ausalt
+märgitud).
+
+Laulumängijad saja viiekümne kolmanda laine järel:
+**4422 manustatud mängijat** ja **943 mantrat
+kuulamislingiga** (senised 939 pluss 4 uut lingiga kaarti
+saja viiekümne kolmandast lainest — yunus-dua,
+ayyub-kannatlikkus, bilal-ibn-rabah, dua-vanemate-eest;
+32 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas ausalt
+märgitud).
+
+Laulumängijad saja viiekümne teise laine järel:
+**4390 manustatud mängijat** ja **939 mantrat
+kuulamislingiga** (senised 927 pluss 12 uut lingiga kaarti
+saja viiekümne teisest lainest — bayazid-bastami,
+junayd-bagdad, hasan-al-basri, ibrahim-ibn-adham,
+fatima-nishapur, suhrawardi-ord, kitab-i-aqdas,
+kitab-i-iqan, uheksateistkumne-paeva-puha, hoa-hao,
+tenrikyo, konkokyo; 24 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümne esimese laine järel:
+**4366 manustatud mängijat** ja **927 mantrat
+kuulamislingiga** (senised 907 pluss 20 uut lingiga kaarti
+saja viiekümne esimesest lainest — kalyan-mandir-stotra,
+sallekhana-jain, jain-toit-ahimsa-kook, akal-takht,
+kolm-sammast-naam-kirat-vand, sarbat-da-bhala,
+khanda-nishan-sahib, panj-kakar-viis-kd,
+sikh-naised-mata-khivi-mai-bhago, humata-hukhta-hvarshta,
+yenghe-hatam, kem-na-mazda, hormazd-yasht,
+tir-tishtrya-yasht, bahram-verethragna-yasht, ashi-yasht,
+atar-tuli-yazd, sudreh-kusti, gahambar-puhad,
+saoshyant-frashokereti; 16 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale, lähedased vormid ja kogumikud on
+pealkirjas ausalt märgitud).
+
+Laulumängijad saja viiekümnenda laine järel:
+**4350 manustatud mängijat** ja **907 mantrat
+kuulamislingiga** (senised 892 pluss 15 uut lingiga kaarti
+saja viiekümnendast lainest — janguli, hariti-budistlik,
+candraprabha-bodhisattva, lalitavistara, asanga-vasubandhu,
+chandrakirti, aryadeva, kamalashila, dharmakirti,
+tilopa-saraha, kolm-tunnust-tilakkhana, kümme-bhumit, trikaya,
+ashtamangala, mahamudra-ulevaade; 21 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja neljakümne üheksanda laine järel:
+**4329 manustatud mängijat** ja **892 mantrat
+kuulamislingiga** (sama arv kui enne; kõigil 36 uuel kaardil
+on kontrollitud mängija — inimhäälega laul, lähedased vormid
+ja kogumikud on pealkirjas ausalt märgitud, AI-hääled jäeti
+kõrvale).
+
+Laulumängijad saja neljakümne kaheksanda laine järel:
+**4293 manustatud mängijat** ja **892 mantrat
+kuulamislingiga** (senised 884 pluss 8 uut lingiga kaarti
+saja neljakümne kaheksandast lainest —
+bhagavata-jadabharata-rahugana,
+bhagavata-vritrasura-indra, vishnu-purana-khatvanga,
+agni-purana-vastu-templi-ehitus,
+narada-purana-mohini-ekadashi, kurma-purana-vyasa-gita,
+shiva-dharmottara-upapurana, ekamra-purana-bhubaneswar;
+28 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale, lähedased vormid ja kogumikud on pealkirjas
+ausalt märgitud).
+
+Laulumängijad saja neljakümne seitsmenda laine järel:
+**4265 manustatud mängijat** ja **884 mantrat
+kuulamislingiga** (senised 873 pluss 11 uut lingiga kaarti
+saja neljakümne seitsmendast lainest —
+gita-3-27-prakriteh-kriyamanani, gita-4-11-ye-yatha-mam,
+gita-6-6-bandhur-atma, gita-6-35-abhyasena-tu-kaunteya,
+gita-8-7-tasmat-sarveshu-kaleshu,
+ramayana-vishvamitra-tataka-vadha-ausalt,
+ramayana-panchavati-shurpanakha-ausalt,
+ramayana-sita-harana-maricha, mahabharata-vidura-niti,
+mahabharata-krishna-vishvarupa-sabha,
+mahabharata-bhishma-sharashayya; 25 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja neljakümne kuuenda laine järel:
+**4240 manustatud mängijat** ja **873 mantrat
+kuulamislingiga** (senised 859 pluss 14 uut lingiga kaarti
+saja neljakümne kuuendast lainest —
+indra-vritra-humn-rigveda, ashvinid-koidiku-humn,
+dyava-prithivi-taevas-maa, rodasi-marutide-kaaslane,
+agnihotra-hommikune-tuleohver, darsha-purnamasa-kuuohvrid,
+samaveda-vamadevya-saman, chandogya-vaishvanara-vidya,
+raikva-vankri-all-chandogya, nachiketa-kolm-soovi-katha,
+katha-keha-vanker-ratha, katha-shreyas-preyas,
+mundaka-para-apara-vidya,
+chandogya-indra-virochana-prajapati; 22 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale, lähedased vormid ja
+kogumikud on pealkirjas ausalt märgitud).
+
+Laulumängijad saja neljakümne viienda laine järel:
+**4218 manustatud mängijat** ja **859 mantrat
+kuulamislingiga** (senised 850 pluss 9 uut lingiga kaarti
+saja neljakümne viiendast lainest —
+gandhari-nadi, hastijihva-nadi, shankhini-nadi,
+sama-vritti-hingamine, vishama-vritti-hingamine,
+sahita-kumbhaka, shanmukhi-mudra, nasikagra-drishti, samyama;
+27 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale).
+
+Laulumängijad saja neljakümne neljanda laine järel:
+**4191 manustatud mängijat** ja **850 mantrat
+kuulamislingiga** (senised 838 pluss 12 uut lingiga kaarti
+saja neljakümne neljandast lainest —
+namakarana-nimepanek, upanayana-püha-niit, grihastha-pereelu,
+vanaprastha-metsa-etapp, sannyasa-lahtiütlemine,
+punyaha-õnnistuspäev, krodha-viha-jahutamine,
+lobha-ahnuse-lahtilaskmine, irshya-kadeduse-vabastamine,
+nirasha-pettumus, asha-lootus, mauna-vaikuse-päev; 24 uuel
+kaardil on kontrollitud mängija — kindlat inimhäälega laulu ei
+leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja neljakümne kolmanda laine järel:
+**4167 manustatud mängijat** ja **838 mantrat
+kuulamislingiga** (senised 832 pluss 6 uut lingiga kaarti
+saja neljakümne kolmandast lainest —
+avvaiyar, madhushravani, khudurukuni-osha, annaprashana, vishpala,
+mudgalani; 30 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja neljakümne teise laine järel:
+**4137 manustatud mängijat** ja **832 mantrat
+kuulamislingiga** (senised 827 pluss 5 uut lingiga kaarti
+saja neljakümne teisest lainest —
+chandra-tal, suraj-tal, nachiketa-tal, neelkanth-garhwal,
+changabang-magi; 31 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja neljakümne esimese laine järel:
+**4106 manustatud mängijat** ja **827 mantrat
+kuulamislingiga** (senised 822 pluss 5 uut lingiga kaarti
+saja neljakümne esimesest lainest —
+baisakhi, puthandu, dev-uthani-ekadashi, jitiya, behdienkhlam; 31 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Saja neljakümnes laine lisas Ida ja Lääne India templid,
+pühad linnad ja traditsioonid sügavamalt, mida veel ei olnud
+(uues failis `data-86.js`): Odisha Samaleswari Sambalpuris,
+Manikeswari Kalahandis, Ghanteswari kellade tempel, Huma
+kaldu tempel, Nrusinghanath, Harishankar, Kapilash,
+Dhabaleswar saaretempel, Charchika Bankis, Sarala Jhankadis,
+Biraja Jajpuris ja Budhi Thakurani Berhampuris; Bengali
+Mayapur ja Nabadwip Chaitanya radadel, Kamarpukur
+Ramakrishna ja Jayrambati Sarada Devi sünnikodud,
+Tarakeshwar ja Bakreshwar Shiva paigad, Assami Navagraha
+ja Dirgheshwari Guwahatis, Hayagriva Madhava Hajos
+(budistlikud ja hindu palverändurid austusega kõrvuti),
+Batadrava Than Sankardevi radadel, Sivadol Sivasagaris
+ning Jharkhandi Basukinath; Lääne-India Salangpuri
+Kashtabhanjan Hanuman, Jamnagari Bala Hanuman katkematu
+Ram Dhuniga, Goa Shantadurga, Mahalsa, Lairai Shirgaos,
+Tambdi Surla Mahadev metsatempel ja Saptakoteshwar Narves
+(templite ümberpaigutamine Portugali ajal ausalt),
+Maharashtra Audumbar, Narsobachi Wadi ja Ganagapur
+Dattatreya paigad, Akkalkot Swami Samarth ning Nandedi
+Hazur Sahib sikhide püha paigana austusega. Ajalugu ja
+legend on ausalt eristatud, raskem ajalugu rahulikult,
+rahvad oma nimedega, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja neljakümnenda laine järel:
+**4075 manustatud mängijat** ja **822 mantrat
+kuulamislingiga** (senised 814 pluss 8 uut lingiga kaarti
+saja neljakümnendast lainest —
+ghanteswari-sambalpur, nrusinghanath, harishankar-odisha,
+kapilash-dhenkanal, charchika-banki, dirgheshwari-guwahati,
+sivadol-sivasagar, basukinath-dumka; 28 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne üheksanda laine järel:
+**4047 manustatud mängijat** ja **814 mantrat
+kuulamislingiga** (senised 800 pluss 14 uut lingiga kaarti
+saja kolmekümne üheksandast lainest —
+sankaranarayanar-koil, courtallam-kutralanathar,
+kumbakonam-sarangapani, padmanabhaswamy-thiruvananthapuram,
+haripad-subrahmanya, chettikulangara-bhagavathy,
+mannarasala-nagaraja, thiruvalla-srivallabha,
+pandalam-ayyappa, thrissur-vadakkunnathan,
+ekambareswarar-kanchipuram, kodumudi-magudeswarar,
+karur-pasupatheswarar, vaikom-mahadeva; 22 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne kaheksanda laine järel:
+**4025 manustatud mängijat** ja **800 mantrat
+kuulamislingiga** (senised 790 pluss 10 uut lingiga kaarti
+saja kolmekümne kaheksandast lainest —
+rudranath-panch-kedar, kalpeshwar-panch-kedar,
+kasar-devi-almora, surkanda-devi, charbhuja-garhbor,
+galta-ji-jaipur, kaleshwaram-mukteshwara,
+jogulamba-alampur, hanamkonda-tuhande-samba-tempel,
+ramappa-palampet; 26 uuel kaardil on kontrollitud mängija
+— kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne seitsmenda laine järel:
+**3999 manustatud mängijat** ja **790 mantrat
+kuulamislingiga** (senised 781 pluss 9 uut lingiga kaarti
+saja kolmekümne seitsmendast lainest — sahajo-bai, daya-bai,
+savata-mali, premanand-bhatt, pey-alvar, thirumalisai-alvar,
+devara-dasimayya, vijaya-dasa, gopalakrishna-bharati; 27
+uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale).
+
+Laulumängijad saja kolmekümne kuuenda laine järel:
+**3972 manustatud mängijat** ja **781 mantrat
+kuulamislingiga** (senised 770 pluss 11 uut lingiga kaarti
+saja kolmekümne kuuendast lainest — aristasura-krishna,
+chanura-mushtika-mathura, dantavakra-krishna,
+salva-saubha-krishna, ugrasena-mathura, viradha-rama,
+sharabhanga-rama, sutikshna-agastya-rama, agni-pariksha-sita,
+ghatotkacha-karna, mahaprasthana-yudhishthira-koer; 25 uuel
+kaardil on kontrollitud mängija — kindlat inimhäälega laulu ei
+leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne viienda laine järel:
+**3947 manustatud mängijat** ja **770 mantrat
+kuulamislingiga** (senised 754 pluss 16 uut lingiga kaarti
+saja kolmekümne viiendast lainest — virabhadra-daksha-yajna,
+shiva-atmalinga-gokarna, shiva-sharabha-narasimha,
+shiva-panchamukha, ekadasha-rudra, vishnu-kaustubha-mani,
+vishnu-ambarisha-durvasa, vishnu-rantideva, atikaya-ravana-putra,
+prahasta-rakshasa, khara-dushana, tataka-vadha,
+kabandha-rakshasa, sampati-jatayu-venna, trijata-lanka,
+guha-nishada; 20 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne neljanda laine järel:
+**3927 manustatud mängijat** ja **754 mantrat
+kuulamislingiga** (senised 729 pluss 25 uut lingiga kaarti
+saja kolmekümne neljandast lainest — bhramari-devi, kaushiki-devi,
+aparajita-devi, shivaduti, ugra-tara, raksha-kali, bhudevi,
+arundhati-devi, sarada-jogi, varaha-jogi, gosthani-jogi,
+champavathi-jogi, bahuda-jogi, mahendratanaya-jogi, langulya-jogi,
+wainganga-jogi, wardha-jogi, penganga-jogi, manjira-jogi,
+ghataprabha-jogi, malaprabha-jogi, vedavati-jogi, hemavati-jogi,
+kabini-jogi, kollidam-jogi; 11 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne kolmanda laine järel:
+**3916 manustatud mängijat** ja **729 mantrat
+kuulamislingiga** (senised 723 pluss 6 uut lingiga kaarti
+saja kolmekümne kolmandast lainest — suur-vallrahu-rannikurahvad,
+aoraki-ngai-tahu, trobriand-kiriwina-kilivila, pohnpei-nan-madol,
+bora-bora, raiatea-taputapuatea; 30 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne teise laine järel:
+**3886 manustatud mängijat** ja **723 mantrat
+kuulamislingiga** (senised 712 pluss 11 uut lingiga kaarti
+saja kolmekümne teisest lainest — suur-orjajarv-tu-nedhe,
+nelson-jogi-manitoba, snake-jogi-pikuunen, yukon-jogi, denali-magi,
+nimiipuu-nez-perce, raramuri-rahvas, usumacinta-jogi, maranon-jogi,
+ucayali-jogi, madre-de-dios-jogi; 25 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümne esimese laine järel:
+**3861 manustatud mängijat** ja **712 mantrat
+kuulamislingiga** (senised 698 pluss 14 uut lingiga kaarti
+saja kolmekümne esimesest lainest — valge-niilus-bahr-al-jabal,
+atbara-jogi, omo-jogi-org, malawi-jarv-nyasa, kivu-jarv-rwanda,
+elgon-magi, rwenzori-margherita, tibesti-emi-koussi, lualaba-jogi,
+kunene-jogi, orange-gariep, luangwa-org, luba-rahvas, san-rahvas;
+22 uuel kaardil on kontrollitud mängija — kindlat inimhäälega laulu
+ei leitud ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kolmekümnenda laine järel:
+**3839 manustatud mängijat** ja **698 mantrat
+kuulamislingiga** (senised 691 pluss 7 uut lingiga kaarti
+saja kolmekümnendast lainest — cetinje-montenegro,
+aarhus-taani, turku-soome, mariehamn-aland, osmussaar-eesti,
+vaindloo-ausalt, vohandu-jogi-eesti; 29 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kahekümne üheksanda laine järel:
+**3810 manustatud mängijat** ja **691 mantrat
+kuulamislingiga** (senised 688 pluss 3 uut lingiga kaarti
+saja kahekümne üheksandast lainest — pamukkale-turgi,
+efesos-turgi, sevani-jarv; 33 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kahekümne kaheksanda laine järel:
+**3777 manustatud mängijat** ja **688 mantrat
+kuulamislingiga** (senised 681 pluss 7 uut lingiga kaarti
+saja kahekümne kaheksandast lainest — tian-shan-maed,
+balkhash-jarv, syr-darya-jogi, amu-darya-jogi, kerman-iraan,
+helmand-jogi, zagros-maed; 29 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kahekümne seitsmenda laine järel:
+**3748 manustatud mängijat** ja **681 mantrat
+kuulamislingiga** (senised 667 pluss 14 uut lingiga kaarti
+saja kahekümne seitsmendast lainest — songshan-maed,
+hengshan-pohja, hengshan-louna, xihu-laanejarv, qingming-puha,
+dewa-sanzan, dazaifu-tenmangu, sumiyoshi-taisha, kashima-jingu,
+atsuta-jingu, suwa-taisha, beopjusa, gobi-korbe,
+erdene-zuu-orkhon; 22 uuel kaardil on kontrollitud mängija —
+kindlat inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale).
+
+Laulumängijad saja kahekümne kuuenda laine järel:
+**3726 manustatud mängijat** ja **667 mantrat
+kuulamislingiga** (senised 656 pluss 11 uut lingiga kaarti
+saja kahekümne kuuendast lainest — sagaing-maed, koh-ker,
+phnom-kulen, sambor-prei-kuk, ha-long-laht, po-nagar-nha-trang,
+banda-saared-maluku, langkawi-saared, moriones-marinduque,
+pahiyas-lucban, ramelau-magi-timor; 25 uuel kaardil on
+kontrollitud mängija — kindlat inimhäälega laulu ei leitud
+ülejäänutele, AI-hääled jäeti kõrvale).
+
+Laulumängijad saja kahekümne viienda laine järel:
+**3701 manustatud mängijat** ja **656 mantrat
+kuulamislingiga** (senised 646 pluss 10 uut lingiga kaarti
+saja kahekümne viiendast lainest — dolpo-shey-phoksundo, rara-jarv-mugu, tilicho-jarv, makalu-magi, manaslu-magi, gasa-dzong, laya-kula, lunana-org, tingri-org, shishapangma-magi;
+26 uuel kaardil on kontrollitud mängija — kindlat
+inimhäälega laulu ei leitud ülejäänutele, AI-hääled jäeti
+kõrvale).
+
+Laulumängijad saja kahekümne neljanda laine järel:
+**3675 manustatud mängijat** ja **646 mantrat
+kuulamislingiga** (senised 642 pluss 4 uut lingiga kaarti
+saja kahekümne neljandast lainest — danteshwari-dantewada,
+shani-shingnapur-maharashtra, lepakshi-veerabhadra-andhra ja
+cellular-jail-andaman-ausalt; 32 uuel kaardil on kontrollitud
+mängija — kindlat inimhäälega laulu ei leitud ülejäänutele,
+AI-hääled jäeti kõrvale).
+
 Saja seitsmes laine jätkas pühakute, luuletajate ja lauljatega — bhakti
 pühakute uued lood ja laulud (uues failis `data-53.js`): Lõuna-India
 alvarid ja õpetajad (Nammalvar, Periyalvar, Kulasekhara, Tirumangai,
@@ -3272,7 +6390,7 @@ Sanskriti traditsioonides on mantrid tuhandeid ja ühtset lõplikku nimekirja po
 Entsüklopeedia kasvab lainetena, kuni kõik tuntud mantrad on koos. Andmestruktuur:
 uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
 „Failistruktuur ja avaldamine“ üleval); kontrollitud video lisatakse
-`data-videos.js` faili slug'i järgi.
+viimasesse videofaili (`data-videos-2.js`) slug'i järgi.
 
 1. **Jumalannad ja Dasha Mahavidya** — teises laines tehtud; edasi Gayatri
    jumalannana, Durga 9 kuju (Navadurga), Lakshmi 8 kuju (Ashta Lakshmi),
@@ -3292,8 +6410,8 @@ uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 3423/3961 mantral on manustatud mängija; ülejäänud
-    538 juurde otsida kontrollitud
+10. **Videote täitmine** — 6082/7561 mantral on manustatud mängija; ülejäänud
+    1479 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -3323,7 +6441,8 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
 **Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
-`data-1.js` … `data-60.js` ja `data-videos.js` failideks (igaüks alla
+`data-1.js` … `data-160.js` ning `data-videos-1.js` ja
+`data-videos-2.js` failideks (igaüks alla
 ~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
 kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
