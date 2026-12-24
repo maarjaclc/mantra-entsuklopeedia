@@ -1,8 +1,8 @@
 # Mantra entsüklopeedia
 
 Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
-`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-160.js`
-(mantrad osadena) ning `data-videos-1.js` ja `data-videos-2.js`
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-260.js`
+(mantrad osadena) ning `data-videos-1.js`, `data-videos-2.js` ja `data-videos-3.js`
 (kontrollitud videod osadena).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
 
@@ -10,8 +10,8 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
 hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
-laadib failid järjekorras `data-1.js` … `data-160.js`,
-`data-videos-1.js`, `data-videos-2.js` ja
+laadib failid järjekorras `data-1.js` … `data-260.js`,
+`data-videos-1.js`, `data-videos-2.js`, `data-videos-3.js` ja
 viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
 `window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
 jumalatest ja jumalannadest, kellele mantrad on pühendatud.
@@ -20,8 +20,8 @@ Tulevased lained: iga uus laine lisab **uue** `data-N.js` faili (järgmine
 number, alla ~750 KB; vajadusel mitu) ja lisab selle `index.html`
 laadimisjärjekorda enne videofaile — olemasolevaid andmefaile
 ei kasvatata. Uued videod lähevad viimasesse videofaili
-(`data-videos-2.js`); kui see kasvab üle ~750 KB, lisatakse
-`data-videos-3.js` jne osa ja see pannakse `index.html`
+(`data-videos-3.js`); kui see kasvab üle ~750 KB, lisatakse
+`data-videos-4.js` jne osa ja see pannakse `index.html`
 laadimisjärjekorda. Avaldamisel saadetakse korraga ainult muudetud/uued failid
 (mitte kogu kausta), et päring jääks mahupiirist allapoole; esimesel
 jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
@@ -29,7 +29,7 @@ jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
 
 ## Sisu
 
-Kahesaja neljateistkümnendas laines on kokku **7561 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast + 36 saja viiendast + 37 saja kuuendast + 36 saja seitsmendast + 36 saja kaheksandast + 36 saja üheksandast + 36 saja kümnendast + 36 saja üheteistkümnendast + 36 saja kaheteistkümnendast + 36 saja kolmeteistkümnendast + 36 saja neljateistkümnendast + 36 saja viieteistkümnendast + 36 saja kuueteistkümnendast + 36 saja seitsmeteistkümnendast + 36 saja kaheksateistkümnendast + 36 saja üheksateistkümnendast + 36 saja kahekümnendast + 36 saja kahekümne esimesest + 36 saja kahekümne teisest + 36 saja kahekümne kolmandast + 36 saja kahekümne neljandast + 36 saja kahekümne viiendast + 36 saja kahekümne kuuendast + 36 saja kahekümne seitsmendast + 36 saja kahekümne kaheksandast + 36 saja kahekümne üheksandast + 36 saja kolmekümnendast + 36 saja kolmekümne esimesest + 36 saja kolmekümne teisest + 36 saja kolmekümne kolmandast + 36 saja kolmekümne neljandast + 36 saja kolmekümne viiendast + 36 saja kolmekümne kuuendast + 36 saja kolmekümne seitsmendast + 36 saja kolmekümne kaheksandast + 36 saja kolmekümne üheksandast + 36 saja neljakümnendast + 36 saja neljakümne esimesest + 36 saja neljakümne teisest + 36 saja neljakümne kolmandast + 36 saja neljakümne neljandast + 36 saja neljakümne viiendast + 36 saja neljakümne kuuendast + 36 saja neljakümne seitsmendast + 36 saja neljakümne kaheksandast + 36 saja neljakümne üheksandast + 36 saja viiekümnendast + 36 saja viiekümne esimesest + 36 saja viiekümne teisest + 36 saja viiekümne kolmandast + 36 saja viiekümne neljandast + 36 saja viiekümne viiendast + 36 saja viiekümne kuuendast + 36 saja viiekümne seitsmendast + 36 saja viiekümne kaheksandast + 36 saja viiekümne üheksandast + 36 saja kuuekümnendast + 36 saja kuuekümne esimesest + 36 saja kuuekümne teisest + 36 saja kuuekümne kolmandast + 36 saja kuuekümne neljandast + 36 saja kuuekümne viiendast + 36 saja kuuekümne kuuendast + 36 saja kuuekümne seitsmendast + 36 saja kuuekümne kaheksandast + 36 saja kuuekümne üheksandast + 36 saja seitsmekümnendast + 36 saja seitsmekümne esimesest + 36 saja seitsmekümne teisest + 36 saja seitsmekümne kolmandast + 36 saja seitsmekümne neljandast + 36 saja seitsmekümne viiendast + 36 saja seitsmekümne kuuendast + 36 saja seitsmekümne seitsmendast + 36 saja seitsmekümne kaheksandast + 36 saja seitsmekümne üheksandast + 36 saja kaheksakümnendast + 36 saja kaheksakümne esimesest + 36 saja kaheksakümne teisest + 36 saja kaheksakümne kolmandast + 36 saja kaheksakümne neljandast + 36 saja kaheksakümne viiendast + 36 saja kaheksakümne kuuendast + 36 saja kaheksakümne seitsmendast + 36 saja kaheksakümne kaheksandast + 36 saja kaheksakümne üheksandast + 36 saja üheksakümnendast + 36 saja üheksakümne esimesest + 36 saja üheksakümne teisest + 36 saja üheksakümne kolmandast + 36 saja üheksakümne neljandast + 36 saja üheksakümne viiendast + 36 saja üheksakümne kuuendast + 36 saja üheksakümne seitsmendast + 36 saja üheksakümne kaheksandast + 36 saja üheksakümne üheksandast + 36 kahesajandast + 36 kahesaja esimesest + 36 kahesaja teisest + 36 kahesaja kolmandast + 36 kahesaja neljandast + 36 kahesaja viiendast + 36 kahesaja kuuendast + 36 kahesaja seitsmendast + 36 kahesaja kaheksandast + 36 kahesaja üheksandast + 36 kahesaja kümnendast + 36 kahesaja üheteistkümnendast + 36 kahesaja kaheteistkümnendast + 36 kahesaja kolmeteistkümnendast + 36 kahesaja neljateistkümnendast lainest;
+Kolmesaja neljateistkümnendas laines on kokku **11161 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast + 36 saja viiendast + 37 saja kuuendast + 36 saja seitsmendast + 36 saja kaheksandast + 36 saja üheksandast + 36 saja kümnendast + 36 saja üheteistkümnendast + 36 saja kaheteistkümnendast + 36 saja kolmeteistkümnendast + 36 saja neljateistkümnendast + 36 saja viieteistkümnendast + 36 saja kuueteistkümnendast + 36 saja seitsmeteistkümnendast + 36 saja kaheksateistkümnendast + 36 saja üheksateistkümnendast + 36 saja kahekümnendast + 36 saja kahekümne esimesest + 36 saja kahekümne teisest + 36 saja kahekümne kolmandast + 36 saja kahekümne neljandast + 36 saja kahekümne viiendast + 36 saja kahekümne kuuendast + 36 saja kahekümne seitsmendast + 36 saja kahekümne kaheksandast + 36 saja kahekümne üheksandast + 36 saja kolmekümnendast + 36 saja kolmekümne esimesest + 36 saja kolmekümne teisest + 36 saja kolmekümne kolmandast + 36 saja kolmekümne neljandast + 36 saja kolmekümne viiendast + 36 saja kolmekümne kuuendast + 36 saja kolmekümne seitsmendast + 36 saja kolmekümne kaheksandast + 36 saja kolmekümne üheksandast + 36 saja neljakümnendast + 36 saja neljakümne esimesest + 36 saja neljakümne teisest + 36 saja neljakümne kolmandast + 36 saja neljakümne neljandast + 36 saja neljakümne viiendast + 36 saja neljakümne kuuendast + 36 saja neljakümne seitsmendast + 36 saja neljakümne kaheksandast + 36 saja neljakümne üheksandast + 36 saja viiekümnendast + 36 saja viiekümne esimesest + 36 saja viiekümne teisest + 36 saja viiekümne kolmandast + 36 saja viiekümne neljandast + 36 saja viiekümne viiendast + 36 saja viiekümne kuuendast + 36 saja viiekümne seitsmendast + 36 saja viiekümne kaheksandast + 36 saja viiekümne üheksandast + 36 saja kuuekümnendast + 36 saja kuuekümne esimesest + 36 saja kuuekümne teisest + 36 saja kuuekümne kolmandast + 36 saja kuuekümne neljandast + 36 saja kuuekümne viiendast + 36 saja kuuekümne kuuendast + 36 saja kuuekümne seitsmendast + 36 saja kuuekümne kaheksandast + 36 saja kuuekümne üheksandast + 36 saja seitsmekümnendast + 36 saja seitsmekümne esimesest + 36 saja seitsmekümne teisest + 36 saja seitsmekümne kolmandast + 36 saja seitsmekümne neljandast + 36 saja seitsmekümne viiendast + 36 saja seitsmekümne kuuendast + 36 saja seitsmekümne seitsmendast + 36 saja seitsmekümne kaheksandast + 36 saja seitsmekümne üheksandast + 36 saja kaheksakümnendast + 36 saja kaheksakümne esimesest + 36 saja kaheksakümne teisest + 36 saja kaheksakümne kolmandast + 36 saja kaheksakümne neljandast + 36 saja kaheksakümne viiendast + 36 saja kaheksakümne kuuendast + 36 saja kaheksakümne seitsmendast + 36 saja kaheksakümne kaheksandast + 36 saja kaheksakümne üheksandast + 36 saja üheksakümnendast + 36 saja üheksakümne esimesest + 36 saja üheksakümne teisest + 36 saja üheksakümne kolmandast + 36 saja üheksakümne neljandast + 36 saja üheksakümne viiendast + 36 saja üheksakümne kuuendast + 36 saja üheksakümne seitsmendast + 36 saja üheksakümne kaheksandast + 36 saja üheksakümne üheksandast + 36 kahesajandast + 36 kahesaja esimesest + 36 kahesaja teisest + 36 kahesaja kolmandast + 36 kahesaja neljandast + 36 kahesaja viiendast + 36 kahesaja kuuendast + 36 kahesaja seitsmendast + 36 kahesaja kaheksandast + 36 kahesaja üheksandast + 36 kahesaja kümnendast + 36 kahesaja üheteistkümnendast + 36 kahesaja kaheteistkümnendast + 36 kahesaja kolmeteistkümnendast + 36 kahesaja neljateistkümnendast + 36 kahesaja viieteistkümnendast + 36 kahesaja kuueteistkümnendast + 36 kahesaja seitsmeteistkümnendast + 36 kahesaja kaheksateistkümnendast + 36 kahesaja üheksateistkümnendast + 36 kahesaja kahekümnendast + 36 kahesaja kahekümne esimesest + 36 kahesaja kahekümne teisest + 36 kahesaja kahekümne kolmandast + 36 kahesaja kahekümne neljandast + 36 kahesaja kahekümne viiendast + 36 kahesaja kahekümne kuuendast + 36 kahesaja kahekümne seitsmendast + 36 kahesaja kahekümne kaheksandast + 36 kahesaja kahekümne üheksandast + 36 kahesaja kolmekümnendast + 36 kahesaja kolmekümne esimesest + 36 kahesaja kolmekümne teisest + 36 kahesaja kolmekümne kolmandast + 36 kahesaja kolmekümne neljandast + 36 kahesaja kolmekümne viiendast + 36 kahesaja kolmekümne kuuendast + 36 kahesaja kolmekümne seitsmendast + 36 kahesaja kolmekümne kaheksandast + 36 kahesaja kolmekümne üheksandast + 36 kahesaja neljakümnendast + 36 kahesaja neljakümne esimesest + 36 kahesaja neljakümne teisest + 36 kahesaja neljakümne kolmandast + 36 kahesaja neljakümne neljandast + 36 kahesaja neljakümne viiendast + 36 kahesaja neljakümne kuuendast + 36 kahesaja neljakümne seitsmendast + 36 kahesaja neljakümne kaheksandast + 36 kahesaja neljakümne üheksandast + 36 kahesaja viiekümnendast + 36 kahesaja viiekümne esimesest + 36 kahesaja viiekümne teisest + 36 kahesaja viiekümne kolmandast + 36 kahesaja viiekümne neljandast + 36 kahesaja viiekümne viiendast + 36 kahesaja viiekümne kuuendast + 36 kahesaja viiekümne seitsmendast + 36 kahesaja viiekümne kaheksandast + 36 kahesaja viiekümne üheksandast + 36 kahesaja kuuekümnendast + 36 kahesaja kuuekümne esimesest + 36 kahesaja kuuekümne teisest + 36 kahesaja kuuekümne kolmandast + 36 kahesaja kuuekümne neljandast + 36 kahesaja kuuekümne viiendast + 36 kahesaja kuuekümne kuuendast + 36 kahesaja kuuekümne seitsmendast + 36 kahesaja kuuekümne kaheksandast + 36 kahesaja kuuekümne üheksandast + 36 kahesaja seitsmekümnendast + 36 kahesaja seitsmekümne esimesest + 36 kahesaja seitsmekümne teisest + 36 kahesaja seitsmekümne kolmandast + 36 kahesaja seitsmekümne neljandast + 36 kahesaja seitsmekümne viiendast + 36 kahesaja seitsmekümne kuuendast + 36 kahesaja seitsmekümne seitsmendast + 36 kahesaja seitsmekümne kaheksandast + 36 kahesaja seitsmekümne üheksandast + 36 kahesaja kaheksakümnendast + 36 kahesaja kaheksakümne esimesest + 36 kahesaja kaheksakümne teisest + 36 kahesaja kaheksakümne kolmandast + 36 kahesaja kaheksakümne neljandast + 36 kahesaja kaheksakümne viiendast + 36 kahesaja kaheksakümne kuuendast + 36 kahesaja kaheksakümne seitsmendast + 36 kahesaja kaheksakümne kaheksandast + 36 kahesaja kaheksakümne üheksandast + 36 kahesaja üheksakümnendast + 36 kahesaja üheksakümne esimesest + 36 kahesaja üheksakümne teisest + 36 kahesaja üheksakümne kolmandast + 36 kahesaja üheksakümne neljandast + 36 kahesaja üheksakümne viiendast + 36 kahesaja üheksakümne kuuendast + 36 kahesaja üheksakümne seitsmendast + 36 kahesaja üheksakümne kaheksandast + 36 kahesaja üheksakümne üheksandast + 36 kolmesajandast + 36 kolmesaja esimesest + 36 kolmesaja teisest + 36 kolmesaja kolmandast + 36 kolmesaja neljandast + 36 kolmesaja viiendast + 36 kolmesaja kuuendast + 36 kolmesaja seitsmendast + 36 kolmesaja kaheksandast + 36 kolmesaja üheksandast + 36 kolmesaja kümnendast + 36 kolmesaja üheteistkümnendast + 36 kolmesaja kaheteistkümnendast + 36 kolmesaja kolmeteistkümnendast + 36 kolmesaja neljateistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -4423,6 +4423,3253 @@ kandidaati asendati, sest teemad olid kogumikus
 juba olemas). Uutes kaartides on õige vorm
 „ebaõigluse kaitse“.
 
+Kahesaja viieteistkümnes laine lisas Nepali,
+Bhutani, Tiibeti ja Himaalaja sügavamalt igaüks
+oma kaardina (uues failis `data-161.js`): Nepal —
+Gunla newarite püha kuu, sarangi ja gaine
+lauljad, lok dohori, Janai Purnima, Dashaini
+tika ja jamara, Tamu Lhosar Gurungi rahval,
+Sonam Lhosar Tamangi rahval, Sakela Udhauli ja
+Ubhauli Kirat Rai rahval, Teej Nepali naistel,
+Tharu maghauta, Maithili jhumar ja Bhojpuri lok
+geet Nepali Terais; Bhutan — tsangmo
+värsivahetus, lozey ballaad, atsara kloun, cham
+maskitants, Thangtong Gyalpo sillad, Merak ja
+Sakteng brokpa rahval, Bumthangi neli orgu,
+ngalop ja sharchhop rahvas, monpa Nabji ja
+Korphus, Gomphu Kora ning thongdrel suurrull;
+Tiibet ja Himaalaja — Gesari eepos, Ache Lhamo
+ooper, thangka maal, mani kivid, Nar Phu org,
+Rolwalingi org, Ganesh Himal, Thame ja Lukla
+sherpa külad, Khami ja Amdo laulud ning Tsumi
+org. Mängija on 23 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+13 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kuueteistkümnes laine lisas Kagu-Aasia
+sügavamalt igaüks oma kaardina (uues failis
+`data-162.js`): Myanmar, Tai, Laos ja Kambodža —
+chinlone ringimäng, longyi, Pyin Oo Lwin,
+ramwong, luk thung, fon lep küüntants, baci
+hingede sidumine, lam saravane, That Dam
+Vientiane'is, pinpeat orkester, romvong ja yike;
+Vietnam ja Indoneesia — ca tru, nha nhac Hue's,
+don ca tai tu, tuong ooper, dangdut, angklung
+Sundas, sasando Rotel, gambang kromong ja lenong
+Betawil, jaranan Jaaval, poco-poco ja kebaya;
+Malaisia, Filipiinid ja Mekong — joget, zapin,
+boria Penangis, mak yong Kelantanis, pandanggo,
+kuratsa, maglalatik, carinosa, pangalay tausug
+rahval, gangsa kalinga rahval, khmer krom
+Mekongi deltas ja khan tok Lanna külalislahkus.
+Mängija on 24 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+12 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja seitsmeteistkümnes laine lisas Ida-Aasia
+sügavamalt igaüks oma kaardina (uues failis
+`data-163.js`): Hiina — Namo Amituofo, Wangsheng
+Zhou, Qingjing Jing, Zaojun köögijumal, Tudi Gong,
+Chenghuang, Zhong Kui, Menshen uksejumalad, Pumen
+Pin, Xin Jing, Da Bei Zhou ja Sanqing; Jaapan —
+Soran bushi, Akita Kanto matsuri, Morioka Sansa
+odori, Yamagata Hanagasa odori, Gujo odori, Kochi
+Yosakoi matsuri, Kotohira ja Konpira fune fune,
+Usa Jingu, Munakata Taisha, Amami shimauta,
+Yaeyama Asadoya yunta ja Miyako Togani ayagu;
+Korea, Taiwan, Mongoolia ja Amuur — Samsin
+Halmoni, Chilseong, Yongwang, Sansin, amisite
+Ilisin, atayalite Gaga, paiwanite Maljeveq, tsou
+Mayasvi, biyelgee, altargana, Burkhan Khaldun ja
+hezhen rahvas. Mängija on 28 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+8 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kaheksateistkümnes laine lisas Kesk-Aasia,
+Iraani, Afganistani ja Pakistani sügavamalt igaüks
+oma kaardina (uues failis `data-164.js`): Kesk-Aasia
+— aitys, zhyrau, akyn, lazgi, katta ashula, maddoh,
+karakalpakide duwtar, shyrdak, shanyrak, chakan,
+dunganid ja turkmeeni göl-mustrid; Iraan — haft-sin,
+sizdah bedar, korsi, qanat, badgir, zurkhaneh,
+taazieh, qashqai, bakhtiari, gilakid, talõšid ja
+kurdid Iraanis; Afganistan ja Pakistan — hazarad,
+nuristani keeled, burushaski, wakhi, khowar, shina,
+brahui, balochi laul, saraiki kafi, sindhi kafi ja
+Shah Jo Risalo, Sohni Mahiwal ja Sassi Punnu.
+Mängija on 28 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud pealkirjas
+ausalt märgituna; ülejäänud 8 jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja legend
+on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja üheksateistkümnes laine lisas Araabia maad,
+Türgi ja Kaukasuse sügavamalt igaüks oma kaardina
+(uues failis `data-165.js`): Araabia maad — mawwal,
+muwashshah, zajal, ardah, ayyalah, fijiri, sawt,
+samri, nabati luule, qanun, tarab ja maqam; Türgi —
+ilahi, nefes, aşık/ozan, türkü, bozlak, halay,
+zeybek, karşılama, fasıl, şarkı, davul-zurna ja
+kaval; Kaukasus — duduk, ashugh, sharakani,
+Komitas, Sayat-Nova, kochari, balaban, meykhana,
+yallı, supra ja tamada, Mravalzhamieri ja lezginka.
+Mängija on 29 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud pealkirjas
+ausalt märgituna; ülejäänud 7 jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja legend
+on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümnes laine lisas Euroopa sügavamalt
+igaüks oma kaardina (uues failis `data-166.js`):
+põhi ja lääs — saamide joik, Norra stev, Taani
+folkevise, karjala itkuvirsi, iiri sean-nós, šoti
+puirt à beul, walesi penillion, bretooni gwerz, baski
+bertso, galicia alalá, astuuria tonada ja Sardiinia
+cantu a tenore; kesk ja ida — poola oberek, tšehhi
+dudy, slovaki fujara, ungari magyar nóta, horvaadi
+klapa, serbia gusle, bosnia sevdalinka, albaania
+iso-polifoonia, bulgaaria gaida, rumeenia doina,
+ukraina kobzar ja leedu sutartinė; lõuna ja Vahemeri
+— andaluusia copla ja saeta, aragoni jota, kreeka
+dimotika ja kleftika, küprose tsiattista, malta
+għana, oksitaani trubaduuride canso, katalaani
+havanera, valencia albaes, sitsiilia cuntu ja murcia
+cuadrilla. Mängija on 31 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud 5
+(itkuvirsi-karjala, puirt-a-beul-soti, alala-galicia,
+slovaki-fujara, cuadrilla-murcia) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kolmekümne kuues laine lisas puranad
+sügavamalt igaüks oma kaardina
+(uues failis `data-182.js`): Bhagavata lood —
+Jaya ja Vijaya Vaikuntha väravas, Narada eelmine
+sünd, Priyavrata, Uttanapada ja Suniti, Ila ja
+Sudyumna, Kartavirya Arjuna, Agnidhra ja
+Purvachitti, Nabhi ja Merudevi, Balarama ja
+Yamuna, Nahusha Indra troonil, Sharyati ja
+Sukanya ning Svayambhuva Manu ja Shatarupa;
+Shiva, Skanda, Markandeya ja Devi Bhagavata
+lood — Shilada ja Nandi, Daruka mets ja Supriya,
+kuningas Vipashchit, prints Sudarshana, Dadhichi,
+Agastya ja Vindhya, Surapadma, Valli pulm,
+Devasena pulm, Satyavrata, Manidvipa ning
+Shumbha ja Nishumbha; teised puranad — Vayu
+Purana ülevaade ja Shiva Pashupati, Kurma
+Purana Lakshmi sünd, Matsya Purana Narmada
+ülistus, Garuda Purana Vishnu nime ülistus,
+Agni Purana Ramayana lühidalt, Bhavishya Purana
+Kaliyuga ausalt, Linga Purana Shiva kujud,
+Brahmanda Purana Hayagriva ja Agastya, Brahma
+Purana Krishna lood, Varaha Purana Bhudevi
+vestlus ning Vamana Purana Trivikrama sammud.
+Mängija on 22 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 14 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kolmekümne seitsmes laine lisas tantra,
+jooga ja siseteed sügavamalt igaüks oma kaardina
+(uues failis `data-183.js`): tantra mõisted —
+Shabda-Brahma ja sphota, Kašmiri kolm teed
+(Shambhavopaya, Shaktopaya, Anavopaya),
+Panchakritya viis tegu, maya viis katet,
+kolm mala sidet, kolm granthi sõlme,
+bhuta-shuddhi ausalt, iccha-jnana-kriya kolm
+väge, samaya tantra, Dashanami kümme nime,
+Navanath üheksa Nathat ja 84 mahasiddhat;
+jooga tekstid — Yoga Sutra salmid 1.30, 1.31,
+2.16, 2.35, 2.36, 2.39, 2.40, 2.47 ja 3.56
+ning Siddha Siddhanta Paddhati, Yoga Bija ja
+Dattatreya Yoga Shastra; siseteede õpetajad —
+Matsyendranath, Gorakhnath, Vivekananda ja
+raja-jooga, Ramalinga Vallalar, Lahiri
+Mahasaya, Yukteswar, Mahavatar Babaji
+legendina ausalt, Yogananda, Aurobindo,
+Sivananda, Ramana Maharshi eneseuurimine ja
+Nisargadatta. Mängija on 25 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt
+märgituna; ülejäänud 11 jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, salajasi
+pühitsusdetaili ei õpetata, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kolmekümne kaheksas laine lisas
+budistlikud tekstid ja laulud sügavamalt igaüks
+oma kaardina (uues failis `data-184.js`):
+varased tekstid — Digha, Majjhima, Samyutta,
+Anguttara ja Khuddaka Nikaya, Udana hüüatused,
+Itivuttaka, Patisambhidamagga, Aryashura
+Jatakamala, Ashvaghosha Buddhacarita, Mahavastu
+ja Divyavadana; Mahayana suutrad ja traktaadid
+— Ratnakuta kogumik, Tathagatagarbha suutra,
+Shrimaladevi lõvimöire, Dashabhumika kümme
+astet, Pratyutpanna Samadhi, Kanmuryoju
+vaatlemise suutra, Ratnagotravibhaga,
+Shraddhotpada, Bodhisattvabhumi,
+Mahayanasutralankara, Madhyantavibhanga ja
+Dignaga loogika; teed ja õpetajad — neli
+piiritut brahmavihara, viis ettekirjutust,
+uposatha kaheksa ettekirjutust, kinhin
+kõndmeditatsioon, sesshin vaikne retriit,
+kümme härga, enso ring, Bankei sündimata
+meel, Linji Yixuan, Zhaozhou / Joshu, Wonhyo
+hwajaeng ja Xuanzang palverändur. Mängija on
+12 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 24 jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, autorluse kahtlused ausalt
+märgitud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Kahesaja kolmekümne üheksas laine lisas
+džainismi, sikhismi ja zoroastrismi sügavamalt
+igaüks oma kaardina (uues failis `data-185.js`):
+džainism — Marudevi, Ambika yakshini,
+Dwadash Anupreksha kaksteist mõtisklust, Shat
+Dravya kuus alust, Loka ja Aloka, Guna Sthana
+neliteist astet, Kashaya neli kirge, Avashyaka
+kuus kohustust, Ayambil paast, Akshaya Tritiya
+džainidel, Bhadrabahu ja Chandragupta ning
+Shrimad Rajchandra Atmasiddhi; sikhism —
+shabad kirtan, Gurpurab pühad, Chaar
+Sahibzaade, Amrit Sanchar ülevaade, sangat
+kogudus, dasvandh jagamine, nagar kirtan, Sidh
+Gosht, janamsakhi, Baba Deep Singh, karah
+prasad ja gurdwara uks kõigile; zoroastrism —
+Visperad, Yasna talitus, Yashtid ülevaade,
+Zarathustra elu, Mah Niyayesh, Avan Niyayesh,
+Doa Nam Setayashne, Muktad ja Farvardigan,
+Chak Chak ja Pir-e Sabz, viis gahi palveaega,
+zoroastristid Iraanis täna ning parsud Mumbais
+täna. Mängija on 14 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 22 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Kahesaja neljakümnes laine lisas sufi, bahai
+ja muud teed sügavamalt igaüks oma kaardina
+(uues failis `data-186.js`): sufism — Junaid
+al-Baghdadi, Ibn Ata Allahi Hikam, Qadiriyya
+ord, Inayat Khan ja universaalne sufism,
+semazen pöörlev dervish, hadra kogunemine,
+urs pühaku mälestus, dargah pühapaik, ney
+pill, daf raamtrumm, Issaoua Marokos ja
+Layene Senegalis; bahai — Gleanings valikud,
+hundi pojale kiri, Ahmadi tahvel, Ülemaailmne
+Õigluse Maja, Asja Käed, palvekoosolek,
+õpiring ja Ruhi, noortegrupp, lasteklassid,
+rasside ühesus, naiste võrdsus ja iseseisev
+uurimine; muud teed — quaker vaikne koosolek,
+unitarian universalist, teosoofia ja
+Blavatsky, antroposoofia ja Steiner,
+roosiristlased, Eckankar ja HU, Seicho-no-Ie,
+Oomoto, New Thought uus mõte, Asatru põhjala,
+kemetic Egiptus ja druusid ausalt. Mängija on
+25 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 11
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Kahesaja neljakümne esimene laine lisas kristluse,
+judaismi ja islami sügavamalt igaüks oma kaardina
+(uues failis `data-187.js`): kristlus — Adeste
+Fideles, Stille Nacht, Hark the Herald Angels
+Sing, Joy to the World, O Holy Night, Miserere
+mei (Psalm 51), De profundis (Psalm 130), Panis
+Angelicus, Ave Maris Stella, Rorate Caeli, Crux
+Fidelis ja Taizé „Jesus, remember me“; judaism —
+Ahavat Olam, Kedushah, Modim, Shalom Rav, Adonai
+Sefatai Tiftach, Hamalach Hagoel, Birkat
+Habanim ning psalmid 27, 42, 84, 92 ja 126;
+islam — Shahada, Iqamah, Fajri adhan,
+Subhanallahi wa bihamdihi, suura Al-Quraysh
+(astaghfirullah oli juba olemas), Allahumma
+innaka afuwwun, Sami Allahu liman hamidah,
+Subhana rabbiyal-azim/ala ning suured
+Al-Kawthar, An-Nasr, Al-A'la ja Ash-Shams.
+Mängija on 30 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna, Koraani
+ja palvekutsete salvestused ausalt lugemisena
+märgituna; ülejäänud 6 jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja neljakümne teine laine lisas India
+piirkonnad sügavamalt igaüks oma kaardina
+(uues failis `data-188.js`): põhja ja lääs —
+Mirza ja Sahiban Punjabist, Baba Mastnath
+Rohtakist Haryanas, Baba Balak Nath Deotsidhist
+ja Mahunag Karsogist Himachalis, Golu Devta
+Chitaist ja Mahasu Devta Hanolist
+Uttarakhandis, Devnarayan ja Beneshwar Dham
+Rajasthanis, But Bhavani Arnejist ja Kalo
+Dungar Kutchist Gujaratis, Biroba
+Maharashtrast ja Dhalo Goa naiste lauluring;
+kesk- ja idaosa — Vidisha Udayagiri Varaha
+Madhya Pradeshis, Shivrinarayan ja Mainpat
+Chhattisgarhis, Shukratal ja Baldeo Dauji
+Uttar Pradeshis, Sultanganj Ajgaibinath ja
+Mandar Parvat Biharis, Anjan Dham Gumlas
+Jharkhandis, Majhighariani Rayagadast ja
+Akhandalamani Aradist Odishas, Boro Maa
+Naihatist ja Jalpesh Shiva Jalpaigurist
+Lääne-Bengalis; lõuna ja kirre — Dikshitari
+Meenakshi Me Mudam Dehi Tamil Nadust,
+Omanathinkal Kidavo ja Kumaran Asani
+Veenapoovu Keralast, Jagannatha Dasa
+Harikathamruthasara algus Karnatakast,
+Narayana Teertha Govardhana Giridhara Andhra
+maalt, Dasarathi Naa Telangana Koti Ratanala
+Veena Telanganast, Bhupen Hazarika Manuhe
+Manuhor Babe Assamast, Soso Thami Ka Umiam
+Meghalayast, Rokunga Ka Pianna Zoram Nuam
+Mizoramist, Ao naga Moatsü Mong Nagalandist,
+Galo Mopin ja Popir Arunachalist ning lepchade
+Tendong Lho Rum Faat Sikkimist.
+Mängija on 26 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 10 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne kolmas laine lisas Himaalaja
+sügavamalt igaüks oma kaardina
+(uues failis `data-190.js`): Nepali Himaalaja —
+Kalinchowk Bhagwati Dolakhast, Budha Subba
+Dharanist, Ghode Jatra ja Pahan Charhe ning
+Shikali Jatra Khokanast, Surya Binayak
+Bhaktapurist, Ichangu Narayan ja Bajrabarahi
+Chapagaonist Kathmandu orust, Swargadwari
+Pyuthanist, Mai Pokhari Ilamist, Ropain
+Asar 15 riisiistutamine, limbu Ke Lang
+trummitants ja chepang rahva Chhonam
+uue saagi püha; Tiibet, Bhutan, Sikkim ja
+Ladakh — Shoton Lhasast, Mindroling klooster,
+Garchen Rinpoche Ami Dewa laul, Chendebji
+chorten ja Khoma naiste kishuthara kudumine
+Bhutanist, sharchop rahva tshangla laul,
+Dzongu lepcha org, Kabi Lungchok sõpruse
+kivid ja lachungpa rahva laul Sikkimist,
+Turtuki balti aprkoosiküla, Zangla Zanskarist
+ja Hanle changpa org Ladakhist; India
+Himaalaja — Nanda Devi Raj Jat ja Lilleorg
+ning Om Parvat ja Joshimath Narasimha
+Uttarakhandist, Shrikhand Mahadev,
+Kinnaur Kailash, Triloknath Lahaulist ja
+Chandratal kuujärv Himachalist, wanvun
+Kashmiri pulmalaul ja Machail Mata
+Kishtwarist ning Sela kuru ja Donyi-Polo
+Arunachalist.
+Mängija on 27 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 9 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne neljas laine lisas loomad,
+linnud ja väikesed olendid sügavamalt igaüks oma
+kaardina (uues failis `data-190.js`): India —
+chakravaka armastuslind, sarasa kurg, chataka
+vihmalind, chakor kuulind, sarika lind, tittibha
+kiivitaja, khadyota jaanimardikas, pipilika
+sipelgas, urnanabhi ämblik, nakra krokodill, aja
+kits ja mahisha pühvel; maailma linnud — kiivi,
+kakapo, kea ja tui Aotearoast, albatross, lunn,
+flamingo, jaapani kurg tancho, iibis, jäälind,
+koolibri ja ketsal; väikesed olendid ja
+metsaloomad — nahkhiir, rebane, hunt, ilves,
+saarmas, kobras, orav, siil, jänes, mäger,
+pesukaru ja lepatriinu.
+Mängija on 30 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 6 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne viies laine lisas puud,
+lilled ja taimed sügavamalt igaüks oma
+kaardina (uues failis `data-191.js`): India —
+palasha, champaka, bakula, madhuka/mahua,
+haritaki, guduchi/giloy, apamarga, arka/madar,
+genda peiulill, jaba hibiscus, dhatura ja
+ketaki; maailma puud — mänd, kuusk, vaher,
+saar, jalakas, baobab, ginkgo, sakura
+kirsipuu, õunapuu, pirnipuu, sidrunipuu ja
+apelsinipuu; lilled — roos, nartsiss, tulp,
+hüatsint, pojeng, krüsanteem, orhidee, liilia,
+iiris, päevalill, rukkilill ja maikelluke.
+Mängija on 33 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 3 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne kuues laine lisas jõed,
+järved, mered ja allikad sügavamalt igaüks oma
+kaardina (uues failis `data-192.js`): India —
+Sharda, Ramganga, Karmanasa, Ajay, Mayurakshi,
+Indrayani, Savitri jõgi, Karwari Kali,
+Shambhavi, Meenachil, Ashtamudi järv ja
+Loktak järv; maailma jõed — Elbe, Oder, Ebro,
+Tagus/Tejo, Po, Rhône, Loire, Thames, Severn,
+Dnieper/Dnipro, Kura/Mtkvari ja Tiber;
+järved, mered ja allikas — Saimaa, Inari,
+Laadoga, Vänern, Bodeni järv, Garda,
+Loch Ness, Windermere, Vahemeri, Egeuse meri,
+Aadria meri ja Zamzami allikas.
+Mängija on 21 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 15 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne seitsmes laine lisas mäed,
+saared ja pühad maastikud sügavamalt igaüks oma
+kaardina (uues failis `data-193.js`): India —
+Panchachuli, Hathi Parbat, Nanda Kot,
+Swargarohini, Vasuki Parbat, Meru tipp
+Garhwalis, Anamudi, Doddabetta, Mullayanagiri,
+Kudremukh, Agasthyarkoodam ja Guru Shikhar;
+Euroopa — Triglav, Musala, Gerlach, Sněžka,
+Mulhacén, Aneto, Kebnekaise, Galdhøpiggen,
+Halti, Hekla, Snæfellsjökull ja Ruhnu saar;
+maailma saared ja maastikud — Menorca, Naxos,
+Hainan, Sahhalin, Kamtšatka, Gröönimaa,
+Svalbard, Tasmaania, Borneo, Luzon, Sumatra ja
+Sulawesi.
+Mängija on 29 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 7 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne kaheksas laine lisas kodu,
+töö, käsitöö ja igapäevaelu sügavamalt igaüks oma
+kaardina (uues failis `data-194.js`): India ametid —
+lohar sepp, kumhar potisepp, julaha kudujad ja
+Kabir, sunar kullassepp, badhai puusepp, mochi
+kingsepp ja Raidas, dhobi pesupesijad, nai
+habemeajaja, mali aednik, kisan talunik, machhua
+kalur ja halwai maiustusetegija; maailma käsitöö —
+jaapani washi paber, kintsugi kuldparandus, tatami
+matt, hiina siid Suzhou, korea onggi savinõud,
+murano klaas, delft sinivalge portselan, mehhiko
+talavera keraamika, peruu andide tekstiil, maroko
+zellige mosaiik, türgi Iznik keraamika ja egiptuse
+papüürus; Eesti ja Euroopa — Muhu tikand, Haapsalu
+sall, Kihnu seelik ja käsitöö, Seto pits ja sõlg,
+Saaremaa tuulikud, suitsusaun Võrumaal,
+leivaküpsetamine ja leivaahi, kalavõrgu kudumine
+Peipsi ääres, puupaadi ehitus, dalahäst puuhobune,
+norra rosemaling ja šoti tartan.
+Mängija on 22 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 14 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja neljakümne üheksas laine lisas teravilja,
+saagi, toidu ja tänulikkuse sügavamalt igaüks oma
+kaardina (uues failis `data-195.js`): India
+teravili ja seemned — godhuma nisu, yava oder,
+vrihi riisiterad, shyamaka, priyangu ja kodrava
+hirss, jowar sorgo, bajra pärlhirss, ragi
+sõrmushirss, makki mais, til seesam ja sarshapa
+sinep; põhjamaa ja maailma saak — rukis, kaer,
+tatrad, kinoa, läätsed, hernes, oad, kartul,
+kapsas, kõrvits, kurk ja tomat; marjad, mesi ja
+kodune toit — maasikas, mustikas, pohl, põhjamaine
+jõhvikas, vaarikas, ploom, kirss, mesi, piim, või,
+munad ja sool. Seeni ei kasutatud.
+Mängija on 28 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 8 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja viiekümnes laine lisas päikese, kuu,
+tähed ja taeva sügavamalt igaüks oma kaardina
+(uues failis `data-196.js`): tähed ja varjutused —
+Surya grahana päikesevarjutus, Chandra grahana
+kuuvarjutus, Lubdhaka Siirius, Plejaadid, Orion,
+Suur Vanker, Kassiopeia, Lõunarist, Linnutee,
+Andromeeda, Magellani pilved ja Suvekolmnurk;
+taevanähtused — Halley komeet, perseiidid,
+geminidid, päikesehalo, kuuhalo, udu orus,
+keskööpäike, polaaröö, suvine pööripäev,
+kevadine ja sügisene võrdpäevsus ning täiskuu
+õhtu; kuu ja tuuled — kuusirp, kasvav ja kahanev
+kuu, kuldne ja sinine tund, põhja-, lõuna-, ida-
+ja läänetuul, passaattuul, mistral ja siroko.
+Mängija on 35 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 1 jäi kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja viiekümne esimene laine lisas pillid,
+laulu ja tantsu sügavamalt igaüks oma kaardina
+(uues failis `data-197.js`): India pillid —
+esraj, dilruba, surbahar, mohan veena, vichitra
+veena, shehnai, algoza, been ehk pungi, dotara,
+chimta, morchang ja khanjari; maailma pillid —
+djembe, koto, shamisen, erhu, gayageum, charango,
+cajon, taiko, jouhikko, tagelharpa, guzheng ja
+biwa; tants ja laul — bharatanatyam, kathak,
+odissi, kathakali, mohiniyattam, chhau, sammi,
+dandiya raas, tamasha, ghoomar, badhai ja
+kolattam. Mängija on 32 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 4 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja viiekümne neljas laine lisas leina, mälu,
+esivanemad ja hüvastijätu sügavamalt igaüks oma
+kaardina (uues failis `data-200.js`): India —
+pinda dana, sapindikarana, asthi visarjana,
+Nachiketa ja Yama, mrityu, kala aeg, vairagya,
+pitru deva, Agnishvatta pitrid, Barhishad pitrid,
+atma shanti ja sadgati; maailm — Día de los
+Muertos, kõigi pühakute päev, butsudan, yahrzeit,
+El Male Rachamim, Requiem aeternam, Lux aeterna,
+Pie Jesu, caoineadh, New Orleansi jazz-matused,
+egungun ja famadihana; Eesti ja igapäevahetked —
+hingedepäev, kalmuküünal, kalmistu korrastamine,
+vanaema retsept, sugupuu, tühi tool, surma
+aastapäev, lilled hauale, tänukiri lahkunule,
+andestus lahkunule, tema laul ja leinaja
+kuulamine. Mängija on 30 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 6
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja viiekümne viies laine lisas raha, külluse ja ausa tasu
+sügavamalt igaüks oma kaardina (uues failis `data-201.js`):
+India — purushartha artha, guru dakshina tasu, dana andmine,
+tyaga, samriddhi, aishvarya, punane Jambhala, Kubera
+Dhanaadhipati, Lakshmi Dhana, vanijya aus kaup, rina traya
+kolm võlga ja shrama phala töötasu; maailm — Fortuna, Tyche,
+Plutus, Abundantia, cornucopia küllusesarv, tzedakah, zakat,
+sadaqah, Kula ring, hawala, maneki-neko ja aus mõõt ja kaal;
+Eesti ja igapäevahetked — aus palk, töö tänamine, arve
+tasumine rahulikult, säästmine vähehaaval, jagamine naabriga,
+talgud, laada aus kaup, käsitöö müük, hind ja väärtus, võla
+tagastamine, kingitus ilma ootuseta ja küllus laual. Mängija
+on 26 uuel kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna; ülejäänud 10
+jäid kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja. Küllus on
+kaartidel hoiaku, tänu ja ausa tasuna, ilma raha
+lubadusteta; ajalugu ja legend on ausalt eristatud, rahvad
+oma nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja viiekümne kuues laine lisas kaitse ja
+ebaõigluse kaitse sügavamalt igaüks oma kaardina
+(uues failis `data-202.js`): India — kalava-mauli
+punane niit, buri nazar / drishti kuri silm,
+nimbu-mirchi sidrun ja tšilli, tilak-kumkum,
+yajnopavita püha niit, shrivatsa märk, nyaya
+õiglus, daya kaastunne, gramadevata küla
+jumalanna, ishta-devata valitud jumalus,
+sarva-raksha kõigi kaitse ja antar-shatru
+sisemised vaenlased rahulikult; maailm — Magna
+Carta (punkt 40: „Kellelegi ei müü me õigust ega
+õiglust, kellelegi ei keela me seda ega viivita
+sellega.“), habeas corpus, varjupaik pühakojas,
+varjupaigaõigus, orjuse kaotamine, Underground
+Railroad, tõe ja leppimise komisjon, taastav
+õigus, ombudsman, inimõiguste ülddeklaratsioon,
+vägivallatu vastupanu ja kodanikuallumatus
+rahulikult; igapäevahetked — kaitsering enda
+ümber, rahulik „ei“ piirina, tõe rääkimine
+rahulikult, tunnistaja kõrval, paberite ja
+koopiate korrashoid, kuupäev ja allkiri paberil,
+rahulik vastus kirjale, vaikimine enne vastust,
+kaaslasega koos minek, ukse lukk ja võti, küünal
+aknal ja sool lävel. Mängija on 30 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 6
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja viiekümne seitsmes laine lisas puhkuse,
+une, hingamise ja keha rahu sügavamalt igaüks oma
+kaardina (uues failis `data-203.js`): India —
+taijasa uneseisund, prajna sügava une ise,
+vishrama puhkus, vishranti rahunemine, tandra
+uimasus, svapna-shastra unenägude raamat,
+kaya-sthairyam keha paigalolek, sankalpa
+kavatsus, shrama väsimus, yoga-tandra, laya
+lahustumine ja sthiti paigalolek; maailm —
+siesta, shabbat puhkepäev, võrkkiik, onsen
+kuumaveeallikas, soome sauna, Hypnos unejumal,
+Morpheus unenägude jumal, unenäopüüdja, päevane
+uinak, dolce far niente, niksen ja inemuri;
+igapäevahetked — jalad seinal, õlgade
+langetamine, lõua lõdvestamine, silmade
+sulgemine hetkeks, lamamine murul, pilvede
+vaatamine, vihma kuulamine voodis, soe tekk,
+haigutamine, sügav ohe, käed kõhul hingamine
+ja paus töö keskel. Mängija on 23 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 13
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Mõju on kaartidel traditsiooni ja
+kogemuse keeles, ilma lubadusteta; ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja viiekümne kaheksas laine lisas julguse
+ja uue alguse sügavamalt igaüks oma kaardina
+(uues failis `data-204.js`): India — nirbhaya
+hirmutus, utsaha vaimustus, dhairya
+kindlameelsus, sahasa julge samm, parakrama,
+tejas sisemine sära, shaurya vaprus, udyama,
+nishchaya kindel otsus, shubharambha õnnistatud
+algus, pratipaksha-bhavana vastasmõtte
+kasvatamine ja ekagrata ühe sihi meel; maailm —
+soome sisu, jaapani nana korobi ya oki, zen-i
+shoshin algaja meel, akaani sankofa, suulu
+isibindi, vanaegiptuse Khepri, rooma Janus,
+iiri imbolc ja misneach, ketšua ayni, maoori
+manaakitanga ja okinawa nankurunaisa;
+igapäevahetked — esimene samm uuele teele, uus
+lehekülg tühjal lehel, otsus vaikuse järel,
+alustamine väikeselt seemnest, läve ületamine,
+abi küsimine, rahulik „ei“, „jah“ uuele, vea
+parandamine, meele muutmine, sõna võtmine
+koosolekul ja seemne külvamine kevadel. Mängija
+on 27 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna; ülejäänud 9 jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“ ja „mantrad“.
+
+Kahesaja viiekümne üheksas laine lisas tarkuse,
+õppimise ja mälu sügavamalt igaüks oma kaardina
+(uues failis `data-205.js`): India — smriti
+mälu, dhi nägemuslik mõte, mati arukus, shruti
+kuuldud ilmutus, shravana-manana-nididhyasana
+kuulamine-mõtisklemine-süvenemine, guru-shishya
+õpetaja ja õpilane, tarka arutlus, mimamsa
+uurimine, sankhya eristamine ja loendamine,
+vaisheshika erijooned, pustaka raamat ja
+vidya-dana teadmise andmine; maailm — sophia
+tarkus, gnothi seauton tunne iseennast, Athena,
+Mimir ja tarkusekaev, Seshat kirja jumalanna,
+Thoth tarkuse jumal, Konfutsiuse Analects
+õppimisest, Laozi Daodejing, Aleksandria
+raamatukogu, Sankore Timbuktu, Bagdadi Tarkuse
+Maja ja Mnemosyne mälu jumalanna; igapäevahetked
+— raamatu lugemine hommikul, märkmete tegemine,
+hea küsimuse küsimine, kordamine mälu jaoks,
+vaikne mõtlemine enne vastust, lapsele
+jutustamine, sõna tähenduse otsimine, päeviku
+kirjutamine, vana kirja uuesti lugemine, õpitu
+teisele seletamine, luuletuse päheõppimine ja
+tähestiku õppimine. Mängija on 24 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 12
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümnes laine lisas hommiku, õhtu
+ja tänulikkuse sügavamalt igaüks oma kaardina
+(uues failis `data-206.js`): India — pratah,
+madhyahna ja sayam sandhya kolm üleminekuaega,
+suprabhatam hommikuäratus, shubha-ratri hea öö,
+prabhata raga ja yaman õhturaga, kritajnata,
+dhanyavada, anugraha, aabhar ja shukrana tänu;
+maailm — hispaanlaste buenos días ja buenas
+noches, sakslaste guten Morgen, prantslaste
+bonjour ja bonsoir, soomlaste hyvää huomenta,
+jaapanlaste ohayō, konbanwa ja arigatō,
+araablaste sabah al-khayr, hispaanlaste gracias
+ja havailaste mahalo; igapäevahetked — hommikune
+ja õhtune tänu päeva eest, tänu ema, isa,
+õpetaja, sõbra, kodu, valguse, vee, maa ja une
+eest ning hommikune tee tänuga. Mängija on 29
+uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna; ülejäänud 7 jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne esimene laine lisas Eesti
+paigad, pühad ja rahvalaulu sügavamalt igaüks oma
+kaardina (uues failis `data-207.js`): paigad —
+Soomaa ja Karula rahvuspark, Taevaskoda,
+Paganamaa, Emumägi, Pakri tuletorn, Prangli ja
+Naissaar, Rõuge Ööbikuorg, Piusa koopad, Värska
+Setomaal ja Sangaste loss; pühad — eesti jõulud,
+näärid, vastlapäev, munapühad, nelipühi,
+mihklipäev, mardipäev, kadripäev, toomapäev,
+küünlapäev, jüripäev ja emakeelepäev; rahvalaul —
+hällilaul, pulmalaul, karjaselaul, töölaul,
+lõikuslaul, ringmängulaul, kaerajaan,
+labajalavalss, parmupill, lõõtspill, Veljo Tormis
+ja Kalevipoeg. Mängija on 15 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 21
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne teine laine lisas Põhjamaa ja
+Läänemere rahvad sügavamalt igaüks oma kaardina
+(uues failis `data-208.js`): saamid ja
+läänemeresoomlased — saami Beaivi päike ja Mánnu
+kuu, lavvu, inarisaamid, koltasaamid, liivlased,
+vadjalased, isurid, vepslased, karjala itkuvirsi,
+soome Ukko ja Mielikki; Skandinaavia ja saared —
+rootsi midsommar ja valborg, nyckelharpa, norra
+hardangerfele, halling ja bunad, islandi álfar ja
+huldufólk, rímur, fääri kvæði, Gotland ja Visby
+ning Ahvenamaa; Läti, Leedu ja Läänemeri — läti
+Līgo jaanilaul, Laima, Māra, Pērkons, Austėja,
+leedu Perkūnas, Žemyna, Gabija ja laumė, latgalid,
+žemaitid ning Läänemeri. Mängija on 26 uuel
+kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna;
+ülejäänud 10 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja kuuekümne kolmas laine lisas Euroopa
+rahvad ja paigad sügavamalt igaüks oma kaardina
+(uues failis `data-209.js`): Lääne-Euroopa —
+friisid, flaamid ja Flandria, valloonid,
+bretoonid, normannid, luksemburglased,
+hollandlased ja polderid, galicialased, baskid,
+navarralased, kastiillased ning portugallased ja
+fado maa; Kesk- ja Ida-Euroopa — poolakad,
+kašuubid, sileeslased, tšehhid, moraavlased,
+slovakid, ungarlased, austrialased, baierlased,
+sorbid, valgevenelased ja ukrainlased;
+Lõuna-Euroopa ja Vahemeri — itaallased,
+toscanlased, sardiinlased, korsiklased,
+maltalased, küproslased, kreetalased, korfulased,
+ateenlased ja Atika, bulgaarlased, sloveenid ning
+horvaadid. Mängija on 33 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 3
+(valloonid, sorbid, korfulased) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne neljas laine lisas Aafrika
+rahvad ja paigad sügavamalt igaüks oma kaardina
+(uues failis `data-210.js`): Põhja- ja
+Lääne-Aafrika — sahrawid, bejad, tigrinjad,
+sidamad, fulbed, bambarad, soninked, mossid,
+dagombad, baouled, mended ja krud; Kesk- ja
+Ida-Aafrika — kikuyud, luhyad, bagandad,
+karimojongid, nuerid, azanded, chokwed,
+ovimbundud, chewad, bembad, hadzad ja chaggad;
+Lõuna-Aafrika, rannik ja saared — tswanad,
+basothod, emaSwati, ndebeld, tsongad, makuad,
+sakalavad, betsileod, vezod, waswahili,
+chagossianid ja bubid. Mängija on 34 uuel
+kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna;
+ülejäänud 2 (mended, hadzad) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne viies laine lisas Ameerika
+rahvad ja paigad sügavamalt igaüks oma kaardina
+(uues failis `data-211.js`): Põhja-Ameerika —
+zunid, apatšid, komatšid, cheyenne'id,
+blackfoot ehk Niitsitapi, pawneed, osage'd,
+seminole'd, choctaw'd, muscogee'd, mohawk'id
+ehk Kanien'kehá:ka ja kwakwaka'wakw;
+Mehhiko, Kesk-Ameerika ja Kariibi rannik —
+yaqui'd ehk Yoeme, zapotecid, mixtecid,
+nahua'd, tzotzilid, k'iche'd, miskitod,
+gunad, emberá-wounaan, wayuu'd, muisca'd ja
+nasa'd; Lõuna-Ameerika — shuarid, waoranid,
+aymara'd, guaraní'd, mapuche'd, tehuelche'd,
+selknamid, yaganid, yanomamid, kayapód,
+tikuna'd ja ashaninka'd. Mängija on 31 uuel
+kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna;
+ülejäänud 5 (pawneed, selknamid, yaganid,
+yanomamid, kayapód) jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“ ja
+„mantrad“.
+
+Kahesaja kuuekümne kuues laine lisas Aasia
+rahvad ja paigad sügavamalt igaüks oma kaardina
+(uues failis `data-212.js`): Põhja-, Kesk- ja
+Lääne-Aasia — dolganid, nganasanid, itelmeenid,
+jukagiirid, tofalarid, šorid, hakassid, kalmõkid,
+nogaid, kumõkid, lezginid ja darginid; Lõuna- ja
+Kagu-Aasia mandriosa — burushod, toto rahvas,
+birhorid, irulad, kurumbad, chenchud, kadarid,
+mokenid, tai dam, dao rahvas, muongid ja jaraid;
+Kagu-Aasia saared ja Ida-Aasia — temiarid,
+jakunid, mah meri, bajaud, mangyanid, t'bolid,
+bagobod, manobod, ngajud, kenyahid, mosuod ja
+jingpod. Mängija on 16 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+20 (dolganid, nganasanid, itelmeenid, jukagiirid,
+tofalarid, šorid, kumõkid, toto rahvas, birhorid,
+kurumbad, chenchud, kadarid, mokenid, temiarid,
+jakunid, mah meri, mangyanid, t'bolid, bagobod
+ja mosuod) jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja üheksakümne kaheksas laine lisas Ameerika
+rahvad ja kohad sügavamalt igaüks oma kaardina
+(uues failis `data-244.js`, videod osas
+`data-videos-3.js`): Põhja-Ameerika — arapaho
+(Hinono'eino), Apsáalooke ehk crow rahvas,
+Newe ehk shoshone, Núuchi-u ehk ute, Numu ehk
+põhja-paiute, Séliš ehk bitterroot salish,
+gitxsan, nisga'a, innu, mi'kmaq (lähedane kaart
+charlottetown-pei-mikmaq tekstis slugiga
+eristatud), wampanoag ja lenape rahvas; Mehhiko,
+Kesk- ja Lõuna-Ameerika — wixárika ehk huichol
+(ainult üldiselt, tseremooniadetaile õpetamata),
+purépecha (lähedased morelia-pirekua, patzcuaro
+ja danza-viejitos-michoacan eristatud), mazatec,
+chinantec, tzeltal, mam, ngäbe, bribri,
+shipibo-konibo (ucayali-jogi eristatud),
+harakbut (madre-de-dios-jogi eristatud), wichí
+ja qom rahvas; igapäevahetked Ameerikas — mate
+joomine bombilla'ga, tereré, arepa, empanada,
+maisitortilla, tamale (tamale-dagbon-ghana
+eristatud), asado, vahtramahla kogumine,
+capoeira roda (capoeira-berimbau eristatud),
+feijoada, churros ja poutine. 31 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+5 kaarti (ngabe-rahvas, harakbut-rahvas,
+wichi-rahvas, churros-tegemine ja
+poutine-kanada) jäi kuulamislingiga, sest kindlat
+inimhäälega laulu ei leitud — ID-sid ei mõeldud
+välja, AI-häälega variandid jäeti kõrvale.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja üheksakümne üheksas laine lisas Aasia
+rahvad ja kohad sügavamalt igaüks oma kaardina
+(uues failis `data-245.js`, videod osas
+`data-videos-3.js`): Põhja-, Kesk- ja Ida-Aasia —
+evenki, nanai (hezhen-rahvas-amuuri eristatud),
+nivkh (sahhalin-saar eristatud), korjakid
+(kamtsatka-poolsaar eristatud), tšuktšid, ketid
+(krasnojarsk-jenissei eristatud), selkupid, saha
+(jakutsk-leena eristatud), burjaadid
+(altargana-burjaadi-mongolia eristatud), evenid
+(kamtsatka-poolsaar ja evenki-rahvas eristatud),
+džuangid ja mandžud; Lõuna- ja Kagu-Aasia —
+apatani (ziro-apatani-laul ja dree-apatani
+eristatud), karbi (karbi-laul eristatud), chepang
+(chepang-chhonam-nwagi eristatud), raute,
+sharchop (sharchop-tshangla-laul eristatud), lahu,
+hmong, khmu (muongid-rahvas eristatud), bunong,
+semai, kadazandusun (kadazan-kaamatan eristatud)
+ja penan (kek-lok-si-penang ja boria-penang on
+Penangi linn, eristatud); igapäevahetked Aasias —
+dim sum, phở supp, rāmen nuudlid, kimchi
+tegemine, masālā cāy, biryānī riis, dōsai
+pannkook, sari kandmine, tuk-tuk sõit, ööturg,
+mussoonvihm ja riisi istutamine, toitude juures
+taimsed variandid ja seeni ei kasutatud. 29 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna. 7 kaarti (nivkh-rahvas, korjaki-rahvas,
+selkup-rahvas, eveni-rahvas, bunong-rahvas,
+semai-rahvas ja oo-turg-aasia) jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud või salvestus oli kogumikus juba
+kasutusel — ID-sid ei mõeldud välja, AI-häälega
+variandid jäeti kõrvale. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kolmesajas laine lisas Okeaania rahvad ja kohad
+sügavamalt igaüks oma kaardina (uues failis
+`data-246.js`, videod osas `data-videos-3.js`):
+Austraalia ja Aotearoa — warlpiri, tiwi,
+anindilyakwa, narungga, gumbaynggirr ja yuin
+rahvas, Ngāti Maniapoto, Ngāti Raukawa, Ngāti Toa
+Rangatira ja Te Āti Awa, Waitomo koopad ja
+Piopiotahi ehk Milford Sound; Melaneesia ja
+Mikroneesia — simbu ja abelam rahvas, Manus saar,
+Niu Ailan ehk Uus-Iirimaa, Tikopia, Guadalcanal,
+Efate ja Ambae, Lau saared ja Taveuni Fidžis,
+Rota Mariaanidel (saipan-mariaanid eristatud) ja
+Kwajalein Marshalli saartel; Polüneesia ja
+igapäevahetked — Manuʻa saared, ʻEua, Futuna,
+Manihiki, Maupiti, Ua Pou, Oʻahu ja Kauaʻi,
+lei-lillepärja punumine, umu-ahju tegemine,
+vaʻa outrigger-kanuu ja pū teokarbi puhumine.
+32 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. 4 kaarti
+(narungga-rahvas, tikopia-saar, ambae-vanuatu ja
+eua-tonga) jäi kuulamislingiga, sest kindlat
+inimhäälega laulu ei leitud või leitud variant
+oli AI-toodanguga — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei
+õpetata. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja esimene laine lisas kaitse ja
+ebaõigluse kaitse sügavamalt igaüks oma kaardina
+(uues failis `data-247.js`, videod osas
+`data-videos-3.js`): India kaitsepalved —
+Indrakshi Stotram, Pratyangira, Bagalamukhi,
+Varahi, Sudarshana, Garuda, Dattatreya ja
+Panchamukha Hanuman Kavacham, Kala Bhairava
+Ashtakam, Dasharatha Shani Stotram, Lakshmi
+Narasimha Karavalamba Stotram ja Karuppasamy
+küla piiri valvur; maailma õiglus ja kaitse —
+Mandeni harta Malis, Kyrose silinder,
+Haudenosaunee suur rahuseadus, Le
+Chambon-sur-Lignon varjupaiga küla, Nanseni
+pass, Sugihara viisad Kaunases, Dunant ja
+Solferino, Genfi konventsioonid, tõde ja
+lepitus Lõuna-Aafrikas, Te Tiriti o Waitangi,
+Puʻuhonua o Hōnaunau varjupaik ja Chipko puude
+kaitse; igapäevahetked — allkirja enne
+lugemine, originaali alles hoidmine, vabanduse
+vastuvõtmine, sõbra kaitsmine sõnaga, oma nime
+rahulik ütlemine, vaikimine õigel ajal, abi
+vastuvõtmine tänuga, hommikune kindlus, oma
+vastuse rahulik kordamine, vea rahulik
+tunnistamine, telefoni laadimine õhtul ja
+esikuvalgus õhtul. 23 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+13 kaarti (garuda-kavacham, kyrose-silinder,
+nanseni-pagulaspass,
+dunant-solferino-punane-rist,
+puuhonua-o-honaunau-varjupaik,
+allkirja-enne-lugemine,
+originaali-alles-hoidmine,
+vaikimine-oigel-ajal, abi-vastuvotmine-tanuga,
+oma-vastuse-rahulik-kordamine,
+vea-rahulik-tunnistamine,
+telefoni-laadimine-ohtul ja esikuvalgus-ohtul)
+jäi kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud või salvestus oli kogumikus juba
+kasutusel — ID-sid ei mõeldud välja, AI-häälega
+variandid jäeti kõrvale. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei
+õpetata. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja teine laine lisas raha ja küllus ja
+õiglane tasu sügavamalt igaüks oma kaardina
+(uues failis `data-248.js`, videod osas
+`data-videos-3.js`), ilma rahalubaduseta:
+India küllus — Adi, Santana, Vijaya, Vidya ja
+Veera Lakshmi, Kubera Alakapuri aarelinn,
+Manibhadra yaksha kaupmeeste kaitsja, Nava
+Nidhi üheksa aaret, Akshaya Patra ammendumatu
+nõu, Anna Dana toidu jagamine, Vishwakarma
+shilpi käsitöölised ja Shri Yantra külluse
+joonis; maailma õiglane tasu ja jagamine —
+waqf annetus islamis, xenia külalislahkus
+Kreekas, koinonia ühine elu, gemilut hasadim
+heateod, peah põlluserva jagamine, yovel
+juubeliaasta vabastamine, minga ühistöö
+Andides, tautua Samoa teenimine, dugnad Norra
+ühistöö, stokvel Lõuna-Aafrika säästuring,
+arisan Indoneesia ring ja Ploutos külluse
+jumal Kreekas; igapäevahetked — töö eest tasu
+küsimine rahulikult, hinna ütlemine selgelt,
+arve saatmine tänuga, makse eest tänamine,
+eelarve vaatamine kuu alguses, säästupurgi
+täitmine, kingituse valimine sõbrale, laenu
+tagastamine tänuga, tööriista parandamine oma
+käega, oma töö väärtustamine, piisavuse tunne
+südames ja külluse märkamine kodus. 23 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas
+ausalt märgituna. 13 kaarti
+(kubera-alakapuri-aarelinn,
+manibhadra-yaksha-kaupmeeste-kaitsja,
+nava-nidhi-uheksa-aaret,
+akshaya-patra-ammendumatu-nou,
+shri-yantra-kulluse-joonis,
+yovel-juubeliaasta-vabastamine,
+minga-uhistoo-andid,
+ploutos-kulluse-jumal-kreeka,
+arve-saatmine-tanuga, makse-eest-tanamine,
+eelarve-vaatamine-kuu-alguses,
+saastupurgi-taitmine ja
+laenu-tagastamine-tanuga) jäi
+kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+rahalubaduseta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja kolmas laine lisas rahu ja sisemine
+vaikus sügavamalt igaüks oma kaardina (uues
+failis `data-249.js`, videod osas
+`data-videos-3.js`): India rahu — Prashanti
+sügav rahu, Anahata nada sisemine heli,
+Manolaya meele sulamine, Nishkama karma isetu
+töö, Mauna vrata vaikuse tõotus, Samadarshana
+võrdne nägemine, Pancha kosha viis kihti,
+kolmekordne Shanti, Chitta shuddhi meele
+puhastumine, Shatkasampatti kuus vara, Guru
+kripa õpetaja arm ja Daya kaastunne südames;
+maailma rahusõnad — amani svahiili, mir vene,
+pokój poola, béke ungari, rauha soome, fred
+põhjala, vrede hollandi, Frieden saksa, paix
+prantsuse, paz hispaania, pace itaalia rahu ja
+sawubona suulu tervitus; igapäevahetked — supi
+auru vaatamine, sooja tassi hoidmine, tekki
+mässimine õhtul, bussis aknast vaatamine,
+köögis vaikne hommik, pesu kuivama riputamine,
+aia pingil hommik, tuule kuulamine puudes,
+jalutuskäik ilma sihita, aia vaikus pärast
+vihma, kirja kirjutamine aeglaselt ja õhtune
+tulede kustutamine. 26 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 10 kaarti
+(anahata-nada-sisemine-heli,
+manolaya-meele-sulamine,
+mauna-vrata-vaikuse-tootus,
+samadarshana-vordne-nagemine,
+pancha-kosha-viis-kihti,
+shanti-trividha-kolmekordne-rahu,
+chitta-shuddhi-meele-puhastumine,
+shatkasampatti-kuus-vara, daya-kaastunne-sudames
+ja supi-auru-vaatamine) jäi kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud —
+ID-sid ei mõeldud välja, AI-häälega variandid
+jäeti kõrvale. Mõju on traditsiooni ja kogemuse
+keeles, ilma lubadusteta; ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja neljas laine lisas loodus, aastaajad
+ja ilm sügavamalt igaüks oma kaardina (uues
+failis `data-250.js`, videod osas
+`data-videos-3.js`): India ragad aastaaegade ja
+kellaaegade järgi — Rituraja kevadekuningas,
+Megha Malhar vihmaraga, Basant ja Bahar
+kevadragad, Desh vihmaõhtu, Hindol kiige raga,
+Lalit koiduraga, Marwa eharaga, Bhairavi
+hommikuraga, Kafi Holi värvide raga,
+Hamsadhwani luige hääle raga ja Kalyani
+õhturaga; hiinlaste 24 päikeseperioodi läved —
+Lichun kevade algus, Jing Zhe putukad ärkavad,
+Gu Yu teraviljavihm, Lixia suve algus, Mang
+Zhong teravili valmib, Da Shu suur kuumus,
+Liqiu sügise algus, Bai Lu valge kaste, Shuang
+Jiang härmatise langemine, Lidong talve algus,
+Da Xue suur lumi ja Da Han suur külm;
+igapäevahetked — lumehelbe sulamine käel,
+jääpurika tilkumine, pungade puhkemise
+märkamine, esimese liblika nägemine, käo
+kukkumise kuulamine, kurgede lahkumine sügisel,
+kastanite korjamine sügisel, äikese vaatamine
+aknast, udus kõndimine hommikul, tuule tundmine
+näol, sambla pehmuse tundmine ja karpide
+otsimine rannast. 21 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 15 kaarti
+(rituraja-kevadekuningas, lichun-kevade-algus,
+jing-zhe-putukad-arkavad, gu-yu-teraviljavihm,
+lixia-suvi-algus, da-shu-suur-kuumus,
+liqiu-sugise-algus, bai-lu-valge-kaste,
+shuang-jiang-harmatise-langemine,
+lidong-talve-algus, da-xue-suur-lumi,
+da-han-suur-kulm, jaapurika-tilkumine,
+pungade-puhkemise-markamine ja
+sambla-pehmuse-tundmine) jäi kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud —
+ID-sid ei mõeldud välja, AI-häälega variandid
+jäeti kõrvale. Mõju on traditsiooni ja kogemuse
+keeles, ilma lubadusteta; ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+
+Kolmesaja viies laine lisas armastus, pere ja
+sõprus sügavamalt igaüks oma kaardina (uues
+failis `data-251.js`, videod osas
+`data-videos-3.js`): India — Priti rõõmus
+kiindumus, Sauharda südamlik sõprus, Navadha
+bhakti üheksa viisi, Ashirvada õnnistus peres,
+Sangha kogukond, Samyoga kohtumine, Bhakti
+pühendumus, Sakhyam sõpruse bhakti, Dasya
+teenija pühendumus, Shanta bhava rahulik
+pühendumus, Madhurya bhava magus pühendumus ja
+Vatsalya bhava vanemlik pühendumus; maailma
+koosolemise tavad — Umoja ühisus, Kōkua
+Hawai'i abi, Koselig Norra hubasus, Kaffemik
+Gröönimaa kohvilaud, Talkoot Soome ühistöö,
+Gotong royong Indoneesia ühistöö, Pakikisama
+Filipiinide koosolemine, Yanantin Andide paar,
+Moka vahetus Papua mägedes, Symposion kreeka
+lauavestlus, Pragma kestev armastus ja
+Whanaungatanga maoori sugulus; igapäevahetked —
+sõbraga vihma ootamine varikatuse all, naabri
+ukse ees lume rookimine, sõbra häälsonumi
+kuulamine õhtul, koos turule minek, emale
+lillede viimine, isaga jalutamine, vennale abi
+pakkumine, vanaema juures ööbimine, lapse
+joonistuse seinale panemine, vabanduse ütlemine
+esimesena, koos vana laulu laulmine ja pere
+ühine pühapäevahommik. 33 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+3 kaarti (kokua-hawaii-abi,
+gotong-royong-indoneesia ja moka-vahetus-papua)
+jäi kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+
+Kolmesaja kuues laine lisas kodu, töö ja
+igapäevaelu sügavamalt igaüks oma kaardina (uues
+failis `data-252.js`, videod osas
+`data-videos-3.js`): India — shilpa-shastra
+ehitus- ja kujunduskunst, sthapati
+meister-arhitekt, kaivarta kalur ja paadimees,
+gopa karjus, tailika õlimeister, gandhika
+lõhnade meister, halavaha adramees, sarthavaha
+karavanijuht, griha-vedi kodualtar, anna-kuta
+toidumäe pidu, go-raksha lehmade hoidmine ja
+rathakara vankrimeister; maailma kodu- ja
+töötraditsioonid — ikigai, shokunin,
+monozukuri, kaizen, mottainai, sashiko
+parandustikkimine, machiya Kyoto linnamaja,
+trullo Puglia kivimaja, hogan Diné rahva kodu,
+dacha aiamaja, aperitivo ja merienda;
+igapäevahetked — puude ladumine riita, muru
+niitmine, umbrohu rohkimine, sokkide paari
+otsimine, lõunakarbi valmistamine, pildi
+seinale riputamine, jalgratta keti õlitamine,
+pliidi tule süütamine, õunapuu oksade
+lõikamine, istikute pikeerimine, taime
+ümberistutamine potti ja lõnga kerimine keraks.
+28 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. 8 kaarti
+(tailika-olimeister, anna-kuta-toidumae-pidu,
+kaizen-vaikesed-sammud,
+mottainai-raiskamise-valtimine,
+sashiko-parandustikkimine, dacha-aiamaja,
+puude-ladumine-riita ja lounakarbi-valmistamine)
+jäi kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja seitsmes laine lisas tarkus, raamatud ja
+õppimine sügavamalt igaüks oma kaardina (uues
+failis `data-253.js`, videod osas
+`data-videos-3.js`): India — pustaka-puja
+raamatu austamine, grantha-lipi kiri, tala-patra
+palmileheraamat, varnamala tähestik, patha
+lugemine, shravana kuulamine õppimises, manana
+läbimõtlemine, nididhyasana süvenemine, gurukula
+õpetaja kodu, pathashala kool, kavya luulekunst
+ja natya-shastra näitekunst; maailma
+raamatukogud, kirjad ja raamatud — Pergamoni
+raamatukogu, Timbuktu käsikirjad, Dunhuangi
+kooparaamatukogu, Qumrani rullid, Rosetta kivi,
+Assurbanipali raamatukogu, Ebla savitahvlid,
+runokiri, oghami kiri, Gutenbergi trükikunst,
+Bodleiani raamatukogu ja Trinity College'i
+raamatukogu; igapäevahetked — raamatukogust
+raamatu laenutamine, järjehoidja panemine,
+märkmete tegemine servale, sõnaraamatust sõna
+otsimine, luuletuse ridade kordamine, käekirja
+harjutamine, uue keele sõnade õppimine, raamatu
+kinkimine sõbrale, vana raamatu lõhna tundmine,
+lugemine enne und, ettelugemine lapsele ja
+raamaturiiuli korrastamine. 25 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+11 kaarti (pustaka-puja-raamatu-austamine,
+grantha-lipi-kiri, tala-patra-palmileheraamat,
+varnamala-tahestik, patha-lugemine,
+nididhyasana-suvenemine, kavya-luulekunst,
+jarjehoidja-panemine, kaekirja-harjutamine,
+raamatu-kinkimine-sobrale ja
+ettelugemine-lapsele) jäi kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Mõju on traditsiooni ja kogemuse
+keeles, ilma lubadusteta; ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja kaheksas laine lisas uni, puhkus ja
+õhtu sügavamalt igaüks oma kaardina (uues
+failis `data-254.js`, videod osas
+`data-videos-3.js`): India — nidra-devi une
+jumalanna, ratri-kala ööaeg, prahara öö
+vahtkond, deepa-dana lambijagamine, shayana
+aarti õhtulaul, shej aarti õhtu-aarti,
+swapna-phala unenäo vili, svapna-vasavadatta
+unenägu, kumbhakarna uni, muchukunda uni,
+brahma öö kalpa ja vishnu yoganidra kosmiline
+uni; maailm — somnus rooma uni, oneiroi
+unenäod, nyx öö jumalanna, baku unenäosööja,
+liivamees unelaul, dreamtime unenäoaeg,
+chang'e kuujumalanna, maghrib õhtupalve,
+maariv õhtupalve, vesper õhtupalve,
+kompletoorium õhtupalve ja lucernarium
+lambisüütamine; igapäevahetked — äratuskella
+panemine, juuste harjamine õhtul, riiete
+homseks valmispanemine, veeklaas voodi kõrvale,
+akna tuulutamine enne und, kardinad ette
+tõmbamine, lapsele unelaulu laulmine, päeviku
+sulgemine, homse nimekirja kirjutamine, teki
+sisse pugemine, tähtede vaatamine enne und ja
+öövaikuse kuulamine. 29 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 7 kaarti
+(ratri-kala-ooaeg, shej-aarti-ohtu-aarti,
+svapna-vasavadatta-unenagu, kumbhakarna-uni,
+muchukunda-uni, brahma-oo-kalpa ja
+maghrib-ohtupalve) jäi kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Mõju on traditsiooni ja kogemuse
+keeles, ilma lubadusteta; ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja üheksas laine lisas julgus ja uus
+algus sügavamalt igaüks oma kaardina (uues
+failis `data-255.js`, videod osas
+`data-videos-3.js`): India — abhaya-mudra
+hirmutus käemärk, atma-vishvasa iseenda
+usaldamine, dhairya kannatlik julgus,
+sthairya kindlus, utsaha innukus,
+sankalpa-shakti kavatsuse jõud, vijaya võit,
+jaya võiduhüüd, navarambha uus algus,
+punarjanma taassünd, utthana tõusmine ja
+prabodha ärkamine; maailm — rohkeus soome
+julgus, hwyl kõmri innukus, coragem portugali
+julgus, valor hispaania julgus, tapferkeit
+saksa vaprus, moed hollandi julgus, courage
+prantsuse julgus, ganbatte jaapani pingutus,
+hwaiting korea ergutus, jia you hiina
+ergutus, semangat indoneesia innukus ja laban
+filipiini võitlusvaim; igapäevahetked — ukse
+avamine esimest korda uude kohta, võtme
+keeramine uues lukus, kohvri pakkimine uueks
+eluks, harjumuse viimane kord, esimene hommik
+pärast otsust, peeglisse vaatamine julgelt,
+hääle tõstmine rahulikult enda eest, ei
+ütlemine pehme häälega, jah ütlemine uuele
+võimalusele, trepist üles aeglase sammuga,
+silla ületamine hommikul jalgsi ja tühja lehe
+avamine märkmikus. 20 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 16 kaarti
+(atma-vishvasa, dhairya, sthairya, utsaha,
+sankalpa-shakti, navarambha, utthana,
+prabodha, rohkeus-soome-julgus,
+valor-hispaania-julgus, moed-hollandi-julgus,
+ganbatte-jaapani-pingutus,
+hwaiting-korea-ergutus,
+votme-keeramine-uues-lukus,
+trepist-ules-aeglase-sammuga ja
+tuhja-lehe-avamine-markmikus) jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja kümnes laine lisas lein, mälestus ja
+hüvastijätt sügavamalt igaüks oma kaardina
+(uues failis `data-256.js`, videod osas
+`data-videos-3.js`): India — viraha
+lahusolek, maitri sõbralikkus leinas, anitya
+kaduvus, pitru-loka esivanemate maailm,
+yama-loka, shanti lahkunule, udaka-kriya vee
+pakkumine, asthi-kalasha, bhasma tuhk,
+vairagya lahtilaskmine, tyaga loobumine ja
+moksha tee; maailm — coronach šoti nutulaul,
+kaddish leinapalve, yahrzeit aastapäev,
+janaza matusepalve, segaki Jaapanis, zaduszki
+Poolas, hingedepäev, mälestusmoon, vaikuse
+minut, Last Post hüvastijätt, Auld Lang Syne
+ja poroporoaki maoori hüvastijätukõne;
+igapäevahetked — tühja tooli vaatamine,
+lahkunu käekirja vaatamine, häälsõnumi uuesti
+kuulamine, lahkunu tassi hoidmine, nime
+ütlemine valjusti, foto raami puhastamine,
+küünla süütamine kodus mälestuseks, lillede
+viimine hauale, lahkunu lemmiklaulu kuulamine,
+andestuse ütlemine lahkunule, tänu ütlemine
+lahkunule ja lemmiklooma kaotus. 32 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas
+ausalt märgituna. 4 kaarti (shanti-lahkunule,
+udaka-kriya, coronach-shotimaa ja
+poroporoaki-maori) jäi kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Mõju on traditsiooni ja kogemuse
+keeles, ilma lubadusteta; ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja üheteistkümnes laine lisas hommik,
+tänulikkus ja valgus sügavamalt igaüks oma
+kaardina (uues failis `data-257.js`, videod osas
+`data-videos-3.js`): India — kakad aarti Shirdi
+hommik, bhasma aarti Ujjainis, nirmalya
+darshan Guruvayuris, mangala aarti, akhanda
+jyoti igavene leek, deepa stambha lambisammas,
+surya upasthana, atma jyoti hinge valgus,
+divya jyoti jumalik valgus, thomala seva,
+hommikune archana ja nitya puja (kartika
+deepam jäeti välja, sest kogumikus on juba
+karthigai-deepam); maailm — lauds ja matins
+hommikupalved, shacharit ja birkat hashachar,
+asahi hommikupäike, aurora rooma koit, sol
+invictus võitmata päike ning tänusõnad merci,
+danke, xie xie, todah ja kiitos; igapäevahetked
+— koiduvalguse laik seinal, hommikuse kohvi
+esimene lonks, päikesekiire puudutus käel,
+kastetilga helk lehel, hommikuse lehekülje
+lugemine, tänu nimekirja kirjutamine hommikul,
+hommikuse vee joomine tänuga, päikesetõusu
+vaatamine rõdult, hommikuse vaikuse jagamine
+kaaslasega, tänu eilse päeva eest hommikul,
+valguse märkamine köögis hommikul ja paljajalu
+murul hommikul. 30 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 6 kaarti
+(birkat-hashachar-oonnistused,
+sol-invictus-voitmata-paike, xie-xie-hiina-tanu,
+hommikuse-kohvi-esimene-lonks,
+hommikuse-lehekulje-lugemine ja
+hommikuse-vee-joomine-tanuga) jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja kaheteistkümnes laine lisas loomad,
+linnud ja väikesed olendid sügavamalt igaüks oma
+kaardina (uues failis `data-258.js`, videod osas
+`data-videos-3.js`): India — marjara kass,
+gardabha eesel, mesha oinas, vanara ahvivägi,
+riksha karu Jambavan, sharabha, khanjana
+västrik, chakravaaka paarilind, tittibha väike
+lind, krauncha kurg ja Valmiki, baka haigur ja
+shalabha öölane (gandabherunda ja chataka olid
+kogumikus juba olemas ja asendati); maailm —
+jänes, põder, ööbik, kimalane, jaaniuss,
+delfiin, kaelkirjak, koala, alpaka, pingviin,
+kolibri ja tuukan; igapäevahetked — lindudele
+terade panemine talvel, varese hüüdmise
+kuulamine, tuvi toitmine väljakul, kana munade
+korjamine, lehmade karja kojutoomine, hobuse
+harjamine, koeraga jooksmine, kassi sülle
+võtmine, jaaniussi tule nägemine, pardipoegade
+rongi vaatamine, toonekure pesa vaatamine ja
+öökulli hüüdmise kuulamine öös. 22 uuel kaardil
+on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna; jaaniussi tule nägemise kaart jäi
+kuulamislingiga, sest sama salvestus on juba
+jaaniuss-oos kaardil. 14 kaarti jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Mõju on
+traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja kolmeteistkümnes laine lisas puud,
+lilled ja taimed sügavamalt igaüks oma kaardina
+(uues failis `data-259.js`, videod osas
+`data-videos-3.js`), seeni kasutamata: India —
+shala salipuu, karanja puu, narikela
+kookospalm, tala palm, kharjura datlipalm,
+draksha viinamari, mallika jasmiin, yuthika
+lill, shefali lill, utpala sinilotos,
+pundarika valgelotos ja kesar safran; maailm —
+lumikelluke, krookus, daalia, aster, hortensia,
+rododendron, kameelia, bougainvillea,
+frangipani, lehis, araukaaria ja mangroov;
+igapäevahetked — seemne idanemise vaatamine,
+potilille lehtede pühkimine, lillekimbu
+sidumine, kuivanud lillede eemaldamine,
+sibulate maha panemine sügisel, vihmavee
+kogumine taimedele, komposti segamine, puule
+nime andmine, vana puu juurte vaatamine, aia
+tee äärde lillede istutamine, lillepeenra serva
+korrastamine ja oksale langeva vihma
+kuulamine. 32 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 4 kaarti
+(narikela-kookospalm, kharjura-datlipalm,
+frangipani-lill ja lehis-puu) jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+kontrollitud ID-ga ei leitud või salvestus oli
+kogumikus juba kasutusel — ID-sid ei mõeldud
+välja, AI-häälega variandid jäeti kõrvale. Mõju
+on traditsiooni ja kogemuse keeles, ilma
+lubadusteta; ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kolmesaja neljateistkümnes laine lisas kaitse ja
+ebaõigluse kaitse sügavamalt igaüks oma kaardina
+(uues failis `data-260.js`, videod osas
+`data-videos-3.js`): India — rita kosmiline kord,
+maryada piir, lakshmana rekha, satya-vak tõe sõna,
+dharma-samsthapana, simhanada lõvi hüüd, khadga
+mõõk, dhanus vibu, pasha köis, palaka hoidja,
+samrakshana hoidmine ja rakta-beeja lugu; maailm —
+aegis Kreeka kilp, hamsa käsi, wedjat Horose silm,
+mjolnir Thori vasar, triquetra, kaitseingel,
+peaingel Miikael, püha Jüri, astraea õigluse
+jumalanna, tyr õigluse jumal, ankh elusilm ja
+gargoyl; igapäevahetked — ukse keti panemine, akna
+sulgemine tormi eel, lapse käest hoidmine,
+vihmavarju hoidmine teise kohal, tõe ütlemine
+koosolekul, vaikse inimese eest sõna võtmine,
+eksinud asja tagastamine, lubaduse pidamine, piiri
+ütlemine, kirja koopia alles hoidmine, tunnistaja
+kutsumine ja sõbra koju saatmine õhtul. 27 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna. 9 kaarti (rita-kosmiline-kord,
+lakshmana-rekha, dharma-samsthapana, pasha-kois,
+wedjat-horose-silm, triquetra, ankh-elusilm,
+toe-utlemine-koosolekul ja
+kirja-koopia-alles-hoidmine) jäi kuulamislingiga,
+sest kindlat inimhäälega laulu kontrollitud ID-ga
+ei leitud või salvestus oli kogumikus juba
+kasutusel — ID-sid ei mõeldud välja, AI-häälega
+variandid jäeti kõrvale. Mõju on traditsiooni ja
+kogemuse keeles, ilma lubadusteta; ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“ ja
+„mantrad“.
+
+Kahesaja üheksakümne seitsmes laine lisas Aafrika
+rahvad ja kohad sügavamalt igaüks oma kaardina
+(uues failis `data-243.js`, videod osas
+`data-videos-3.js`): Põhja- ja Lääne-Aafrika —
+chaoui rahvas Aurès'i mägedes, Tassili n'Ajjer
+kaljujoonised, toubou rahvas Tibestis, kanuri
+rahvas ja Bornu, dioula kaupmehed, bozo kalurid
+Nigeri jõe ääres, kassena maalitud majad, lobi
+rahvas, fante rahvas Ghana rannikul, temne
+rahvas Sierra Leones, vai rahvas ja vai kiri
+ning bamoun rahvas ja Foumban (lähedased kaardid
+tibesti-emi-koussi, maiduguri-borno,
+ouagadougou-bobo, accra-highlife,
+cape-coast-elmina jt tekstis slugiga
+eristatud); Kesk-, Ida- ja Lõuna-Aafrika ning
+saared — hamar rahvas Omo orus, samburu ja
+giriama rahvas Keenias, basoga rahvas Ugandas,
+hehe rahvas ja sandawe klikihelidega keel
+Tansaanias, mongo rahvas Kongo vihmametsas,
+lozi rahvas Zambezi luhal, kalanga rahvas
+Botswanas, lobedu rahvas ja Vihmakuninganna
+Modjadji, antandroy rahvas Madagaskari lõunas
+ja Aldabra atoll Seišellidel (lähedased kaardid
+omo-jogi-org, turkana-jarv, maasai-rahvas,
+kampala-jinja, hadzad-rahvas, mbandaka-kongo,
+mongu-zambezi, tswanad-rahvas,
+francistown-ida-botswana,
+polokwane-louna-aafrika, victoria-seychellid,
+praslin-vallee-de-mai jt slugiga eristatud);
+igapäevahetked Aafrikas — vee kandmine koju,
+matatu minibuss, boda boda, dhow purjepaat,
+baobabi varjus istumine, trummiring õhtul,
+kanga kangas, juuste punumine, münditee
+valamine, jebena kohv, injera jagamine ja fufu
+tampimine (lähedased kaardid
+kaevust-vee-votmine, baobab-puu,
+morondava-baobabid, kente-varvid, fika jt
+slugiga eristatud). 32 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+4 kaarti (toubou-tibesti, kanuri-bornu,
+sandawe-klikikeel ja jebena-kohv) jäi
+kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu ja
+legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja üheksakümne kuues laine lisas Euroopa
+rahvad ja kohad sügavamalt igaüks oma kaardina
+(uues failis `data-242.js`, videod osas
+`data-videos-3.js`): Lääne- ja Lõuna-Euroopa —
+kornid Kernowis, Mani saar Ellan Vannin,
+Camargue, Minho, Assoorid, Fisterra Galicias,
+La Mancha, Genova Liguurias, Stromboli
+Eoolia saartel, Peloponnesos, Kefalonia ja
+Gozo (lähedased kaardid cornwall-lands-end,
+mont-saint-michel, douro-org, santiago-camino,
+granada-alhambra, veneetsia-itaalia, etna-vulkaan,
+meteora, delphi-oraakel jt tekstis slugiga
+eristatud); Kesk-, Ida-Euroopa ja Balkan —
+Sandomierz, Karkonosze Sudetides, Český ráj,
+Kecskemét, Apuseeni mäed, Rodope, Zadar,
+Jajce, Lovćen, Theth, Prespa ja Tšernivtsi
+(olemasolevate kaartidega krakow-wawel,
+cesky-krumlov, hortobagy-puszta,
+transylvania-sighisoara, rila-klooster,
+plitvice-krka, mostar-sevdalinka,
+kotor-montenegro, berat-albaania, ohrid-jarv,
+lviv-vanalinn jt duplikaate ei tehtud, lähedased
+kaardid tekstis slugiga eristatud);
+igapäevahetked — hommikune turg, kohvikus
+istumine, leivapoe järjekord, väljakul istumine,
+kellatorni kellade kuulamine, silla ületamine
+õhtul, jalgrattaga linnas sõitmine, rongiga läbi
+Euroopa sõitmine, tänavamuusiku kuulamine,
+raamatupoe sirvimine, jõekaldal jalutamine ja
+vanalinna tänaval kõndimine. 34 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+2 kaarti (camargue-prantsusmaa ja
+stromboli-eolian) jäi kuulamislingiga, sest
+kindlat uut inimhäälega laulu ei leitud —
+ID-sid ei mõeldud välja, AI-häälega variandid
+jäeti kõrvale. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata.
+Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja üheksakümne viies laine lisas Põhjala
+ja Balti rahvad sügavamalt igaüks oma kaardina
+(uues failis `data-241.js`, videod osas
+`data-videos-3.js`): Põhjala — Väinämöinen,
+Ilmarinen, sampo, Tapio metsa isand, soome
+juhannus, rootsi allemansrätten igaüheõigus,
+Trolltunga, Lofoten, Bornholm, Þingvellir,
+saami boazu põhjapõder ja duodji käsitöö
+(lähedased kaardid runolaulu-kalevala, kantele,
+soome-ukko, soome-mielikki, rootsi-midsommar,
+geiranger-sognefjord, island-alfar-haldjad,
+joik-saami jt tekstis slugiga eristatud);
+Balti rahvad — läti Saule, Dievs ja Jumis,
+läti laulu- ja tantsupidu, Rundāle loss,
+Kolka neem liivi rannal, leedu aitvaras,
+Eglė ja Jūratė legendidena ausalt legendidena,
+Kernavė, Kūčios jõuluõhtu laud ja preussid
+Romove püha tammega (lähedased kaardid
+lati-laima, lati-mara, lati-perkons,
+dievturiba-lati, kokle-jani, liivlased,
+leedu-zemyna, leedu-gabija, romuva-leedu jt
+slugiga eristatud); igapäevahetked —
+saunaviha sidumine, avanto jäaauk ilma
+terviseväideteta, suusatamine metsas,
+kelgutamine, lumememme tegemine, jaanilõkke
+süütamine, sõnajalaõie otsimine legendina,
+mustikate ja murakate korjamine,
+piparkookide küpsetamine, vastlakukkel ja
+kalastamine hommikul. 17 uuel kaardil on
+mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas
+ausalt märgituna. 19 kaarti jäi
+kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud või salvestus oli kogumikus
+juba kasutusel — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu
+ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu rahulikult,
+salajasi tseremooniadetaile ei õpetata.
+Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja üheksakümne neljas laine lisas Eesti
+kohad, pühad ja rahvalaul sügavamalt igaüks oma
+kaardina (uues failis `data-240.js`, videod
+osas `data-videos-3.js`): kohad — Kuressaare
+linnus, Haapsalu Valge Daam legendina ausalt
+legendina, Tori põrgu, Helme koopad, Võru
+Tamula järv, Endla raba, Matsalu laht,
+Kõrvemaa rabad, Vooremaa järved, Alatskivi
+loss, Aegna saar ja Piirissaar Peipsis
+(olemasolevate kaartidega viljandi-lossimaed,
+taevaskoda, piusa-koopad, oobikuorg-rouge,
+karula-rahvuspark, sangaste-loss jt duplikaate
+ei tehtud, lähedased kaardid tekstis slugiga
+eristatud); pühad ja kombed — kolmekuningapäev,
+tõnisepäev, munadepüha munade värvimine,
+urbepäev, volbriöö, heinamaarjapäev,
+lauritsapäev, rukkimaarjapäev, simunapäev,
+andresepäev, luutsinapäev ja õnnevalamine
+uusaastaööl (jüripäev, mihklipäev ja toomapäev
+olid juba kogumikus); rahvalaul, tants ja
+pillid — lorilaul, hiiu kannel, eesti torupill,
+vilepill, karjapasun, tuljak, reinlender,
+sõjalaul leina ja koduigatsusega vägivalda
+ülistamata, meremehelaul, armulaul regilaulus,
+võrokeelne laul ja mulgi laul (lõõtspill ja
+labajalavalss olid juba kogumikus). 20 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas
+ausalt märgituna. 16 kaarti jäi
+kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud või salvestus oli kogumikus
+juba kasutusel — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu
+ja legend on ausalt eristatud, rahvad oma
+nimedega, salajasi tseremooniadetaile ei
+õpetata. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja üheksakümne kolmas laine lisas
+jumalannad ja naiste hääled sügavamalt igaüks
+oma kaardina (uues failis `data-239.js`, videod
+osas `data-videos-3.js`): India naisluuletajad
+ja pühakud — Muktai sipelga mõistatus-abhang,
+Lal Dedi puuvillalille vakh, Rup Bhavani,
+Sahjo Bai, Ganga Sati Meru laul, Pan Bai
+uhkuse mahajätmise laul, Devayani, Sharmishtha,
+Sanjna, Surabhi, Nandini ja Svaha (olemasolevatel
+kaartidel muktabai-abhang, lalla-ded-kashmir,
+gangasati-bhajan, panbai jt on teised salmid,
+eristus kaartidel slugiga ausalt märgitud);
+maailma jumalannad — kreeka Iris, Hebe,
+Nemesis, Eos, Gaia ja Rhea, vanapõhja Freya
+ja Iðunn, anglosaksi Ēostre, Egiptuse Bastet,
+Hathor ja Sekhmet; igapäevahetked — naise hääl,
+ema hääl, vanaema lugu, õe laulmine, tüdruku
+laul, naiste ring, naiste koor, ema kallistus,
+vanaema käsi, õe kõne, sõbranna kõne ja naise
+naer. 19 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. 17 kaarti jäi
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud või salvestus oli kogumikus juba
+kasutusel — ID-sid ei mõeldud välja, AI-häälega
+variandid jäeti kõrvale. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja üheksakümne teine laine lisas värvid,
+kivid, metallid ja valgus sügavamalt igaüks oma
+kaardina (uues failis `data-238.js`, videod osas
+`data-videos-3.js`): India — sindura punane
+pulber, anjana must silmapulber, gaura kuldvalge,
+dhumra suitsuhall ja pingala pruunkollane värv,
+sphatika mäekristall, vaikranta turmaliin,
+abhraka vilgukivi, gairika punane ooker, naga
+seesa, yashada tsink ja panchaloha viis metalli;
+maailm — jaapani ao sineroheline, kõmri glas,
+ovahimba otjize, Ghana kente värvid, Aotearoa
+pounamu, Austraalia opaal, tuuri purpur, vismut
+kristall, Liibüa kõrbe klaas, helendav meri,
+inuittide qanik ja põhja valged ööd;
+igapäevahetked — värvi valimine riietele, kivi
+taskus kandmine, hõbeeseme puhastamine, akna
+valguse jälgimine, küünlavalgus õhtul,
+vikerkaare vaatamine, varju märkamine, peegli
+puhastamine, klaasi sära, metallist ukselingi
+soojus, liiva värvid rannas ja aia värvide
+märkamine. 26 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. 10 kaarti
+jäi kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja üheksakümne esimene laine lisas pillid,
+laul ja tants sügavamalt igaüks oma kaardina
+(uues failis `data-237.js`, videod uues osas
+`data-videos-3.js`, sest `data-videos-2.js` jõudis
+~750 KB piirini): India — sangita muusika, gamaka
+kaunistus, alapana raga avamine, pallavi refrään,
+anupallavi teine rida, charanam salm, kriti
+lauluvorm, varnam õppelaul, thillana lõputantsulaul,
+javali armastuslaul, padam aeglane laul ja
+jatiswaram rütmilaul; maailm — viiul, kitarr,
+klaver, mandoliin, ukulele, banjo, saksofon,
+trompet, klarnet, harf, tšello ja kontrabass;
+igapäevahetked — pilliharjutamine, noodilugemine,
+kooriproov, tantsutund, kodus tantsimine,
+ümisemine omaette, vilepuhumine, käteplaksutamine
+rütmis, uue laulu kuulamine, vana laulu
+meenutamine, keelte vahetamine pillil ja
+kontserdile minek. 35 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. Jatiswaram
+jäi kuulamislingiga, sest kindlat inimhäälega
+lauluesitust ei leitud — ID-sid ei mõeldud välja,
+AI-häälega variandid jäeti kõrvale. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja üheksakümnes laine lisas päike, kuu,
+tähed ja taevas sügavamalt igaüks oma kaardina
+(uues failis `data-236.js`): India — tapana,
+sahasrakirana, martanda ja amshuman päike,
+himakara, sudhakara, shashanka ja nakshatrapati
+kuu, taraka täht, jyotishchakra taevaratas ning
+shukla paksha ja krishna paksha; maailm — kreeka
+Helios, jaapani Tsukuyomi, Egiptuse Ra, Mexica
+Tonatiuh ja Metztli, Mesopotaamia Sîn, havai
+mahina, maoori marama, soome aurinko ja tähti,
+leedu saulutė ja läti zvaigzne; igapäevahetked —
+esimese tähe ootamine, ehatähe otsimine,
+taevakaardi lugemine, teleskoobiga kuu vaatamine,
+päikesekella vaatamine, kuu faaside kalendrisse
+märkimine, virmaliste ootamine õhtul, langeva
+tähe soov, päikese soojus nahal, tähevalguse all
+istumine, hommikutaeva värvid ja õhtutaeva
+värvid. 31 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. Ra, Tonatiuh, Sîn,
+marama ja zvaigzne jäid kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne üheksas laine lisas vili,
+saak, toit ja tänulikkus sügavamalt igaüks oma
+kaardina (uues failis `data-235.js`): India —
+dhanya vili, shali riis, mudga munguba, chanaka
+kikerhernes, haridra kurkum, dadima granaatõun,
+panasa jakapuuvili, draksha viinamarjad, kharjura
+dattel, tandula riis, payasa piimaroog ja ghrita
+selitatud või; maailm — erntedank saksa saagitänu,
+lughnasadh lammas, shinmai jaapani uus riis,
+thanksgiving tänupäev, homowo ga uus mais,
+iri ji igbo jamsipidu, ani filipiini saak, subak
+bali riisiterrassid, tet trung thu vietnami
+kuupidu, boun khao salak lao, minka andide
+ühistöö ja chagra amazonase aed; igapäevahetked —
+pudru keetmine hommikul, söögilaua katmine,
+hommikusöögi tänu, lõunapausi vaikus, õhtusöögi
+jagamine perega, tee valamine tassi, kohvi
+jahvatamine, moosi keetmine, hapukapsa tegemine,
+kurkide hapendamine, õunade kuivatamine ja vilja
+aida koristamine. 32 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. Panasa
+jakapuuvili, kharjura dattel, tee valamine tassi
+ja õunade kuivatamine jäid kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Seeni ei kasutatud. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne kaheksas laine lisas mäed,
+saared ja pühad maastikud sügavamalt igaüks oma
+kaardina (uues failis `data-234.js`): India —
+kolli mäed, palani mäed, shevaroy mäed, javadi
+mäed, melagiri mäed, nallamala mäed, kangra org,
+kullu org, parvati org, spiti org, markha org ja
+harsil org; maailm — chimborazo mägi,
+popocatepetl mägi, tahoma mägi, mauna loa,
+wollumbin mägi, ruapehu mägi, doi inthanon mägi,
+ölandi saar, delose saar, chiose saar, lanzarote
+saar ja jersey saar; igapäevahetked — mäetipule
+jõudmine, mäkke ronimine aeglaselt, mäelt alla
+tulemine, vaateplatvormil seismine, kivihunniku
+juures peatus, seljakoti mahapanemine puhkuseks,
+tuule kuulamine mäeharjal, praamiga saarele
+sõitmine, paadisillal istumine, majaka vaatamine
+õhtul, merikarbi kõrva juurde panemine ja kanjoni
+serval seismine. 20 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna. Shevaroy,
+javadi ja melagiri mäed, parvati org, tahoma,
+wollumbin, ruapehu ja doi inthanon mägi, ölandi,
+delose, chiose, lanzarote ja jersey saar, mäelt
+alla tulemine, vaateplatvormil seismine ja
+kivihunniku juures peatus jäid kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud — ID-sid
+ei mõeldud välja, AI-häälega variandid jäeti
+kõrvale. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, salajasi tseremooniadetaile
+ei õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne seitsmes laine lisas jõed,
+järved, mered ja allikad sügavamalt igaüks oma
+kaardina (uues failis `data-233.js`): India —
+srota vool, taranga laine, bindu piisk, apah veed
+(Rigveda 10.9.1 salm), sagara meri, vapi tiik,
+kupa kaev, nirjhara kosk, sangama ühinemine,
+gomukha Ganga allikas, manasarovar järv ja
+gangasagara; maailm — baikal järv, titicaca järv,
+victoria järv, superior järv, tsaadi järv, eyre
+järv, kariibi meri, araabia meri, bengali laht,
+hudsoni laht, beringi meri ja korallimeri;
+igapäevahetked — allikavee ammutamine, jõe voolu
+jälgimine, järve ääres vaikimine, mere ääres
+jalutamine, lainete kuulamine, kivi vette
+viskamine, paadiga sõitmine, silla ületamine
+jalgsi, kaevust vee võtmine, vihmavee kogumine,
+tiigi ääres istumine ja oja vulina kuulamine.
+29 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. Srota, bindu, apah,
+sangama, gangasagara, eyre ja beringi meri jäid
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja, AI-häälega
+variandid jäeti kõrvale. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne kuues laine lisas puud,
+lilled ja taimed sügavamalt igaüks oma kaardina
+(uues failis `data-232.js`): India — punnaga puu,
+nagakesara lill, priyangu lill, lodhra puu, karpura
+kamperpuu, agaru agarpuu, devadaru seeder, khadira
+akaatsia, aparajita lill, tagara lill, karnikara
+lill ja plaksha puu; Põhjamaa — toomingas, haab,
+lepp, sarapuu, jugapuu, kibuvits, lavendel, sinilill,
+ülane, kannike, karikakar ja võilill; igapäevahetked
+— lille vaasi panemine, kimbu sidumine, lehtede
+riisumine, puu kallistamine, käbi korjamine,
+tammetõru korjamine, õuna korjamine, marjade
+korjamine, lille lõhnamine, lehe raamatu vahele
+panemine, seemnete hoidmine ümbrikus ja oksa vees
+juurutamine. 20 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna (sh punnaga puu nimi
+raga Punnagavarali nimes, kibuvitsa tume ballaad
+ausalt hoiatatuna ja karikakra AI-cover kõrvale
+jäetuna). Priyangu, lodhra, devadaru, khadira,
+aparajita, tagara, plaksha, haab, lepp, sarapuu,
+sinilill, ülane, kannike, käbi korjamine, lehe
+raamatu vahele panemine ja seemnete hoidmine
+jäid kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja. Ajalugu
+ja legend on ausalt eristatud, rahvad oma nimedega,
+salajasi tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne viies laine lisas loomad,
+linnud ja väikesed olendid sügavamalt igaüks oma
+kaardina (uues failis `data-231.js`): India —
+Uchchaihshravas taevahobune, Gandabherunda
+kahepealine lind, kinnara taevalik laulik,
+krishnamriga must antiloop, nilgai sinine antiloop,
+gavaya gaur, shalya okassiga, nakula mangusta,
+bhramara mesilane, kukkuta kukk, shvana koer ja
+ushtra kaamel; maailma rahvad — sámi goaskin
+kotkas, ainu kotan-kor-kamuy öökull, ketšua
+kuntur kondor, maasai enkishu kari, Kānaka Maoli
+honu merikilpkonn, mongoli takhi hobune,
+euskaldunak txori lind, na Gaeil dreoilin
+pöialpoiss, korea kkachi harakas, inuitide nanuq
+jääkaru, māori huia lind ja tyvalar at hobune;
+igapäevahetked — kassi aknal istumine, koera
+uksel tervitamine, tihase talvine aknakülastus,
+liblika ootamine õiel, mesilase joomine
+veekaussist, sipelgate raja jälgimine, ämbliku
+võrgu kastehommik, konna krooksumine tiigi ääres,
+orava pähkle peitmine, siili õhtune ringkäik,
+kuldnoka laul katusel ja mustrasta õhtulaul.
+21 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. Gandabherunda,
+kinnara, krishnamriga, nilgai, gavaya, shalya,
+nakula, sámi goaskin, ainu öökull, mongoli takhi,
+māori huia, tihase aknakülastus, ämbliku võrk,
+siili ringkäik ja kuldnoka laul jäid
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne neljas laine lisas kaitse ja
+ebaõigluse kaitse sügavamalt igaüks oma kaardina
+(uues failis `data-230.js`): India — rakshana
+kaitsmise tegu, rakshaka kaitsja, rakshita kaitstu,
+raksha-sutra kaitse lõng, kavaca kaitserüü,
+dharma-raksha, satya-raksha, dharma-sabha,
+sharana varjupaik, ashraya tugi, trana päästmine ja
+palana hoidmine; maailma kaitse ja õigluse sõnad —
+kreeka eunomia heakord, rooma justitia õiglus,
+sumeri amagi vabastus, mesopotaamia kittum ja
+misharum, heebrea tzedek ja mishpat, araabia adl ja
+mizan, pärsia dad ja asha, hiina zhengyi ja yi,
+jaapani seigi ja mamori, korea jeongui õiglus,
+suahiili haki ja ulinzi ning maoori tika ja pono;
+igapäevahetked — lapse kuulamine rahulikult,
+vaikuse murdmine lähedase juures, turvaline tee koju
+õhtul, kodu õhtune ringkäik, sündmuse
+üleskirjutamine samal õhtul, palve „kirjuta see
+üles“, oluliste numbrite nimekiri paberil, varuvõti
+usaldusväärse inimese juures, koju jõudmise sõnum
+sõbrale, taskulamp käepärast, lapse turvaline
+täiskasvanu ja oma aja kaitsmine kalendris. 27 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna. Rakshaka, dharma-raksha,
+dharma-sabha, trana, kreeka eunomia, sumeri amagi,
+mesopotaamia kittum-misharum, pärsia dad-asha ja
+korea jeongui jäid kuulamislingiga, sest kindlat
+inimhäälega laulu ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud, rahvad
+oma nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne kolmas laine lisas rahu ja
+sisemise vaikuse sügavamalt igaüks oma kaardina
+(uues failis `data-229.js`): India — sama
+meelerahu, sukha kergus, prasannata heledus,
+mukti vabanemine, nirodha rahunemine,
+chitta-prasadana meele selginemine, klesha
+sisemine pinge, asmita mina-tunne, abhinivesha
+kinnihoidmine, raga kiindumus, dvesha
+tõrjumine ja chitta-vritti meelelainetused;
+maailma rahu- ja vaikusõnad — jaapani heiwa,
+korea pyeonghwa, hiina heping, tai santiphap,
+indoneesia damai, tagalogi kapayapaan,
+vietnami binh an, urdu sukoon, jaapani seijaku
+vaikus, jaapani ma paus ja tühjus, walesi
+heddwch ja iiri siochain; igapäevahetked —
+akna all istumine, tee jahtumise ootamine,
+kella tiksumise kuulamine, raamatu sulgemine
+pärast lugemist, käte puhkamine süles,
+silmade puhkamine kaugusse vaadates,
+jalutuskäik ilma telefonita, pingil istumine
+pargis, vee joomine aeglaselt, vihma
+kuulamine katusel, kodu vaikus pärast külalisi
+ja rongis vaikne sõit. 24 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+Sama meelerahu, prasannata heledus, nirodha
+rahunemine, chitta-prasadana, klesha sisemine
+pinge, asmita mina-tunne, raga kiindumus,
+dvesha tõrjumine, chitta-vritti
+meelelainetused, hiina heping, jaapani ma ja
+iiri siochain jäid kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne teine laine lisas looduse,
+aastaajad ja ilma sügavamalt igaüks oma kaardina
+(uues failis `data-228.js`): India — pavana tuul,
+anila tuul, samira tuuleke, vidyut välk, abhra
+pilv, jalada vihmapilv, vrishti vihm, hima lumi,
+shita külm, nabha taevas, vasundhara maa ja
+aranya mets; maailma aastaajad ja ilm — jaapani
+tsuyu vihmaaeg, soome kaamos pime aeg, kreeka
+meltemi tuul, itaalia tramontana tuul, aafrika
+harmattan tuul, kanada chinook tuul, argentiina
+pampero tuul, peruu garua udu, korea jangma
+vihmaaeg, hiina meiyu vihmaaeg, jaapani haru
+ichiban kevadtuul ja norra midnattsol
+keskööpaike; igapäevahetked — vihmavarju
+avamine, kummikute jalga panemine, lume
+lükkamine, akna udu pühkimine, lehtede sahina
+kuulamine, lume krudina kuulamine, porilombi
+peegeldus, lumehelbe püüdmine, sooja kampsuni
+selga panemine, varju pikkuse vaatamine, riiete
+kuivatamine tuules ja aia kastmine kuival
+õhtul. 28 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. Vrishti vihm, shita
+külm, aranya mets, kreeka meltemi, argentiina
+pampero, hiina meiyu, jaapani haru ichiban ja
+akna udu pühkimine jäid kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümne esimene laine lisas kodu
+ja igapäevaelu sügavamalt igaüks oma kaardina
+(uues failis `data-227.js`): India — nilaya
+elupaik, avasa eluase, sadanam maja, kutira onn,
+agara kodu, vasati elupaik, sthana koht, dhama
+asukoht, bhavana hoone, nivesha elupaik,
+grihastha majaperemees ja alaya asukoht;
+maailma kodusõnad — jaapani ie, korea jip, hiina
+jia, soome koti, leedu namai, poola dom, itaalia
+casa, hispaania hogar, saksa Zuhause, türgi ev,
+suahiili nyumba ja mongoolia ger jurt;
+igapäevahetked — akna pesemine, leiva
+küpsetamine, supi keetmine, küünla süütamine
+kodus, ahju kütmine, puude toomine tuppa,
+lillede kastmine aknalaual, kassi toitmine,
+koera jalutamine, pesu kuivatamine, särgi
+triikimine ja vaiba kloppimine. 32 uuel kaardil
+on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid pealkirjas ausalt
+märgituna. Sadanam, leedu namai, hispaania hogar
+ja saksa Zuhause jäid kuulamislingiga, sest
+kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kaheksakümnes laine lisas armastuse,
+pere ja sõpruse sügavamalt igaüks oma kaardina
+(uues failis `data-226.js`): India — mamata
+emalik hellus, pranaya lähedus, vallabha armas
+kaaslane, sahachari kaaslane, sahadharmini
+kaaslane, janani ema, duhita tütar, patni
+abikaasa, suhrit hea sõber, priyatama kõige
+kallim, ardhangini poolkeha ja sahodari õde;
+maailma pere- ja armastussõnad — maoori whānau,
+jaapani kazoku, korea gajok, hiina jiating,
+soome perhe, läti ģimene, leedu šeima, poola
+rodzina, itaalia famiglia, hispaania familia,
+samoa ʻāiga ja soome rakkaus; igapäevahetked —
+kallistamine hommikul, sõbrale helistamine,
+kirja kirjutamine sõbrale, koos laulmine köögis,
+naabrile supi viimine, sõbra sünnipäeva
+meelespidamine, vabandamine sõbra ees, tänamine
+kaaslase ees, üksteise kuulamine, käe õlale
+panemine, kingituse pakkimine lähedasele ja ukse
+lahti hoidmine teisele. 33 uuel kaardil on
+mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna.
+Sahadharmini, leedu šeima ja hispaania familia
+jäid kuulamislingiga, sest kindlat inimhäälega
+laulu ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad
+oma nimedega, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja seitsmekümne üheksas laine lisas hommiku,
+tänulikkuse ja valguse sügavamalt igaüks oma
+kaardina (uues failis `data-225.js`): India —
+prabhata hommikuvalgus, pratyusha koit, jyoti
+valgusekiir, prakasha selge valgus, kirana
+päikesekiir, dipika väike lamp, archi leek,
+prabha sära, bhaskara päike, divakara
+päevategija, ravi päike ja bhanu päike; maailma
+hommikutervitused — walesi bore da, iiri maidin
+mhaith, šoti madainn mhath, baski egun on,
+katalaani bon dia, portugali bom dia, itaalia
+buongiorno, kreeka kalimera, türgi günaydın,
+heebrea boker tov, suahiili habari za asubuhi ja
+maoori ata mārie; igapäevahetked — esimese
+linnulaulu kuulamine, kaste vaatamine hommikul,
+tee tassi soojus peopesas, päikesekiir põrandal,
+juuste kammimine hommikul, kingapaelte sidumine,
+tänu hingamise, käte, silmade, jalgade ja naabri
+eest ning kolme asja üleskirjutamine. 35 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna. Prabha sära jäi
+kuulamislingiga, sest kindlat nimetatud
+inimhäälega laulu ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja seitsmekümne kaheksas laine lisas leina,
+mälu ja hüvastijätu sügavamalt igaüks oma kaardina
+(uues failis `data-224.js`), õrnalt: India —
+shoka lein, vilapa itk, ashru pisar, smarana
+mälestamine, Vaitarani jõgi, udaka shanti,
+dashagatra, Narayana bali, ekadashaha, tila
+udaka, kusha rohi mälestuses ja Ganga mälestus;
+maailm — juudi shiva istumine leinas, sheloshim,
+korea charye, jaapani hatsubon, iiri keening itk,
+kreeka miroloi, walesi hiraeth igatsus, akani
+libatsioon, toraja ma'nene, bali ngaben,
+radunitsa ja läti veļu laiks; igapäevahetked —
+viimase kõnesõnumi hoidmine, foto raamis,
+saatmata kiri lahkunuile, sünnipäev ilma temata,
+mälestuspuu istutamine, salli hoidmine, tema laulu
+kuulamine, tema retsepti tegemine, loo jutustamine
+lapsele lahkunuist, koju naasmine matustelt,
+asjade sorteerimine armastusega ja riiete edasi
+andmine. 32 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna. Akani libatsioon,
+ma'nene, ngaben ja veļu laiks jäid kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne seitsmes laine lisas julguse
+ja uue alguse sügavamalt igaüks oma kaardina
+(uues failis `data-223.js`): India mõisted ja
+naiste hääled — dhriti kindlus, sthairya püsivus,
+arambha algus, pratijna tõotus, prayatna pingutus,
+ojas elujõud, Raziya Sultan, Sarojini Naidu, Aruna
+Asaf Ali, gambhirya sügav rahulikkus, achala
+liikumatu ja vikrama samm ette; maailma rahvaste
+julguse sõnad — kreeka andreia, rooma fortitudo,
+jaapani ganbaru, hiina yongqi, araabia shaja'a,
+heebrea ometz, suahiili ujasiri, maoori maia, havai
+koa, mongoolia zorig, türgi cesaret ja kreeka
+foiniks tuhast tõusmine; igapäevahetked — raske
+kõne tegemine, uue keele esimene sõna, uue töö
+esimene päev, kolimine uude koju, esimene
+esinemine, ujuma õppimine, jalgrattaga sõitma
+õppimine, üksi reisimine, juuste lõikamine uue
+alguse märgina, vana harjumuse lõpetamine, ukse
+avamine hommikul ja trepist üles astumine. 30 uuel
+kaardil on mängija kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; juba kogumikus olnud
+salvestused asendati teiste esitustega. Prayatna,
+ojas, gambhirya, achala, vikrama ja ganbaru jäid
+kuulamislingiga, sest kindlat inimhäälega laulu ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja legend
+on ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne kuues laine lisas une,
+puhkuse ja õhtu sügavamalt igaüks oma kaardina
+(uues failis `data-222.js`), traditsiooni keeles:
+India — shayana lamamine, shayya voodi, talpa ase,
+hindola kiik, charpai nöörvoodi, supti uni, nisha
+öö, prahara öövaht, chandrika kuuvalgus, sandhya
+deepam õhtulamp, dolotsava kiigepidu ja palna
+häll; maailma head-ööd ja hällilaulud — saksa
+Schlaf, Kindlein, schlaf, prantsuse Fais dodo,
+jaapani oyasumi, korea jal ja-yo, hiina wan an,
+kreeka kalinihta, portugali boa noite, soome hyvää
+yötä, läti labanakt, poola dobranoc, türgi iyi
+geceler ja pärsia shab bekheir; igapäevahetked —
+voodi tegemine õhtul, padja kloppimine, pidžaama
+selgapanemine, äratuskella seadmine, homse riiete
+valmispanek, öölambi süütamine, vaikuse kuulamine
+enne und, päeva lahtilaskmine, hingamine voodis,
+kesköine ärkamine rahuga, varajane magamaminek ja
+kassi nurrumine õhtul. 33 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; juba kogumikus
+olnud salvestused asendati teiste esitustega.
+Shayya, talpa ja dolotsava jäid kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne viies laine lisas tarkuse,
+raamatud ja õppimise sügavamalt igaüks oma kaardina
+(uues failis `data-221.js`): India — grantha raamat,
+lipi kiri, akshara silp, shabda heli, vak kõne,
+jnana teadmine, prajna tarkus, chitta meel,
+shastra õpetus, sutra niit, bhashya seletus ja
+tika kommentaar; maailma kirjad — brahmi,
+kharoshthi, devanagari, tamili, tiibeti ja mongoli
+kiri, hangul, kana, kiilkiri, hieroglüüfid,
+foiniikia tähestik ja cherokee kiri; raamatu
+materjal ja igapäevane lugemine — paber ja Cai Lun,
+papüürus, pärgament, savitahvel, trükikunst,
+raamatu laenamine, leheküljemärk, raamatupood,
+lugemisnurk, vaikne lugemine, jutuvestmine ja
+kirja harjutamine. 31 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; juba kogumikus
+olnud salvestused asendati teiste esitustega.
+Bhashya, tika, papüürus, pärgament ja kana jäid
+kuulamislingiga, sest kindlat uut inimhäälega laulu
+ei leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma nimedega,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne neljas laine lisas raha,
+külluse ja ausa tasu sügavamalt igaüks oma kaardina
+(uues failis `data-220.js`), ilma raha lubadusteta:
+India — bhandara ait, nishka kuldmunt, karshapana
+munt, shreni ühing, sartha karavan, panya kaup,
+labha aus kasu, vyaya kulu ja tasakaal, sanchaya
+varu, nidhi aare, annadana toidu andmine ja
+jaladana vee andmine; maailm — Midase
+kuldpuudutus legendina, kauri teokarbid rahamaailmas,
+sool kui palk, kakaooad rahamaailmas, arvepulk,
+shemita puhkeaasta, juubeliaasta võlgade
+vabastamine, kümnis, Rochdale'i ühistu, õiglane
+kaubandus, harambee ühisabi ja bayanihan ühine
+töö; igapäevahetked — rahakoti korrastamine,
+müntide loendamine, ootamine enne ostu, asja
+parandamine ostu asemel, jagamiskapp, tasu
+vastuvõtmine tänuga, hinna küsimine rahulikult,
+kuivainete varu, kingitus oma kätega, vahetuskaup
+sõbraga, müüja tänamine ja eelarve paberil.
+33 uuel kaardil on mängija kontrollitud
+inimhäälega salvestusena, lähedased vormid
+pealkirjas ausalt märgituna; vyaya, arvepulk ja
+nidhi jäid kuulamislingiga, sest kindlat uut
+inimhäälega laulu ei leitud (nidhi kandidaadi
+salvestus oli kogumikus juba kasutusel) — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne kolmas laine lisas kodu, töö
+ja igapäevaelu sügavamalt igaüks oma kaardina
+(uues failis `data-219.js`): India — grihini
+majaperenaine, pancha-mahayajna viis igapäevast
+ohvrit, tantuvaya kangur, kumbhakara pottsepp,
+lohakara sepp, taksha puusepp, rajaka pesupesija,
+malakara lillepärjategija, krishivala talunik,
+pachaka kokk, vanij kaupmees ja deepa-lakshmi
+kodulamp; maailm — jaapani engawa veranda, korea
+ondol põrandaküte, hiina siheyuan sisehooviga maja,
+mongolite ger, türgi kilim vaip, maroko riad
+sisehoov, kreeka agora turuplats, soome mökki
+suvemaja, eesti rehetuba, pueblo adobe savimaja,
+inuittide iglu ning tsunft ja õpipoiss;
+igapäevahetked — nõude pesemine rahulikult,
+põranda pühkimine, riiete kokku voltimine, nööbi
+õmblemine, ostunimekirja tegemine, turul käimine,
+leiva lõikamine, supi segamine, laua katmine,
+töölauda korrastamine, võtmete oma kohale
+panemine ja kingade puhastamine. 33 uuel kaardil
+on mängija kontrollitud inimhäälega salvestusena,
+lähedased vormid pealkirjas ausalt märgituna;
+pancha-mahayajna, pachaka ja vanij jäid
+kuulamislingiga, sest kindlat inimhäälega laulu
+ei leitud (pancha-mahayajnal ainult loengud,
+pachakal kindlad laulud juba kogumikus, vanijil
+AI-kahtlusega või ebaselge esitajaga variandid) —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, rahvad oma nimedega, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“
+ja „mantrad“.
+
+Kahesaja seitsmekümne teine laine lisas armastuse,
+pere ja sõpruse sügavamalt igaüks oma kaardina
+(uues failis `data-218.js`): India — vatsalya
+vanema armastus lapse vastu, sakha sõber, bandhu
+sugulane, kutumba pere, priya armas, hridaya süda,
+karuna kaastunne, maitri sõbralikkus, seva
+teenimine lähedaste heaks, kshama andestus peres,
+samatva võrdne kohtlemine ja sambandha side;
+maailm — jaapanlaste kizuna side, korealaste jeong
+kiindumus, hiinlaste ren inimlikkus ja xiao
+vanemate austus, araablaste hubb, pärslaste eshgh,
+maooride aroha, keltide anam cara hingesõber,
+põhjalaste frændi sugulane, juutide ahavah ja
+hesed, valentinipäev ehk sõbrapäev ja jaaniöö
+armastus; igapäevahetked — kallistus uksel, käest
+kinni hoidmine jalutuskäigul, sõbra kiri
+ootamatult, isa tööriistade laenamine, õe ja venna
+ühine nali, lapse käe hoidmine ülekäigurajal,
+pildi vaatamine albumist, koos naermine,
+vabandamine pärast tüli, koos söögi tegemine
+lähedasega, hea öö soovimine lähedasele ja lillede
+toomine ilma põhjuseta. 32 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; sakha,
+kutumba, kshama ja samatva jäid kuulamislingiga,
+sest kindlat inimhäälega laulu ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja seitsmekümne esimene laine lisas looduse,
+aastaajad ja ilma sügavamalt igaüks oma kaardina
+(uues failis `data-217.js`): India — Meghaduta
+pilve-kuller, Indradhanush Indra vibu, vidyut
+välgusähvatus, stanayitnu äikesemürin, himapata
+lumesadu, tushara harmatis, uttarayana ja
+dakshinayana päikese teed, ulka langev täht,
+Kalidasa Ritusamhara, kumuda öölootos ja ankura
+idu; maailma aastaajad — jaapanlaste 72
+mikroaastaaega, momijigari, yukimi ja tsukimi,
+hiinlaste 24 päikeseterminit, kreeklaste Horaid,
+vanaegiptlaste akhet, havailaste makahiki,
+ketšuate Inti Raymi, iirlaste Beltane, saamide
+kaamos ja kunwinjku kuus aastaaega;
+igapäevahetked — esimene lumi, jääkristallid
+aknal, harmatis rohul, vihmapiisad aknal, mulla
+lõhn pärast vihma, heinamaa lõhn, ritsikate laul
+õhtul, pääsukeste saabumine, sookurgede lend,
+mesilaste sumin õitel, rahe krabin katusel ja
+oja vulin. Kõigil 36 uuel kaardil on mängija
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna — ID-sid ei
+mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja seitsmekümnes laine lisas rahu ja
+sisemise vaikuse sügavamalt igaüks oma kaardina
+(uues failis `data-216.js`): India rahumõisted —
+shama meele rahu, dama meelte rahu, titiksha
+kannatlikkuse jõud, uparati tagasi tõmbumine,
+samadhana meele kogumine, mumukshutva südame
+igatsus, kaivalya vabanemine, nirvana rahu,
+brahmavihara neli mõõtmatut, mudita rõõm teise
+üle, upeksha tasakaal ja aparigraha
+haaramatus; maailma rahutraditsioonid —
+hesychia püha vaikus, Eirene, ataraxia,
+tranquillitas, salaam, shalom, lagom, wabi-sabi,
+kintsugi, shinrin-yoku, zazen ja hooponopono;
+igapäevased vaikusehetked — küünlaleegi
+vaatamine, lume langemise vaatamine, akna ääres
+istumine, telefoni kõrvale panemine, vaikne
+jalutuskäik, päikeseloojangu vaatamine, öise
+taeva vaatamine, sooja joogi aeglaselt joomine,
+kätte aeglaselt pesemine, hingamine enne
+vastust, toa tuulutamine hommikul ja puu all
+istumine. Mängija on 27 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt
+märgituna; ülejäänud 9 (shama, dama, titiksha,
+uparati, samadhana, mumukshutva, brahmavihara,
+Eirene ja kätte aeglaselt pesemine) jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne üheksas laine lisas kaitse ja
+ebaõigluse kaitse sügavamalt igaüks oma kaardina
+(uues failis `data-215.js`): India kaitse mõisted
+ja sümbolid — abhaya-dana, prapatti, torana,
+purna-kalasha, khetaka kilp, trishula, gopuram,
+pinaka, Uda Devi, Avantibai Lodhi, Chand Bibi ja
+Bhuvaneshvari; maailma õiglus ja ühine kaitse —
+Ma'at, Themis, Dike, Forseti, Shamash, Mithra
+leping, Fides, Althing, naiste hääleõigus, Balti
+kett, Soolamarss ning valge lipp ja rahulepe;
+igapäevased piirid, paberiselgus ja ühine hoidmine
+— tähitud kiri, kättesaamise kinnitus, surve all
+allkirjast keeldumine, koopia endale, tähtaja
+kalendrisse märkimine, rahulik küsimus „kus on
+leping“, suulise lubaduse paberile panemine,
+tunnistaja nime üleskirjutamine, samm tagasi ja
+ruumist lahkumine, sõna „stop“, ühine kiri ning
+rahumeelne koos laulmine. Mängija on 26 uuel
+kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid ja kogumikud pealkirjas ausalt
+märgituna; ülejäänud 10 (torana, trishula, Uda
+Devi, Chand Bibi, Dike, Shamash, Mithra leping,
+Fides, Althing ja ühine kiri) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne kaheksas laine lisas jumalannad
+ja naiste hääled sügavamalt igaüks oma kaardina
+(uues failis `data-214.js`): India naiste hääled —
+Lalleshwari, Arnimal, Rupan Bai, Dayabai,
+Mahapajapati Gotami, Isidasi ja Sumedha; maailma
+jumalannad — Inanna, Asherah, Cybele, Artemis,
+Demeter, Persephone, Aphrodite, Hestia, Hecate,
+Selene, Freyja, Frigg, Mokosh, Morana, Baba Yaga,
+Morrigan, Brigid, Epona, Pachamama, Oshun, Yemaya,
+Mami Wata, Amaterasu, Nuwa, Pele, Papatuanuku,
+Guadalupe ja Ixchel; naiste hääled igapäevaelus —
+ema hällilaul. Mängija on 29 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt märgituna;
+ülejäänud 7 (Mahapajapati Gotami, Isidasi, Sumedha,
+Asherah, Cybele, Nuwa ja Ixchel) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kuuekümne seitsmes laine lisas Okeaania
+rahvad ja paigad sügavamalt igaüks oma kaardina
+(uues failis `data-213.js`): Austraalia
+põlisrahvad — yolngu, pitjantjatjara, noongar,
+wiradjuri, gamilaraay, bundjalung, darug,
+yorta yorta, gunditjmara, adnyamathanha,
+barkandji ja meriam rahvas Torrese väina
+idasaartel; Melaneesia ja Mikroneesia — asmat,
+korowai, enga, iatmul, kaluli, Beqa saar ja
+tulekondijad, Yasawa saared, Maré saar, Kosrae,
+Satawal, Banaba ja Nanumea; Polüneesia,
+Aotearoa ja Havai — Ngāpuhi, Ngāti Porou,
+Ngāti Kahungunu, Taranaki Maunga,
+Te Rerenga Wairua, Rakiura, Kīlauea, Mauna Kea,
+Molokaʻi, Upolu, Tongatapu ja Atiu. Mängija on
+24 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 12
+(gunditjmara, adnyamathanha, meriam, asmat,
+korowai, iatmul, kaluli, Beqa, Satawal,
+Taranaki, Rakiura ja Atiu) jäid kuulamislingiga,
+sest kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“ ja
+„mantrad“.
+
+Kahesaja viiekümne kolmas laine lisas armastuse,
+pere ja sõpruse sügavamalt igaüks oma kaardina
+(uues failis `data-199.js`): India — sneha õrn
+kiindumus, anuraga sügav kiindumus, prema
+armastus, dampati abielupaar, yugala paar,
+bhrata-bhagini vend ja õde, pitamaha isapoolne
+vanaisa, matamaha emapoolne vanaisa, svajana omad
+inimesed, satsanga heade seltskond, kalyana-mitra
+hea sõber ja rati armastuse rõõm; maailm — agape,
+philia, storge, eros, ubuntu, aloha, ohana,
+saudade, hygge, sobremesa, fika ja meraki;
+igapäevahetked — sõbra külastus, kirja saatmine
+lähedasele, kõne emale, koos tee joomine, käe
+hoidmine, kallistus, leppimine pärast tüli, tänu
+sõbrale, abi palumine, kuulamine ilma
+katkestamata, koos vaikimine ja ühine
+jalutuskäik. Mängija on 31 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid pealkirjas ausalt märgituna; ülejäänud 5
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja viiekümne teine laine lisas värvid,
+kivid, metallid ja valguse sügavamalt igaüks oma
+kaardina (uues failis `data-198.js`): värvid —
+kesari oranž, gulabi roosa, jamuni lilla, bhura
+pruun, dhusara hall, indigo, fuksia, oliivroheline,
+taevasinine, sirelililla, piparmündiroheline ja
+sidrunikollane; kivid — ametüst, turkiis, lapis
+lazuli, malakiit, ahhaat, karneool, kuukivi,
+päikesekivi, obsidiaan, merevaik, mäekristall ja
+granaatkivi; metallid ja valgus — suvarna kuld,
+rajata hõbe, tamra vask, loha raud, kamsya pronks,
+pitala messing, vanga tina, plaatina, laternavalgus,
+majakavalgus, tähevalgus ja lõkketuli. Mängija on
+30 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 6 jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile
+ei õpetata, olemasolevate kaartidega duplikaate
+ei tehtud. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“ ja „mantrad“.
+
+Kahesaja kolmekümne viies laine lisas Gita ja
+eepilised lood sügavamalt igaüks oma kaardina
+(uues failis `data-181.js`): Gita salmid 2.56,
+2.63, 2.71, 3.8, 4.36, 5.29, 6.32, 6.47, 7.16,
+9.14, 12.20 ja 18.46; Mahabharata lood —
+Dharmavyadha ja Kaushika, Ilvala ja Vatapi,
+Ashtavakra ja Janaka vestlus, Garuda amrita ja
+ema vabastamine, Bhagadatta ja Arjuna,
+Duhshasana ausalt, Takshaka ja Parikshit, Puru
+ja Yayati, Yadu keeldumine, Shabala lehm,
+Matanga erakla ja Shabari ning Draupadi
+Sairandhrina; Ramayana ja Rama suguvõsa lood —
+Trishanku ja Vishvamitra, Aja ja Indumati,
+Sunayana, Kushadhvaja, Shambuka ausalt,
+Ahiravana/Mahiravana legend, Durvasa ja
+Lakshmana lahkumine, Rama Sarayu teekond,
+Agastya vibu andmine, Gautama, Ahalya ja Indra
+ausalt, Keshini ja Sumati ning Anshuman otsing.
+Mängija on 27 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna;
+ülejäänud 9 jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud —
+ID-sid ei mõeldud välja. Ajalugu ja legend on
+ausalt eristatud, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmekümne neljas laine lisas Veda,
+upanishadid ja varased tekstid sügavamalt igaüks
+oma kaardina (uues failis `data-180.js`):
+Rigveda hümnid — Varuna 7.86, Ushas 6.64,
+Soma 8.48, Jnana Sukta 10.71, Purusha Sukta
+10.90, Svasti na Indro 1.89, Aditi ja Daksha
+10.72, Dakshina 10.107, Prithvi 5.84, Surya
+1.50, Indra ja Marutide vestlus 1.165 ning
+Ashvinide päästehümn 1.117; Sama-, Yajur- ja
+Atharvaveda, brahmanad ja aranyakad —
+Mahanamni laulud, Raivata saman, küla ja metsa
+laulud, Jaiminiya Upanishad Brahmana, Pravargya,
+tulealtari ladumine, Vajapeya, Chaturmasya,
+Kuntapa suktad, Sammanasya üksmeele laul,
+Taittiriya Aranyaka päikesetellised ja
+Kaushitaki Brahmana; upanishadid — Maitreyi ja
+Yajnavalkya, Janaka valguse küsimus, Upakosala
+tuled, Pratardana ja Indra, Uma Haimavati,
+Isha kuldne kaas ja sada aastat tegusid,
+Shvetaketu banyani seeme, Katha pöidlasuurune
+purusha, Shaunaka küsimus, Prashna rayi ja
+prana ning Taittiriya raso vai sah. Mängija on
+15 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 21 jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmekümne kolmas laine lisas
+hingamise, hommiku, õhtu ja sisemise rahu
+sügavamalt igaüks oma kaardina
+(uues failis `data-179.js`): hingamine —
+murcha, plavini ja viloma pranayama, agnisara,
+nauli kriya, nasagra drishti, hingamine tänuga,
+andestusega, raskel hetkel, pärast tööd,
+vaikuses koos ja südame rütmi kuulates;
+hommik — brahma muhurta, arunodaya koidukuma,
+usha kala, bhumi vandana maaema tervitus,
+surya arghya veeohver, tulsi jal, karadarshana
+pilk peopesadele, voodi korrastamine,
+päikeselaik põrandal, udu aasal, hommikused
+kellad ja lindude hommikulaul; õhtu ja
+sisemine rahu — godhuli vela ehahetk, pradosha
+kala, nishita kala südaöö, Ratri Devi öö
+jumalanna, chandra namaskar kuu tervitus, ukse
+ja akna sulgemine õhtul, tule kustutamine
+tänuga, õhtune tänu toidu eest, pere koos
+istumine, jalutuskäik kuuvalgel ja sisemine
+rahu ootamisel. Mängija on 31 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt
+märgituna; ülejäänud 5 (arunodaya koidukuma,
+usha kala, bhumi vandana, udu aasal ja
+hommikused kellad) jäid kuulamislingiga, sest
+kindlat inimhäälega lauldud salvestust ei
+leitud — ID-sid ei mõeldud välja. Ajalugu ja
+legend on ausalt eristatud, raskem ajalugu ja
+ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmekümne teine laine lisas
+elusituatsioonid sügavamalt igaüks oma kaardina
+(uues failis `data-178.js`): kodu ja pere
+argihetked — lapse esimene sõna ja esimene samm,
+õe-venna sünd vanema lapse silmis, vanavanema
+üheksakümnes sünnipäev, pulma-aastapäev,
+kihluse õhtu, paari esimene ühine hommik, kodu
+ukse lukustamine puhkusele minnes, remondi algus
+kodus, vana maja katuse parandamine, puu
+istutamine lapse sünni puhul ja pere pildi
+tegemine üheskoos; töö, õppimine, raha ja
+õiglus — töövestluse hommik, palgatõusu
+küsimine väärikalt, ebaõiglase süüdistuse all
+rahulikuks jäämine, tunnistajana tõe rääkimine,
+lepingu allkirjastamine lugedes, käsitöö esimene
+müük, eksami tulemuse ootamine, kooli lõpetamise
+päev, uue ameti esimene klient, võla viimane
+makse, päranduse jagamine rahumeelselt ja oma
+töö esitlemine rahva ees; raskused, loodus ja
+sisemine rahu — tormiöö kodus, põua ajal vee
+säästmine, haige lähedase kõrval istumine,
+väsimuse tunnistamine ja puhkamine, solvava sõna
+tagasi võtmine, üksildus rahva seas, koduigatsus
+võõral maal, pagulase esimene öö uues paigas,
+vabaduse esimene hommik, rahu saabumine külla,
+kadunud lähedase ootamine ja raske unenäo järel
+ärkamine. Mängija on 31 uuel kaardil
+kontrollitud inimhäälega salvestusena, lähedased
+vormid ja kogumikud pealkirjas ausalt
+märgituna; ülejäänud 5 (kihluse õhtu, puu
+istutamine lapse sünni puhul, eksami tulemuse
+ootamine, tormiöö kodus ja põua ajal vee
+säästmine) jäid kuulamislingiga, sest kindlat
+inimhäälega lauldud salvestust ei leitud — ID-sid
+ei mõeldud välja. Ajalugu ja legend on ausalt
+eristatud, rahvad oma nimedega, raskem ajalugu
+ja ebaõiglus rahulikult, vägivalda ei ülistata,
+salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmekümne esimene laine lisas naised,
+emad, tüdrukud ja naiste hääled sügavamalt igaüks
+oma kaardina (uues failis `data-177.js`): India
+naiste lauluvormid — sohar sünnilaul, suhag ja
+ghodi pulmalaulud, kanyadaan, vidaai hüvastilaul,
+chaiti, barahmasa, thumri, dadra ja hori vormid,
+nautanki naisartistid ja kalbelia tantsulaul;
+India naispühakud, luuletajad ja emad — Ghosa,
+Vagambhrini Vak, Surabhi ema, Venabai, Godavari
+Mata, Atukuri Molla, Tallapaka Timmakka, Sanchi
+Honnamma, Gangadevi, Tirumalamba, Mohanangi ja
+Gonai; maailma hälli- ja emalaulud — saksa
+Wiegenlied, prantsuse berceuse, serbia uspavanka,
+poola kołysanka, ungari altatódal, rootsi
+vaggvisa, afrikaansi slaapliedjie, katalaani
+cançó de bressol, sardiinia ninnarella, hispaania
+arrullo, itaalia ninna nanna ja Mehhiko a la ru.
+Mängija on 25 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+11 (Ghosa, Venabai, Godavari Mata, Atukuri Molla,
+Tallapaka Timmakka, Sanchi Honnamma, Gangadevi,
+Tirumalamba, Mohanangi, Gonai ja slaapliedjie)
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kolmekümnes laine lisas looduse, jõed,
+puud ja aastaajad sügavamalt igaüks oma kaardina
+(uues failis `data-176.js`): jõed — Satluj,
+Salween, Niilus, Doonau, Volga, Amazonas,
+Mississippi, Orange jõgi (Gariep), Rein, Wisła,
+Daugava/Väina ja Leena; puud ja taimed —
+hiidsekvoia, eukalüpt, bambus, datlipalm,
+granaatõunapuu, mandlipuu, sirel, jasmiin,
+magnoolia, paju, vahter ja pärn; aastaajad ja
+loodusnähtused — monsuunvihm, vikerkaar, kaste,
+udu, härmatis, lumi ja lumekristall, tuul, äike,
+juga, kõrb, raba ja soo ning niit ja aas.
+Mängija on 33 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+3 (Orange jõgi, lumekristall, raba-soo) jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne üheksas laine lisas pühad
+ja pidustused sügavamalt igaüks oma kaardina
+(uues failis `data-175.js`): India pühad —
+Simhastha Kumbh Ujjainis, Mahamaham Kumbakonamis,
+Teppotsavam ujuvpidu, Mattu ja Kaanum Pongal,
+Bhogi, Kanuma, Aadi Krithigai, Chithirai
+Thiruvizha Madurais, Rathasaptami, Navratri
+Golu/Kolu nukutrepp ja Ganesh Visarjan; sindhi,
+parsi, sikhi ja kristlikud pühad — Cheti Chand
+ja Jhulelal, parside Navroz (Pateti asemel, sest
+Pateti andestuspalve kaart oli juba olemas),
+Khordad Sal, Bandi Chhor Divas, advent,
+kolmekuningapäev, tuhkapäev, palmipuudepüha,
+Suur Neljapäev, Suur Reede, nelipüha ja
+küünlapäev; juudi, islami ja Bali pühad — Sukkot,
+Simchat Torah, Tu BiShvat, Purim, paasapüha,
+Shavuot, Lag BaOmer, Muharram ja Ashura, Isra ja
+Miraj, Shab e Barat, Pagerwesi ja Siwaratri.
+Mängija on 30 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+6 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+rahvad oma nimedega, raskem ajalugu ja ebaõiglus
+rahulikult, vägivalda ei ülistata, salajasi
+tseremooniadetaile ei õpetata, olemasolevate
+kaartidega duplikaate ei tehtud. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne kaheksas laine lisas templid
+ja pühad paigad sügavamalt igaüks oma kaardina
+(uues failis `data-174.js`): India templid ja
+kloostrid — Ajanta koopad, Talakadu
+Vaidyanatheshwara, Dwaraka Tirumala ehk Chinna
+Tirupati, Karnaprayag, Nandaprayag ja Vishnuprayag,
+Adi Kailash, Avantipura, Tabo ja Dhankar klooster
+Spitis, Rewalsar ehk Tso Pema ja Tsuglagkhang
+Dharamshalas; India iidsed paigad — Chittorgarh
+Meera tempel, Venur Gomateshwara, Paithan Eknath,
+Hampi Vittala tempel, Belum ja Undavalli koopad,
+Nagarjunakonda, Amaravati ja Kesaria stuupa,
+Salihundam, Ratnagiri Odishas ja Barabar koopad;
+maailma pühad paigad — Montserrat ja La Moreneta,
+Iona saar, Athose mägi (naiste sisenemiskeeld
+ausalt välja öelduna), Epidaurus, Avebury
+kiviring, Glastonbury Tor, Chartres'i katedraal,
+Tiwanaku, Cahokia, Mesa Verde, Kata Tjuta Anangu
+rahva maal ja Philae Isise tempel. Mängija on 32
+uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 4 jäid
+kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne seitsmes laine lisas pühakud
+ja laulikud sügavamalt igaüks oma kaardina
+(uues failis `data-173.js`): India pühakud —
+Chauranginath, Gahininath, Sopandev, Narahari
+Sonar, Sena Nhavi, Karmabai, Pipa Bhagat, Bhikhan
+Bhagat, Sadhna Bhagat, Panbai, Trilochan Bhagat
+ja Paltoo Das; naispühakud ja vaimsed naised —
+Sakkubai Pandharpurist, Kundavai, Liralbai,
+Bhairavi Brahmani, Sister Nivedita, Pandita
+Ramabai, Rani Rashmoni, Mataji Nirmala Devi, Dadi
+Janki, Isaignaniyar, Tilakavati ja Manimekalai;
+maailma pühakud ja laulikud — Mian Muhammad
+Bakhsh, Khwaja Ghulam Farid, Muinuddin Chishti
+Ajmerist, Pir Sultan Abdal, Karacaoğlan, Nesimi,
+Fuzuli, Alisher Navoi, Achi Chokyi Drolma,
+Franciscus Assisist, Teresa Avilast ja Catherine
+Sienast. Mängija on 23 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud
+13 jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne kuues laine lisas Krishna,
+Rama ja eeposed sügavamalt igaüks oma kaardina
+(uues failis `data-173.js`): Krishna — Bhandirvan,
+Seva Kunj ja Nidhivan Vrindavanis, Keshi Ghat,
+Krishna Janmabhoomi Mathuras, Radha Raman, Radha
+Vallabh, Madan Mohan ja Radha Damodar Vrindavanis,
+Lalita sakhi, Radha Kund ja Kusum Sarovar; Rama —
+Ram Raja Orchhas, Kodandarama Hampis, Lepakshi ja
+Jatayu, Chitrakoot Kamadgiri, Simhika, Subahu,
+Ayomukhi, Mandodari, Maricha kuldhirv, Urmila
+ootus, Kausalya ja Dasharatha; eeposed — Bhagavad
+Gita salmid 2.7, 2.17, 2.40, 3.30, 4.9, 6.40, 9.30,
+15.1 ja 18.73 ning Mahabharata Ashramavasika,
+Mahaprasthanika ja Svargarohana parvad oma
+kaartidena. Mängija on 29 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud 7
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda
+ei ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne viies laine lisas Shiva ja
+Vishnu sügavamalt igaüks oma kaardina (uues failis
+`data-171.js`): Shiva — Kamantaka, Kalantaka,
+Kapardin, Mahalingeswarar Thiruvidaimaruduris, Adi
+Kumbeswarar Kumbakonamis, Mayuranathar
+Mayiladuthurais, Dharbaranyeswarar Thirunallaris,
+Avinashi Lingeshwarar, Pateeswarar Peruris,
+Kotilingeshwara Kolaris, Doleshwor Mahadev Nepalis
+ja Koneswaram Trincomalees; Vishnu — Kshira Sagara
+piimaookean, Lakshmi-Narayana, Panduranga ja Vithoba
+Pandharpuris, Srinivasa ja Tirupati Balaji,
+Badrinath Narayana, Vishnupad Gaya, Satyanarayana,
+Thirupullani Adi Jagannatha, Vanamamalai Nanguneri
+ja Thrikkakara Vamana; tekstid ja kuulamise teed —
+Shiva, Linga, Vishnu, Padma ja Garuda Purana
+kuulamine, Panchakshara, Ashtakshara,
+Dwadashakshara ja Maha Mrityunjaya jaap kuulamine,
+Shiva Tandava täispikk kuulamine, Shankaranarayana
+ühine vorm ja Mohini avataara kuulamine. Mängija on
+25 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 11 jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, raskem
+ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne neljas laine lisas sanskriti
+Devi ja jumalannad sügavamalt igaüks oma kaardina
+(uues failis `data-170.js`): Devi vormid —
+Pratyangira, Narasimhi, Mahasaraswati, Yogamaya,
+Vishnumaya, Narayani, Shivani, Rudrani, Ksemankari,
+Shivadhuti, Vishnu-Durga ja Rakta-Dantika;
+piirkondlikud jumalannad — Lankeshwari Sonepuris,
+Budhi Jagulei, Baliharachandi Puri lähedal,
+Bhadrakali Bhadrakis, Arbudadevi Mount Abul, Mogal
+Maa, Randal Maa, Tapti jõejumalanna, Shatakshi,
+Bhima Devi, Jaya Durga ja Agni Durga; Devi tekstid
+ja kuulamise teed — Durga Saptashloki, Navarna japa
+kuulamise tee, Chandi Patha kuulamine, Devi
+Mahatmya katha, Lalita Panchakam, Aigiri Nandini
+refrään, Ya Devi kolm vormi, Bhavani Ashtakam,
+Ambika Stuti, Durga Suktam, Annapurna Devi katha
+kuulamine ja Kumari Puja Navratri üheksandal päeval.
+Mängija on 24 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud 12
+jäid kuulamislingiga, sest kindlat inimhäälega
+lauldud salvestust ei leitud — ID-sid ei mõeldud
+välja. Ajalugu ja legend on ausalt eristatud,
+raskem ajalugu ja ebaõiglus rahulikult, vägivalda ei
+ülistata, salajasi tseremooniadetaile ei õpetata,
+olemasolevate kaartidega duplikaate ei tehtud.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Kahesaja kahekümne kolmas laine lisas Okeaania
+sügavamalt igaüks oma kaardina (uues failis
+`data-169.js`): Austraalia põlisrahvad ja Aotearoa —
+songlines ja tjukurpa, Welcome to Country ja
+suitseremoonia, Budj Bim (Gunditjmara), Brewarrina
+kalalõksud (Ngemba), K'gari (Butchulla), opossumi
+nahast mantel, pōwhiri ja karanga, tangihanga,
+raranga, whakairo, moko kauae ning Matariki ja
+maramataka; Melaneesia — meke, lali, sevusevu ja
+yaqona, naghol, tamtam, liivajoonistamine, Are'are
+bambuspillid, sulgraha, Tikopia, bilum, Huli
+parukamehed ja pilou; Polüneesia ja Mikroneesia —
+'ava ja taupou, fa'a Sāmoa, tau'olunga, ngatu,
+'ōte'a, tīvaevae, maneaba, rebbilib, sakau, latte
+kivid, oli ning Hōkūleʻa ja Mau Piailug. Mängija on
+31 uuel kaardil kontrollitud inimhäälega
+salvestusena, lähedased vormid ja kogumikud
+pealkirjas ausalt märgituna; ülejäänud 5
+(kgari-butchulla, possum-skin-cloak, moko-kauae,
+naghol-pentecost-vanuatu, tikopia-saalomonid) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kahekümne teine laine lisas Ameerika
+sügavamalt igaüks oma kaardina (uues failis
+`data-168.js`): Põhja-Ameerika põlisrahvad ja
+Afro-Ameerika — powwow, ringtants, vitsatants,
+kellukestants, murutants, haudenosaunee tänulaul,
+kolm õde, wampum-vöö, potlatch, cherokee stomp,
+ring shout ja Sacred Harp; Mehhiko, Kesk-Ameerika
+ja Kariibi — son huasteco, viejitos tants,
+voladores, concheros, jarana, garifuna punta ja
+wanaragua, rumba guaguancó, trova cubana, seis
+jíbaro, nyabinghi ja mento; Lõuna-Ameerika —
+bullerengue, gaita, bambuco, joropo, marinera,
+festejo, diablada, morenada, polca paraguaya,
+chamamé, murga ja payada. Mängija on 31 uuel
+kaardil kontrollitud inimhäälega salvestusena,
+lähedased vormid ja kogumikud pealkirjas ausalt
+märgituna (haudenosaunee tänulaul on kõneldud
+tänukõne ja see on pealkirjas välja toodud);
+ülejäänud 5 (danza-viejitos-michoacan,
+voladores-papantla, garifuna-punta,
+garifuna-wanaragua, nyabinghi-jamaica) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
+Kahesaja kahekümne esimene laine lisas Aafrika
+sügavamalt igaüks oma kaardina (uues failis
+`data-167.js`): põhja ja lääs — jeli ehk griot,
+volofite sabar, sereeride ndut, eve agbadza, ga
+kpanlogo, akanite adowa, tuareegide ishumar,
+amazighide ahwash, kabüüli laul, Nuubia laul Wadi
+Halfast, songhai takamba ja hausa bori; kesk ja ida
+— igbo ogene ja ekpili, tiv swange, efik ja ibibio
+ekombi, bamileke, fang mvet, bakongo, kuba, sukuma,
+luo benga, somaali gabay, amhara azmari ja masenqo
+ning acholi bwola; lõuna ja saared — šonade mbira
+dzavadzimu, vendade tshikona, thembu-xhosade
+umngqokolo, zulu maskandi, damarade ǀgais,
+ovambode oshindonga, malagassi hira gasy,
+Mauritiuse sega, Seišellide moutya, Réunioni
+maloya, Cabo Verde morna ja makondede mapiko.
+Mängija on 31 uuel kaardil kontrollitud
+inimhäälega salvestusena, lähedased vormid ja
+kogumikud pealkirjas ausalt märgituna; ülejäänud 5
+(ewe-agbadza, kuba-rahvas, venda-tshikona,
+damara-gais, ovambo-oshindonga) jäid
+kuulamislingiga, sest kindlat inimhäälega lauldud
+salvestust ei leitud — ID-sid ei mõeldud välja.
+Ajalugu ja legend on ausalt eristatud, rahvad oma
+nimedega, raskem ajalugu ja ebaõiglus rahulikult,
+vägivalda ei ülistata, salajasi tseremooniadetaile ei
+õpetata, olemasolevate kaartidega duplikaate ei
+tehtud. Uutes kaartides on õige vorm „ebaõigluse
+kaitse“.
+
 Saja üheksakümne esimene laine lisas Aafrika sügavamalt
 igaüks oma kaardina (uues failis `data-137.js`): põhja ja
 lääs — Agadir ja Souss, Tlemcen, Annaba ja Hippo, Sousse
@@ -6386,11 +9633,11 @@ kaardil ausalt nimetatud.
 
 ## Kasvukava lainete kaupa
 
-Sanskriti traditsioonides on mantrid tuhandeid ja ühtset lõplikku nimekirja pole.
+Sanskriti traditsioonides on mantrad tuhandeid ja ühtset lõplikku nimekirja pole.
 Entsüklopeedia kasvab lainetena, kuni kõik tuntud mantrad on koos. Andmestruktuur:
 uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
 „Failistruktuur ja avaldamine“ üleval); kontrollitud video lisatakse
-viimasesse videofaili (`data-videos-2.js`) slug'i järgi.
+viimasesse videofaili (`data-videos-3.js`) slug'i järgi.
 
 1. **Jumalannad ja Dasha Mahavidya** — teises laines tehtud; edasi Gayatri
    jumalannana, Durga 9 kuju (Navadurga), Lakshmi 8 kuju (Ashta Lakshmi),
@@ -6410,8 +9657,8 @@ viimasesse videofaili (`data-videos-2.js`) slug'i järgi.
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 6082/7561 mantral on manustatud mängija; ülejäänud
-    1479 juurde otsida kontrollitud
+10. **Videote täitmine** — 8823/11161 mantral on manustatud mängija; ülejäänud
+    2338 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -6441,8 +9688,8 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
 **Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
-`data-1.js` … `data-160.js` ning `data-videos-1.js` ja
-`data-videos-2.js` failideks (igaüks alla
+`data-1.js` … `data-260.js` ning `data-videos-1.js`,
+`data-videos-2.js` ja `data-videos-3.js` failideks (igaüks alla
 ~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
 kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
