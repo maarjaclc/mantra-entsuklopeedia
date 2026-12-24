@@ -1,7 +1,7 @@
 # Mantra entsüklopeedia
 
 Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
-`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-44.js`
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-45.js`
 (mantrad osadena) ja `data-videos.js` (kontrollitud videod).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
 
@@ -9,7 +9,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
 hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
-laadib failid järjekorras `data-1.js` … `data-44.js`, `data-videos.js` ja
+laadib failid järjekorras `data-1.js` … `data-45.js`, `data-videos.js` ja
 viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
 `window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
 jumalatest ja jumalannadest, kellele mantrad on pühendatud.
@@ -26,7 +26,7 @@ jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
 
 ## Sisu
 
-Üheksakümne kaheksandas laines on kokku **3384 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast lainest;
+Üheksakümne üheksandas laines on kokku **3420 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -2192,6 +2192,45 @@ kuulamislingiga** (senised 455 pluss 5 uut lingiga kaarti
 üheksakümne kaheksandast lainest; 31 uuel kaardil on kontrollitud
 mängija).
 
+Üheksakümne üheksas laine lisas Põhja-Ameerika lääne ning Alaska
+ja Hawaii laulud ja paigad (uues failis `data-45.js`): Vaikse
+ookeani rannik ja California (Seattle ja Puget Sound ausalt,
+Spokane jõgi ja juga ausalt, Portland ja Willamette jõgi,
+San Francisco laht ausalt, Oakland ausalt rahulikult, Sacramento
+jõgi ja delta ausalt, Los Angeles ausalt rahulikult, San Diego laht
+ausalt, Santa Barbara rannik ausalt, Monterey laht ausalt,
+Las Vegas ausalt rahulikult, Reno ja Truckee jõgi ausalt), edela
+kõrb ja Kaljumäestik (Phoenix ja Salt River ausalt, Tucson ja
+Santa Cruz jõgi ausalt, Flagstaff ja San Francisco Peaks ausalt
+püha mäena, Grand Canyon ja Colorado jõgi ausalt, Monument Valley
+ausalt Navajo/Diné maana austusega, Albuquerque ja Rio Grande
+ausalt, Santa Fe ausalt, Denver ja South Platte jõgi, Boulder ja
+Flatirons kaljud, Salt Lake City ja Suur Soolajärv ausalt, Moab ja
+Arches punased kaared ausalt, Zion ja Bryce kanjonid ausalt) ning
+põhjaosariigid, Alaska ja Hawaii (Boise jõgi ausalt, Billings ja
+Yellowstone jõgi, Jackson ja Teton mäed ausalt, Rapid City ja
+Black Hills ausalt Lakota maana austusega, Anchorage ja Cook Inlet
+ausalt Dena'ina maana austusega, Fairbanks ja Tanana jõgi ausalt
+virmalistega, Juneau ja Gastineau kanal ausalt Lingít maana
+austusega, Nome ja Beringi meri ausalt Iñupiaq ja Yup'ik maana
+austusega, Honolulu ausalt, Maui ja Haleakalā ausalt, Kaua'i ja
+Waimea kanjon ausalt, Hawaii mele, hula kahiko, slack-key kitarr
+ja ukulele ausalt traditsioonina). Põlisrahvad on nimetatud nende
+oma nimedega austusega. Mängijas kõlab paiga, laulja või rahva
+enda laul muusika ja inimhäälega või pealkirjas ausalt märgitud
+lähedane vorm/kogumik; ID-d on kontrollitud täpsetest
+otsingutulemuste URL-idest ja helifaile lehele ei kopeerita.
+zion-bryce jäi kuulamislingiga, sest kindlat inimhäälega laulu ei
+leitud — ID-sid ei mõeldud välja ja AI-häälega variandid jäeti
+kõrvale.
+Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad üheksakümne üheksanda laine järel:
+**2959 manustatud mängijat** ja **461 mantrat
+kuulamislingiga** (senised 460 pluss 1 uus lingiga kaart
+üheksakümne üheksandast lainest; 35 uuel kaardil on kontrollitud
+mängija).
+
 Üheksakümne seitsmes laine lisas Aafrika lõunaosa ja saarte
 laulud ja paigad (uues failis `data-44.js`): Sambia, Malawi,
 Mosambiik ja Zimbabwe (Lusaka kalindulaga, Livingstone ja Victoria
@@ -2796,8 +2835,8 @@ uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 2924/3384 mantral on manustatud mängija; ülejäänud
-    460 juurde otsida kontrollitud
+10. **Videote täitmine** — 2959/3420 mantral on manustatud mängija; ülejäänud
+    461 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -2827,7 +2866,7 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
 **Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
-`data-1.js` … `data-44.js` ja `data-videos.js` failideks (igaüks alla
+`data-1.js` … `data-45.js` ja `data-videos.js` failideks (igaüks alla
 ~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
 kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
