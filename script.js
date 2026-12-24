@@ -28,7 +28,7 @@ const BIJA = [
    järgi, andmefaile ümber kirjutamata. Üks mantra võib olla mitmes kaustas. */
 const TOPICS = [
 {key:"raha",label:"💰 Raha ja küllus",need:"küllus",re:/raha|rikkus|küllus|varandus|aare/,fields:["t","use","effect"]},
-{key:"ebaõigus",label:"⚖️ Ebaõiguse kaitse",re:/õiglus|ebaõig|vaenlas|koht|vaidlus|kurja vastu|deemon|asura|mahishasura/,fields:["t","use","effect"]},
+{key:"ebaõigus",label:"⚖️ Ebaõigluse kaitse",re:/õiglus|ebaõig|vaenlas|koht|vaidlus|kurja vastu|deemon|asura|mahishasura/,fields:["t","use","effect"]},
 {key:"tervis",label:"🌿 Tervis ja paranemine",re:/tervis|paranem|haigus|valu|elujõud|pikk elu|pikaealis|keha|värskus|puhastum|tasakaal|hingamine/,fields:["t","use","effect"]},
 {key:"kaitse",label:"🛡 Kaitse",need:"kaitse"},
 {key:"rahu",label:"🕊 Rahu",need:"rahu"},
