@@ -1,7 +1,7 @@
 # Mantra entsüklopeedia
 
 Staatiline veebileht (ilma buildita): `index.html`, `jumalused.html`, `styles.css`,
-`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-50.js`
+`script.js` (ainult loogika) ning andmefailid `data-1.js` … `data-60.js`
 (mantrad osadena) ja `data-videos.js` (kontrollitud videod).
 Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages).
 
@@ -9,7 +9,7 @@ Ava `index.html` brauseris või avalda kaust tervikuna (nt Vercel / GitHub Pages
 
 Andmed on jagatud väikesteks failideks (iga fail alla ~750 KB), sest üks
 hiigelfail kasvas üle avaldamisvahendi mahupiiri (HTTP 413). `index.html`
-laadib failid järjekorras `data-1.js` … `data-50.js`, `data-videos.js` ja
+laadib failid järjekorras `data-1.js` … `data-60.js`, `data-videos.js` ja
 viimasena `script.js`, mis ühendab osad (`window.MANTRA_PARTS`,
 `window.VIDEO_PARTS`) üheks kogumikuks. `jumalused.html` on eraldi leht
 jumalatest ja jumalannadest, kellele mantrad on pühendatud.
@@ -26,7 +26,7 @@ jagatud struktuuri avaldamisel saadetakse andmefailid mitmes osas ja
 
 ## Sisu
 
-Saja neljas laines on kokku **3600 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast lainest;
+Saja neljateistkümnendas laines on kokku **3961 mantrat** — 1000+ siht on ületatud (57 esimesest + 31 teisest + 34 kolmandast + 40 neljandast + 32 viiendast + 37 kuuendast + 38 seitsmendast + 36 kaheksandast + 36 üheksandast + 33 kümnendast + 37 üheteistkümnendast + 36 kaheteistkümnendast + 36 kolmeteistkümnendast + 36 neljateistkümnendast + 39 viieteistkümnendast + 36 kuueteistkümnendast + 36 seitsmeteistkümnendast + 36 kaheksateistkümnendast + 36 üheksateistkümnendast + 38 kahekümnendast + 38 kahekümne esimesest + 33 kahekümne teisest + 37 kahekümne kolmandast + 39 kahekümne neljandast + 33 kahekümne viiendast + 32 kahekümne kuuendast + 34 kahekümne seitsmendast + 32 kahekümne kaheksandast + 32 kahekümne üheksandast + 32 kolmekümnendast + 33 kolmekümne esimesest + 34 kolmekümne teisest + 32 kolmekümne kolmandast + 32 kolmekümne neljandast + 32 kolmekümne viiendast + 32 kolmekümne kuuendast + 32 kolmekümne seitsmendast + 32 kolmekümne kaheksandast + 32 kolmekümne üheksandast + 32 neljakümnendast + 32 neljakümne esimesest + 32 neljakümne teisest + 32 neljakümne kolmandast + 32 neljakümne neljandast + 32 neljakümne viiendast + 32 neljakümne kuuendast + 32 neljakümne seitsmendast + 32 neljakümne kaheksandast + 32 neljakümne üheksandast + 32 viiekümnendast + 32 viiekümne esimesest + 32 viiekümne teisest + 32 viiekümne kolmandast + 32 viiekümne neljandast + 32 viiekümne viiendast + 32 viiekümne kuuendast + 32 viiekümne seitsmendast + 32 viiekümne kaheksandast + 32 viiekümne üheksandast + 32 kuuekümnendast + 32 kuuekümne esimesest + 32 kuuekümne teisest + 32 kuuekümne kolmandast + 32 kuuekümne neljandast + 32 kuuekümne viiendast + 32 kuuekümne kuuendast + 32 kuuekümne seitsmendast + 35 kuuekümne kaheksandast + 36 kuuekümne üheksandast + 36 seitsmekümnendast + 36 seitsmekümne esimesest + 36 seitsmekümne teisest + 36 seitsmekümne kolmandast + 36 seitsmekümne neljandast + 36 seitsmekümne viiendast + 36 seitsmekümne kuuendast + 36 seitsmekümne seitsmendast + 36 seitsmekümne kaheksandast + 36 seitsmekümne üheksandast + 36 kaheksakümnendast + 36 kaheksakümne esimesest + 36 kaheksakümne teisest + 36 kaheksakümne kolmandast + 36 kaheksakümne neljandast + 36 kaheksakümne viiendast + 36 kaheksakümne kuuendast + 36 kaheksakümne seitsmendast + 36 kaheksakümne kaheksandast + 36 kaheksakümne üheksandast + 36 üheksakümnendast + 36 üheksakümne esimesest + 36 üheksakümne teisest + 36 üheksakümne kolmandast + 36 üheksakümne neljandast + 36 üheksakümne viiendast + 36 üheksakümne kuuendast + 36 üheksakümne seitsmendast + 36 üheksakümne kaheksandast + 36 üheksakümne üheksandast + 36 sajandast + 36 saja esimesest + 36 saja teisest + 36 saja kolmandast + 36 saja neljandast + 36 saja viiendast + 37 saja kuuendast + 36 saja seitsmendast + 36 saja kaheksandast + 36 saja üheksandast + 36 saja kümnendast + 36 saja üheteistkümnendast + 36 saja kaheteistkümnendast + 36 saja kolmeteistkümnendast + 36 saja neljateistkümnendast lainest;
 pikaajaline siht on **1000+ mantrat** — neid on kokku tuhat või rohkemgi), igaühe juures:
 
 - algupärane kiri (devanaagari ja piirkondlikud kirjad), transliteratsioon, hääldus silp-silbilt eesti kõla järgi
@@ -2360,6 +2360,297 @@ kuulamislingiga** (senised 471 pluss 8 uut lingiga kaarti
 saja neljandast lainest; 28 uuel kaardil on kontrollitud
 mängija).
 
+Saja kaheksas laine jätkas templite, pühade linnade ja
+palverännakuteedega Indias sügavamalt (uues failis `data-54.js`):
+Varanasi ja Ayodhya (Manikarnika ja Harishchandra ghat ausalt
+rahulikult leina ja vabanemisena, Assi ja Dashashwamedh ghat,
+Annapurna ja Kal Bhairav Kashis, Tulsi Manas, Durga Kund, Bharat
+Mata, Akshayavat Prayagrajis, Hanuman Garhi ja Kanak Bhawan
+Ayodhyas), Braj ja Rajasthan (Banke Bihari ja Prem Mandir
+Vrindavanis, Govardhan parikrama, Barsana, Nandgaon, Gokul Raman
+Reti, Bet Dwarka, Girnar, Palitana Shatrunjaya, Dilwara Mount
+Abus ja Ranakpur džaini templitena ausalt, Nathdwara Shrinathji
+kohakaardina) ning Haridwar ja Himaalaja (Eklingji, Karni Mata
+Deshnokis ausalt rahulikult, Har Ki Pauri, Chandi Devi, Triveni
+Ghat ja Neelkanth Mahadev Rishikeshis, Devprayag, Panch Prayag,
+Panch Kedar, Tungnath, Char Dham yatra ja Ajmer Sharif ausalt
+rahulikult qawwali traditsiooniga). Legendid on märgistatud
+legendina; duplikaate ei ole. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja kaheksanda laine järel:
+**3251 manustatud mängijat** ja **494 mantrat
+kuulamislingiga** (senised 491 pluss 3 uut lingiga kaarti
+saja kaheksandast lainest — akshayavat-prayagraj,
+devprayag-sangam ja panch-prayag; 33 uuel kaardil on
+kontrollitud mängija).
+
+Saja üheksas laine jätkas Lõuna-India templite, pühade linnade ja
+traditsioonidega sügavamalt (uues failis `data-56.js`): Tamil Nadu
+(Madurai Meenakshi tempel, Kanchipurami templid, Chidambaram
+Nataraja, Thanjavur Brihadeeswarar, Srirangam Ranganatha,
+Rameswaram Ramanathaswamy, Kanyakumari Bhagavathy, Suchindram
+Thanumalayan, Tiruchendur, Palani, Swamimalai ja Thiruthani
+Murugan), Murugani kuues maja ja Andhra ning Kerala algus
+(Pazhamudircholai, Arupadai Veedu ülevaade, Tirumala
+Venkateswara, Tirumala Brahmotsavam, Ahobilam Narasimha,
+Simhachalam Varaha Narasimha, Srikalahasti Shiva, Girivalam
+Arunachala ümber, Thirunallar Shani, Navagraha templite
+ülevaade, Attukal Pongala, Chottanikkara Bhagavathy) ning Kerala
+ja Karnataka (Parassinikadavu Muthappan ausalt rahulikult, Udupi
+Krishna, Dharmasthala Manjunatha, Kukke Subramanya, Sringeri
+Sharada, Horanadu Annapoorneshwari, Kateel Durga, Gokarna
+Mahabaleshwar, Murudeshwar Shiva, Hampi Virupaksha, Mysore
+Chamundeshwari, Shravanabelagola Gommateshwara džaini paigana
+ausalt). Kohakaardid on olemasolevatest jumalusemantratest
+ausalt eristatud, legend on märgistatud legendina ja algkiri on
+tamili, telugu, malajalami või kannada kirjas; duplikaate ei
+ole. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja üheksanda laine järel:
+**3278 manustatud mängijat** ja **503 mantrat
+kuulamislingiga** (senised 494 pluss 9 uut lingiga kaarti
+saja üheksandast lainest — thanjavur-brihadeeswarar,
+srirangam-ranganatha, suchindram-thanumalayan, palani-murugan,
+thiruthani-murugan, simhachalam-varaha-narasimha,
+attukal-pongala, gokarna-mahabaleshwar ja murudeshwar-shiva;
+27 uuel kaardil on kontrollitud mängija).
+
+Saja kümnes laine jätkas Ida- ja Lääne-India templite, pühade linnade
+ja traditsioonidega sügavamalt (uues failis `data-56.js`): Ida-India
+(Kalighati ja Dakshineswari Kali templid Kolkata kandis, Tarapith,
+Kamakhya Nilachali mäel ja Umananda saar Guwahatis, Puri
+Jagannathi tempel ja Rath Yatra vankripidu, Konarki päikesetempel,
+Lingaraj ning Mukteshwar ja Rajarani Bhubaneswaris, Ganga Sagar,
+Shantiniketan ja baul-lauljad), Maharashtra ja Goa (Siddhivinayak
+ja Mumbadevi Mumbais, Elephanta koopad ausalt vanade
+koobastemplite na, Dagdusheth Ganapati Punes, Alandi
+Dnyaneshwar, Dehu Tukaram, Pandharpur Vitthal, Tuljapur Tulja
+Bhavani, Saptashrungi Vani, Nashik Panchavati, Ellora Kailasa
+kaljutempel ausalt, Shanta Durga Goas) ning Gujarat (Akshardham
+Gandhinagar ausalt uuema templina, Dwarka Gomti ghat, Somnath
+Triveni, Ambaji Gabbar, Pavagadh Mahakali, Dakor Ranchhodrai,
+Modhera päikesetempel, Rani ki Vav astmikkaev Patanis, Lothal ja
+Dholavira ausalt vanade linnadena, Vadodara, Junagadh Girnari
+jalamil). Kohakaardid on olemasolevatest jumalusemantratest
+ausalt eristatud, legend on märgistatud legendina ja algkiri on
+bengali, odia, assami, marathi, konkani või gujarati kirjas
+devanaagari hääldusabiga; duplikaate ei ole. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kümnenda laine järel:
+**3311 manustatud mängijat** ja **506 mantrat
+kuulamislingiga** (senised 503 pluss 3 uut lingiga kaarti
+saja kümnendast lainest — lingaraj-bhubaneswar,
+mukteshwar-rajarani-bhubaneswar ja ganga-sagar;
+33 uuel kaardil on kontrollitud mängija).
+
+Saja üheteistkümnes laine jätkas festivalide ja pühadega aastaringis
+sügavamalt (uues failis `data-57.js`): talv ja kevad (Lohri
+Punjabi talvetuli, Magh Bihu ehk Bhogali Assami saagipidu
+ausalt eristatuna üldisest Bihu kaardist, Uttarayan Gujarati
+tuulelohede püha, Holika Dahan ausalt rahulikult Prahlada
+looga legendina, Rang Panchami, Chaitra Navratri kevadine
+üheksa ööd eristatuna sügisesest Navratri kaardist), kevad ja
+suvi (Mahavir Jayanti džainide püha, Buddha Purnima, Akshaya
+Tritiya, Ganga Dussehra, Nirjala Ekadashi paast traditsiooni
+kirjeldusena ilma soovituseta, Vat Purnima naiste viigipuu
+püha Savitri looga legendina), suvi ja sügis (Nag Panchami
+madude püha, Pitru Paksha esivanemate kaks nädalat ausalt
+rahulikult, Mahalaya Devi saabumise hommik, Sharad Purnima),
+sügis ja Diwali aeg (Naraka Chaturdashi ausalt eristatuna
+Diwali Lakshmi kaardist, Govardhan Puja, Bhai Dooj, Kartik
+Purnima, Dev Deepavali Varanasis), talv (Vaikuntha Ekadashi
+taevavärava päev eristatuna ekadashi üldkaardist, Dhanurmas
+koidueelsed laulud kogu kuu tavana, Thiruvathirai), Lõuna-India
+pühad (Panguni Uthiram jumalate pulmad, Meenakshi Kalyanam
+Madurais), suured kogunemised (Kumbh Mela, Magh Mela
+Prayagrajis, Pushkar Mela ja Sonepur Mela ausalt rahulikult)
+ning Ida-India rahva- ja aadivasi pühad rahvaste oma nimedega
+(Raja Parba Odisha naiste ja maa püha, Nuakhai uue riisi püha,
+Karma Parab, Sarhul, Sohrai, Tusu Parab). Legend on
+märgistatud legendina, algkiri on devanaagari või piirkondlikus
+kirjas hääldusabiga; duplikaate ei ole. Uutes kaartides on
+õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja üheteistkümnenda laine järel:
+**3344 manustatud mängijat** ja **509 mantrat
+kuulamislingiga** (senised 506 pluss 3 uut lingiga kaarti
+saja üheteistkümnendast lainest — nag-panchami,
+sharad-purnima ja naraka-chaturdashi;
+33 uuel kaardil on kontrollitud mängija).
+
+Saja kaheteistkümnes laine jätkas looduse, jõgede, mägede, metsade ja
+järvedega sügavamalt (uues failis `data-58.js`): jõed (Sutlej, Beas
+ehk Vipasha, Ravi ehk Iravati, Chenab ehk Chandrabhaga, Jhelum ehk
+Vitasta, Mahanadi, Subarnarekha, Mandovi ja Zuari Goas), pühad mäed
+(Amarnathi koobas ausalt rahulikult jäälingami loodusnähtusega,
+Trikuta mägi Vaishno Devi kohana eristatuna olemasolevatest Vaishno
+kaartidest, Ida-Ghatid), mäed ja orud (Annamalai, Kardemoni mäed,
+Araku org, Lambasingi, Chikmagalur, Coorg ehk Kodagu Talacauveryga,
+Wayanad, Munnar, Thekkady ja Periyar), metsad (Sundarbans Bonbibi
+traditsiooniga, Gir Aasia lõvidega ausalt rahulikult, Ranthambore,
+Bandhavgarh ja Kanha, Pench ja Tadoba, Jim Corbett, Dudhwa ja
+Namdapha) ning järved (Loktak ja Keibul Lamjao sangai hirvega ausalt,
+Pulicat, Vembanad, Dal ja Wular ausalt rahulikult, Nainital, Pichola
+Udaipuris, Pushkar järv eristatuna teistest Pushkari kaartidest).
+Legend on märgistatud legendina, algkiri ausalt piirkondlikus kirjas
+hääldusabiga, rahvad oma nimedega; duplikaate ei ole. Uutes kaartides
+on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kaheteistkümnenda laine järel:
+**3367 manustatud mängijat** ja **522 mantrat
+kuulamislingiga** (senised 509 pluss 13 uut lingiga kaarti
+saja kaheteistkümnendast lainest — sutlej-jogi, beas-jogi, jhelum-jogi, mahanadi-jogi, mandovi-jogi, zuari-jogi, amarnath-koobas, chikmagalur, wayanad, munnar, thekkady-periyar, ranthambore, pulicat-jarv;
+23 uuel kaardil on kontrollitud mängija).
+
+
+Saja kolmeteistkümnes laine jätkas naiste, emade, tüdrukute ja
+naisenergiaga traditsioonis sügavamalt (uues failis `data-59.js`):
+Shakti jõud (Adi Shakti algema eristatuna olemasolevast Kundalini
+kaardist, Ichcha, Jnana ja Kriya Shakti), emajumalannad ja yoginid
+(Ashta Matrika kaheksa emajumalannat nimekirjade erinevusega ausalt,
+Chausath Yogini 64 yogini ringtemplid Hirapuris, Bhedaghatis ja
+Ranipur-Jharialis, Dakini taeva tantsija hindu ja budistliku
+tähendusega eristatuna), keskuste jumalannad (Shakini, Hakini
+eristatuna mudra kaardist, Kakini, Rakini, Lakini; Lalita Sahasranama
+süsteemi erinevad kohad ausalt märgitud), Veeda naislaulikud ja
+targad naised (Arundhati oma tee täht, Sulabha vaidlus Janakaga,
+Romasha, Ghosha, Apala, Vishvavara, Yami — hümnid traditsioonis
+neile omistatud ausalt märgitud; Gargi, Maitreyi, Lopamudra ja
+Anasuya olid juba olemas), taevatantsijad (Urvashi, Menaka
+Shakuntala emana naist süüdistamata, Rambha, Tilottama) ja seitsme
+targa naised ülevaatena, Mahabharata naised (Madri, Satyavati
+Matsyagandha, Shikhandi ausalt väärikalt, Ulupi, Chitrangada
+Ulupist eristatuna), Krishna naised ja sakhid (Kalindi, Mitravinda,
+Nagnajiti ehk Satya Satyabhamast eristatuna, Bhadra, Lakshmana
+mitte Rama vennana, Ashta Sakhi Radha kaheksa sõbrannat) ning
+Lalla Ded ehk Lal Ded, Kašmiiri naisluuletaja ja müstik, algkiri
+kašmiiri keeles ausalt. Legend on märgistatud legendina, naised on
+keskel väärikalt; duplikaate ei ole. Uutes kaartides on õige vorm
+„ebaõigluse kaitse“.
+
+Laulumängijad saja kolmeteistkümnenda laine järel:
+**3397 manustatud mängijat** ja **528 mantrat
+kuulamislingiga** (senised 522 pluss 6 uut lingiga kaarti
+saja kolmeteistkümnendast lainest — ashta-matrika-ulevaade,
+chausath-yogini-templid, sulabha-janaka, vishvavara-atreya,
+yami-vaivasvati, lalla-ded-kashmir;
+30 uuel kaardil on kontrollitud mängija).
+
+Saja neljateistkümnes laine jätkas eluolukordade ja igapäevaeluga
+sügavamalt (uues failis `data-60.js`): kodu ja pere (uue kodu lävi
+Vastu Devaga eristatuna olemasolevatest Vastu ja kodu kaitse
+kaartidest, ukse avamine ja võtme keeramine, lambi süütamine kodus
+Shubham Karoti salmiga, vee toomine koju, toidu valmistamine
+Annadaga, külalise vastuvõtt Atithi Devo Bhava, lapse hommik
+Balakrishnaga, lapse uni ja hällilaul Krishnam Vande salmiga, ema
+laul lapsele, isa õnnistus Pita Dharmah salmiga, vanaema lugu
+Narayanam Namaskritya algusega, õe ja venna side Subhadra ja
+Krishnaga), teekond, loodus, hommik ja õhtu (teekonna algus
+Pushaniga, sõidul rahulikult Bhadram Karnebhih salmiga, laevasõit
+ja mere äär Varuna Gayatriga, mägitee Parvatiga, metsatee Vana
+Durgaga, vihmas kõndimine Meghaga, tuules seismine Vayu
+Gayatriga, lumevaikus Shambhuga, koidu vaatamine Ushasega,
+päikeseloojang Bhaskaraga, kuu tõus Chandra Gayatriga, tähtede
+vaatamine ja öövaikus nakshatraga) ning töö, raha ja küllus,
+ebaõigluse kaitse, lein ja uus algus (töö ja käte töö
+Vishvakarmaga, kirjutamine Ganesha kirjutajana, lugemine ja
+õppimine Saraswati raamatuga, eksami rahulikkus ausalt ilma
+lubaduseta, raha vastuvõtmine tänuga Lakshmi ja Kuberaga, raha
+andmine ja jagamine dana vaimus, võla vabanemine Rinavimochana
+traditsiooni keeles ilma lubaduseta, ebaõigluse vastu sõna
+Kaliga, tõe rääkimine Satyam Vada salmiga, kohtu ja ameti ees
+rahulikkus Dharmaga ausalt ilma lubaduseta, leina öö ja lahkunu
+mälestamine esivanemate nimega, uue alguse hommik ja vana
+vabastamine Suryaga). Olemasolevatest lähedastest kaartidest on
+uued ausalt eristatud; duplikaate ei ole. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja neljateistkümnenda laine järel:
+**3423 manustatud mängijat** ja **538 mantrat
+kuulamislingiga** (senised 528 pluss 10 uut lingiga kaarti
+saja neljateistkümnendast lainest — uue-kodu-lavi-vastu-deva,
+ukse-avamine-dvara-devata, lapse-hommik-balakrishna,
+vanaema-lugu-katha-narayanam, oe-venna-side-subhadra-krishna,
+laevareis-varuna-gayatri, kuu-tous-chandra-gayatri,
+vola-vabanemine-rinavimochana, toe-rakimine-satyam-vada,
+kohtu-ameti-ees-dharma-rahulikkus;
+26 uuel kaardil on kontrollitud mängija).
+
+Saja seitsmes laine jätkas pühakute, luuletajate ja lauljatega — bhakti
+pühakute uued lood ja laulud (uues failis `data-53.js`): Lõuna-India
+alvarid ja õpetajad (Nammalvar, Periyalvar, Kulasekhara, Tirumangai,
+Madhurakavi, Ramanuja, Yamunacharya, Nathamuni, Vedanta Desika,
+Pillai Lokacharya, Manavala Mamunigal, Madhva), Madhva traditsioon
+ja Varkari naispühakud (Jayatirtha, Vyasatirtha, Raghavendra,
+Kanaka Dasa, Vitthalnath, Janabai, Bahinabai, Muktabai, Chokhamela
+ausalt, Soyarabai ausalt, Kanhopatra ausalt, Sakhubai) ning
+Gujarati, Bengali ja uuemad pühakud (Akho, Dayaram, Swaminarayan,
+Ramakrishna, Sarada Devi, Ramana Maharshi, Anandamayi Ma,
+Neem Karoli Baba, Shirdi Sai Baba, Ramprasad, Lalan Fakir,
+Rabindranath Tagore). Algkiri on ausalt tamili, kannada, marathi,
+gujarati, bengali või devanagari kirjas; duplikaate ei ole. Uutes
+kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja seitsmenda laine järel:
+**3218 manustatud mängijat** ja **491 mantrat
+kuulamislingiga** (senised 486 pluss 5 uut lingiga kaarti
+saja seitsmendast lainest — nathamuni-nyaya-tattva,
+bahinabai-abhang, muktabai-abhang, akho-gujarati ja
+dayaram-gujarati; 31 uuel kaardil on kontrollitud mängija).
+
+Saja kuues laine jätkas sanskriti sügavuses — Krishna, Rama ja
+Mahabharata/Ramayana uued lood ja palved (uues failis
+`data-52.js`): Krishna lila (Putana, Shakatasura, Trinavarta,
+Vatsasura ja Bakasura, Aghasura, Dhenuka ja Pralamba, Govardhana
+ja Indra uhkus, Brahma vimohana, Kubja Mathuras, Kamsa ausalt,
+Jarasandha, Kalayavana ja Muchukunda), Krishna ja Mahabharata
+(Rukmini harana, Narakasura ausalt, Parijata ja Satyabhama,
+Bhishma sharashayya, Drona ausalt, Karna kavacha ja kundala,
+Arjuna Gandiva, Draupadi ebaõiglus ausalt väärikalt,
+Abhimanyu chakravyuha, Parikshit ja Shukadeva, Amba ja Bhishma
+ausalt, Shakuni ja Duryodhana ausalt rahulikult) ning Ramayana
+ja targad (Lakshmana seva, Bharata padukad, Shatrughna ja
+Lavana, Hanuman Sanjivani, Vali ja Sugriva ausalt, Angada
+Lankas, Nala ja Neela sild, Vibhishana sharanagati, Kumbhakarna
+ausalt, Indrajit ja Lakshmana ausalt, Janaka ja Sita vibu,
+Vishvamitra ja Rama, Narada, Tumburu ja gandharvad). Legend ja
+tekst on eristatud, duplikaate ei ole. Uutes kaartides on õige
+vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja kuuenda laine järel:
+**3187 manustatud mängijat** ja **486 mantrat
+kuulamislingiga** (senised 481 pluss 5 uut lingiga kaarti
+saja kuuendast lainest — angada-lanka, nala-neela-sild,
+vibhishana-sharanagati, indrajit-lakshmana-ausalt ja
+narada-tumburu-gandharvad; 32 uuel kaardil on kontrollitud
+mängija).
+
+Saja viies laine jätkas sanskriti sügavuses — Shiva, Vishnu ja
+nende vormide uued palved ja lood (uues failis `data-51.js`):
+Shiva lood (Shiva ja Parvati pulm, Kartikeya sünd, Ganesha sünd
+teise loona, Harihara, Lingodbhava, Shiva Kiratana ja Arjuna,
+Shiva ja Ravana, Bhasmasura ausalt, Tripurasura kolm linna
+loona Tripurantaka mantrakaardi kõrval, Andhaka, Jalandhara,
+Gajasura), Shiva pühakud ja Vishnu paarid (Upamanyu, Kannappa
+ausalt, Sundarar, Manikkavasagar, Appar, Sambandar, Nayanmar
+ülevaade, Basava, Allama Prabhu, Akka Mahadevi oma häälega,
+Vishnu ja Lakshmi, Vishnu ja Bhudevi) ning Vishnu vormid ja
+avataarade lood (Nila Devi, Garuda sünd, Shesha, Vishvaksena,
+Dashavatara ülevaade Buddha avataara ausa märkusega, Matsya ja
+Manu paat, Kurma ja piimaookeani kirnumine, Varaha ja Bhudevi,
+Narasimha sambast, Vamana kolm sammu, Parashurama ausalt
+rahulikult, Balarama). Tamili ja kannada salmidel on algkiri
+ausalt märgitud, legend ja tekst on eristatud, duplikaate ei
+ole. Uutes kaartides on õige vorm „ebaõigluse kaitse“.
+
+Laulumängijad saja viienda laine järel:
+**3155 manustatud mängijat** ja **481 mantrat
+kuulamislingiga** (senised 479 pluss 2 uut lingiga kaarti
+saja viiendast lainest — shiva-kirata-arjuna ja shiva-andhaka;
+34 uuel kaardil on kontrollitud mängija).
+
 Saja esimene laine lisas Lõuna-Ameerika põhjaosa ja Andide laulud
 ja paigad (uues failis `data-47.js`): Colombia, Venezuela ja
 Ecuador (Bogotá ausalt Muysca maana, Cali ja salsa, Cartagena
@@ -3001,8 +3292,8 @@ uus mantra = uus objekt uues `data-N.js` failis samade väljadega (vt
    Vishnu, Krishna, Ganesha ja Hanuman lisatud; edasi Rama, Surya, Kubera jt.
 9. **Pikemad stotrad** — Devi Mahatmya osad, Lalita Sahasranama osadena,
    Kanakadhara Stotram, Shiva Tandava Stotram, Mahishasura Mardini Stotram.
-10. **Videote täitmine** — 3121/3600 mantral on manustatud mängija; ülejäänud
-    479 juurde otsida kontrollitud
+10. **Videote täitmine** — 3423/3961 mantral on manustatud mängija; ülejäänud
+    538 juurde otsida kontrollitud
     lauluga mängija (ID alati veebiotsinguga kontrollitud, mitte välja mõeldud).
 
 ## Pikaajaline siht: 1000+ mantrat
@@ -3032,7 +3323,7 @@ juures sama põhjalik seletus, mõju, kasutus ja võimalusel laul koos muusikaga
    kaudu tuntud sanskriti mantrad ja teised koolkonnad.
 
 **Tehniline märkus skaleerumiseks:** andmed on alates 2077 mantrast jagatud
-`data-1.js` … `data-50.js` ja `data-videos.js` failideks (igaüks alla
+`data-1.js` … `data-60.js` ja `data-videos.js` failideks (igaüks alla
 ~750 KB), `script.js` sisaldab ainult loogikat; otsing/filtrid töötavad
 kogu loendi peal ja kaardid näidatakse 60 kaupa „näita veel“ nupuga.
 
